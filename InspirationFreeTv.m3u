@@ -1070,6 +1070,9 @@ https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eHbBxDyYany25g-L4QOVH5_l5da
 🌈 HISTORY CHANNELS 🌎
 =====================🔹========================
 
+#EXTINF:-1 tvg-chno="" tvg-id="tv-historia" tvg-name="TV História" tvg-logo="https://img.vidks.net/v3x/l/tv-historia.webp?q=70" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",TV História 🇧🇷
+https://video10.logicahost.com.br/tvhistoria/tvhistoria/playlist.m3u8
+
 #EXTINF:-1 tvg-chno="" cuid="276" tvg-name="History2" tvg-id="History2.cz" tvg-logo="https://logo.m3uassets.com/history2.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",H2 (🔉💬🇬🇧)🇨🇿
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
@@ -1204,6 +1207,8 @@ https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 CANAIS 🇧🇷
 =====================🔹========================
 
+#EXTINF:-1 tvg-chno="31" cuid="333" tvg-name="Globo" tvg-id="São.Paulo/SP..Globo.br" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/TVGlobo2025.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",Globo ᴇs ⚽️ 🇧🇷
+https://origin-01.bariguitelecom.com.br/GLOBO_RPC/index.m3u8
 #EXTINF:-1 tvg-chno="31" cuid="333" tvg-name="Globo" tvg-id="São.Paulo/SP..Globo.br" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/TVGlobo2025.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",Globo ᴇs ⚽️ 🇧🇷
 http://gerenciar.vivatele.com/viva_padrao/viva2384/1
 
