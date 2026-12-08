@@ -1284,19 +1284,20 @@ https://1e876365f9bb431e8eb8e87808b6f245.mediatailor.us-east-1.amazonaws.com/v1/
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=17027
 
 #EXTINF:-1 tvg-chno="" cuid="377" tvg-name="Canal do Artesanato" tvg-id="" tvg-logo="https://pbs.twimg.com/profile_images/616981859763945472/OZdbfTgg_400x400.png" group-logo="https://cdn-icons-png.freepik.com/256/3687/3687668.png" group-title="Channels 🇧🇷",Canal do Artesanato 🇧🇷
-https://ogc-cda-tcl-roku-syndication.otteravision.com/ogc/cda/cda.m3u8
+https://ogc-cda.otteravision.com/ogc/cda/cda.m3u8
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68ac9cba617642446b0fb574&AV_CONTENT_LANGUAGE=pt&AV_CONTENT_GENRE=Entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=Off_Grif_Canal_do_Artesanato&content_channel_name=Canal%20do%20Artesanato&content_livestream=1&AV_CONTENT_PROVIDER=Off%20Grif&ads.vidaa_ads_param=1188363858&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9713
 
 #EXTINF:-1 tvg-chno="" cuid="378" tvg-name="Bem Melhor" tvg-id="" tvg-logo="https://imgur.com/JA9LFW6.png" group-logo="https://cdn-icons-png.freepik.com/256/3687/3687668.png" group-title="Channels 🇧🇷",Bem Melhor 🇧🇷
 https://video01.logicahost.com.br/bemmelhor/bemmelhor/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="379" tvg-name="Sabor e Arte" tvg-id="SABORARTE" tvg-logo="https://imgur.com/VKkajA6.png" group-logo="https://cdn-icons-png.freepik.com/256/3687/3687668.png" group-title="Channels 🇧🇷",Sabor e Arte 🇧🇷
-https://amg01391-sbtinfast-amg01391c6-lg-br-6100.playouts.now.amagi.tv/playlist.m3u8
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/Sabor_e_Arte_BR/Sabor_e_Arte.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="380" tvg-name="WHE Play" tvg-id="" tvg-logo="https://imgur.com/BVaNiqk.png" group-logo="https://cdn-icons-png.freepik.com/256/3687/3687668.png" group-title="Channels 🇧🇷",WHE Play 🇧🇷
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ac78411d160e42358ca8cb170222db2b/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="381" tvg-name="Fit Dance" tvg-id="" tvg-logo="https://imgur.com/AK8Yr2x.png" group-logo="https://cdn-icons-png.freepik.com/256/3687/3687668.png" group-title="Channels 🇧🇷",Fit Dance 🇧🇷
-https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/2dd137f1d20441efbc83499b5ef3ad65/playlist.m3u8
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68aaf2424c144d339500e631&AV_CONTENT_LANGUAGE=pt&AV_CONTENT_GENRE=Lifestyle&AV_CONTENT_CAT=IAB6&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=Off_Grif_FitDance&content_channel_name=FitDance&content_livestream=1&AV_CONTENT_PROVIDER=Off%20Grif&ads.vidaa_ads_param=1188363858&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9658
 
 
 
@@ -1586,14 +1587,12 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.
 FRANCESES
 =====================🔹========================
 
+#EXTINF:-1 tvg-chno="" cuid="541" tvg-name="La.1" tvg-id="La.1.fr" tvg-logo="https://i.ibb.co/GkjLyFv/la1ereom.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",la 1 🇫🇷
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/playout-outre-mer.m3u8
+
 #EXTINF:-1 tvg-chno="" cuid="541" tvg-name="allo" tvg-id="" tvg-logo="https://i.ibb.co/2SHJGsj/allocine.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",ALLO Ciné 🇫🇷
 https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=10840
-
----
-
-#EXTINF:-1 tvg-chno="" cuid="541" tvg-name="La.1" tvg-id="La.1.fr" tvg-logo="https://i.ibb.co/GkjLyFv/la1ereom.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",la 1 🇫🇷
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/playout-outre-mer.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="547" tvg-name="TV5 Monde Voyage" tvg-id="FR1800004EP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1800004EP_20241015T160012SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",TV5 Monde Voyage 🇫🇷 (💬🇧🇷)
 https://d1qvkge2x4ev90.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8q6p9i1t9dw2k/tvfvo.m3u8
@@ -1951,14 +1950,6 @@ https://30a-tv.com/feeds/720p/54.m3u8
 #EXTGRP:Liga Betclic⚽️
 =====================🔹========================
 
-#EXTINF:-1 tvg-chno="" cuid="1103" tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Start_Russia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Старт 
-#EXTGRP:Liga Betclic⚽️;All Sports 🌎
-http://45.67.32.9:8000/play/4304.m3u8
-#EXTINF:-1 tvg-chno="" cuid="1103" tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Start_Russia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Старт 
-#EXTGRP:Liga Betclic⚽️;All Sports 🌎
-http://cdntv.online/high/x5i3aj9m7r/58.m3u8
-+http://iptv.tvzatak.uk:80/live/HxnSbJgDPX/bhYQUR31B/888.ts
-
 #EXTINF:-1 tvg-chno="" cuid="1115" tvg-name="Ring Bulgaria" tvg-id="RING.BG.bg" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/bulgaria/ring-bg.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Ring 🇧🇬
 #EXTGRP:Liga Betclic⚽️;All Sports 🌎
 +http://85.14.32.26:8800/udp/239.100.10.81:5000
@@ -2037,31 +2028,43 @@ https://ac-009.live.p7s1video.net/27a90190/t_009/sat1-de-hd/cenc-default.mpd
 #KODIPROP:inputstream.adaptive.license_key=47d68f825cdea389eb3b75a39275fc61:97e8875d20f9b95a2b59ed79b4a358a1
 https://ac-001.live.p7s1video.net/a30b657a/t_001/sat1-at/cenc-default.mpd
 
----
-
-#EXTINF:-1 cuid="1480" tvg-name="" tvg-id="GETV" tvg-logo="https://imgur.com/qHZ23Ue.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",GE TV 🇧🇷
-#EXTGRP:All Sports 🌎;Futebol Brasileiro ⚽️
-https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
-
-EXTINF:-1 cuid="1480" tvg-name="" tvg-id="Canal Goat" tvg-logo="https://i.imgur.com/j91PkWC.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Canal Goat 🇧🇷
-#EXTGRP:All Sports 🌎;Futebol Brasileiro ⚽️
-https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt.m3u8
-
 =====================🔹========================
-CAZETV & SPORTV PREMIERE 🇧🇷
+CAZETV & SPORTV 🇧🇷
 =====================🔹========================
 
 #EXTINF:-1 tvg-chno="" cuid="1600" tvg-name="Cazétv" tvg-id="CAZETV" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/cazetv.webp" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Cazetv 🇧🇷⚽️🎾🏐
 #EXTGRP:All Sports 🌎;Ligue 1⚽️;Bundesliga⚽️;La Liga⚽️;Premier League⚽️;Serie A⚽️
 https://streaming.sattvgo.com.br/CAZE_TV/index.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="1600" tvg-name="Cazétv" tvg-id="CAZETV" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/cazetv.webp" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Cazetv 🇧🇷⚽️🎾🏐
-#EXTGRP:All Sports 🌎;Ligue 1⚽️;Bundesliga⚽️;La Liga⚽️;Premier League⚽️;Serie A⚽️
-http://138.204.86.4:8080/CAZE_TV/playlist.m3u8
-
 #EXTINF:-1 tvg-chno="" cuid="1600" tvg-name="Cazétv" tvg-id="CAZETV" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/cazetv.webp" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Cazetv 🇧🇷⚽️🎾🏐 (vpn 🇺🇸)
 #EXTGRP:All Sports 🌎;Ligue 1⚽️;Bundesliga⚽️;La Liga⚽️;Premier League⚽️;Serie A⚽️
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8
+
+#EXTINF:-1 cuid="1480" tvg-name="GE TV" tvg-id="GETV" tvg-logo="https://imgur.com/qHZ23Ue.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",GE TV 🇧🇷
+#EXTGRP:All Sports 🌎;Futebol Brasileiro ⚽️
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="1481" tvg-name="Canal Goat" tvg-id="" tvg-logo="https://i.imgur.com/j91PkWC.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Canal Goat 🇧🇷
+#EXTGRP:All Sports 🌎;Futebol Brasileiro ⚽️
+https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=17183&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_br&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/12b1b2de9b3b40389cdb65c61e899848/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="1482" tvg-name="XSports" tvg-id="" tvg-logo="https://i.imgur.com/3V3GMDh.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",XSports 🇧🇷
+#EXTGRP:All Sports 🌎;Futebol Brasileiro ⚽️
+http://168.205.87.198:8555/live/1354/123456/309.m3u8
+https://pb-r54iiecsw1gj5.akamaized.net/XSports.m3u8
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/bd3a464ef79742bc9a6e0266c0ceb668/playlist.m3u8
+https://cdn-aovivo-atualplay.nxtv.com.br/XSPORTS/index.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="1483" tvg-name="SportyNet" tvg-id="" tvg-logo="https://i.imgur.com/o6c9F5J.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",SportyNet 🇧🇷
+#EXTGRP:All Sports 🌎;Futebol Brasileiro ⚽️
+https://live01.innovatv.tv.br/Sportynet_1080/index.m3u8
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/fe87ffbfed544016861c529f5324cfb4/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="1484" tvg-id="auge-esportes" tvg-name="Auge Esportes" tvg-logo="https://img.vidks.net/v3x/l/auge-esportes.webp?q=70" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Auge Esportes 🇧🇷
+#EXTGRP:All Sports 🌎;Futebol Brasileiro ⚽️
+https://video04.logicahost.com.br/augeesportes/augeesportes/playlist.m3u8
 
 
 
@@ -2747,6 +2750,14 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 tvg-chno="" cuid="1103" tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Start_Russia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Старт 
+#EXTGRP:Liga Betclic⚽️;All Sports 🌎
+http://45.67.32.9:8000/play/4304.m3u8
+#EXTINF:-1 tvg-chno="" cuid="1103" tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Start_Russia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Старт 
+#EXTGRP:Liga Betclic⚽️;All Sports 🌎
+http://cdntv.online/high/x5i3aj9m7r/58.m3u8
++http://iptv.tvzatak.uk:80/live/HxnSbJgDPX/bhYQUR31B/888.ts
 
 
 
