@@ -364,7 +364,7 @@ https://dlir9brl2ge8j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 +https://liveturner.akamaized.net/75a4d1a90e744fa5b9901a1853d2c47f/eu-central-1/6284318116001/playlist.m3u8
 
 #EXTINF:-1 cuid="294" tvg-name="Clan 🇪🇸" tvg-id="Clan.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/Tve_clan.png" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ Clan 🇪🇸
-+https://ztnr.rtve.es/ztnr/5466990.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620
 
 #EXTINF:-1 cuid="295" tvg-name="" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/e/e6/The_Simpsons_promo.png" group-logo="https://cdn-icons-png.freepik.com/512/5625/5625746.png" group-title="​Fanny & Comedy 😂",☆ Os Simpsons 🇧🇷
 +http://24hrs.homelinux.com:8080/24H-ossimpsons/video.m3u8
@@ -1539,7 +1539,7 @@ https://d29h829bjuxghm.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992147&ads.xumo_streamId=99992147&ads.channelId=99992147&ads.csid=lgchannels_br_tricoasttvdarkmattertvportuguesebrazil_ssai&ads.channelName=tricoasttvdarkmattertvportuguesebrazil_br&ads.xumo_contentName=TricoastTVDarkMatterTVPortugueseBrazil&ads.xumo_contentId=2626&ads.xumo_providerName=TricoastTVDarkMatterTVPortugueseBrazil&ads.xumo_providerId=2626&ads.content_category=IAB1-5&ads.content_genre=movies&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL]
 
 #EXTINF:-1 cuid="562" cuid="45" tvg-name="DarkFlix 🇧🇷" tvg-logo="https://d14vd6r4ppsx57.cloudfront.net/media/brand/DARK_FLIX_-_logo_-_soul_reduzido_1EoBqbu.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ DarkFlix (💬 🇧🇷)
-+https://video01.soultv.com.br/darkflix/darkflix/index.m3u8?@iprtlk
+https://darkflix.play.cportal.com.br/live/live/1/stream.m3u8
 
 #EXTINF:-1 cuid="563" cuid="46" tvg-name="CineMonde 🇧🇷" tvg-logo="https://d14vd6r4ppsx57.cloudfront.net/media/brand/LOGO_fTt5hKq.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ CineMonde (💬🔊 🇧🇷)
 +https://video01.soultv.com.br/cinemonde/cinemonde/playlist.m3u8?@iprtlk
@@ -2195,7 +2195,7 @@ https://jmp2.uk/stvp-GB3800007C5
 https://amg00170-amg00170c1-lg-us-3478.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynow-lgus/playlist.m3u8?vpnusa
 
 #EXTINF:-1 cuid="788" tvg-name="Hallo! doc" tvg-id="" tvg-logo="https://hallo.tv.br/img/DOC.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Hallo! Doc 🇧🇷
-+https://aovivo.doozytv.com.br/31025556/10162730/playlist.m3u8
+https://eitvplay.appmembers.com.br/event162/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
 #EXTINF:-1 cuid="789" tvg-name="" tvg-id="638df93ae2f2a3000737c168" tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Detetives Médicos 🇧🇷
 https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
@@ -2641,8 +2641,8 @@ https://jmp2.uk/plu-5cb6f6f9a461406ffe4022cf.m3u8
 #EXTINF:-1 cuid="1043" tvg-name="AKC Dogs tv 🇺🇸" tvg-id="plex.tv.AKC.tv.plex" tvg-logo="https://web.akctvcontrol.com/webapp/assets/AKCtv-masthead-wTM-min.png" group-logo="https://cdn-icons-png.freepik.com/256/7599/7599945.png" group-title="Tv • Pets 🐶",☆ AKC Dogs tv 🇺🇸
 https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8
 
-#EXTINF:-1 cuid="1044" tvg-name="Tv + Pet 🇧🇷" tvg-logo="https://d14vd6r4ppsx57.cloudfront.net/media/brand/logo_tVEa6RS.png" group-logo="https://cdn-icons-png.freepik.com/256/7599/7599945.png" group-title="Tv • Pets 🐶",☆ Tv + Pet 🇧🇷
-+https://isaocorp.cloudecast.com/tvmaispet/tracks-v1a1/mono.m3u8
+#EXTINF:-1 cuid="1044" tvg-name="Tv + Pet 🇧🇷" tvg-logo="https://img.vidks.net/v3x/l/tv-mais-pet.webp?q=70" group-logo="https://cdn-icons-png.freepik.com/256/7599/7599945.png" group-title="Tv • Pets 🐶",☆ Tv + Pet 🇧🇷
+https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 
 #EXTINF:-1 cuid="1045" tvg-name="Pet Lovers tv 🇧🇷" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/LovePets.webp" group-logo="https://cdn-icons-png.freepik.com/256/7599/7599945.png" group-title="Tv • Pets 🐶",☆ Pet Lovers tv 🇧🇷
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
@@ -3205,6 +3205,9 @@ https://digicom.hls.iptvdc.com/motorstv/tracks-v1a1/mono.m3u8
 =====================❖======================== 
 🌈 Sports 🇧🇷🇪🇸🇲🇽🇺🇾
 =====================❖======================== 
+
+#EXTINF:-1 cuid="1480" tvg-name="" tvg-id="GETV" tvg-logo="https://lge-static.ottera.tv/prod/cng/linear_channel/anamorphic-logo/400x200/400x200.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ Canal Goat 🇧🇷
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=17183
 
 #EXTINF:-1 cuid="1480" tvg-name="" tvg-id="GETV" tvg-logo="https://imgur.com/qHZ23Ue.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ GE TV 🇧🇷
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
