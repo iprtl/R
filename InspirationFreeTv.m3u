@@ -246,8 +246,6 @@ http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 http://200.77.176.130:8000/udp/224.0.0.4:49152
 
 #EXTINF:-1 tvg-chno="59" cuid="34" tvg-name="Futura" tvg-id="São.Paulo/SP..Futura.br" tvg-logo="https://logo.m3uassets.com/futura.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Futura 🇧🇷
-#EXTVLCOPT:http-origin=https://reidoscanais.life/
-#EXTVLCOPT:http-referrer=https://reidoscanais.life/
 #EXTVLCOPT:http-user-agent=Mozilla/50 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -1056,6 +1054,16 @@ https://airvuz-dronetv-1-br.tcl.wurl.tv/playlist.m3u8?wowzasessionid=@iprtlk
 
 #EXTINF:-1 tvg-chno="44" cuid="261" tvg-name="Travelxp" tvg-id="Travelxp.uk" tvg-logo="https://tvpmlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/70/07/91/DEBA100000404_20201208T050244.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",Travelxp (💬🇧🇷)
 https://mediaworldwidelimited-travelxp-6-br.tcl.wurl.tv/playlist.m3u8?wowzasessionid=@iprtlk
+
+---
+
+#EXTINF:-1 tvg-chno="" cuid="268" tvg-chno="135" tvg-name="Modo Viagem" tvg-id="São.Paulo/SP..Modo.viagem.br" tvg-logo="https://logo.m3uassets.com/modoviagem.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",Modo Viagem 🇧🇷
+#EXTVLCOPT:http-user-agent=Mozilla/50 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=63af4556621061c3c120488cbef43dc8:760001c8159fef838827603e3477fdff
+https://a137aivottepl-a.akamaihd.net/gru-nitro/live/clients/dash/enc/di8gz3gds1/out/v1/a655796e8c964ea6962bb01ecf124e60/cenc.mpd
 
 #EXTINF:-1 tvg-chno="" cuid="266" tvg-chno="135" tvg-name="Travel.Channel" tvg-id="" tvg-logo="https://www.travelplustv.tv/wp-content/themes/travelplustv/img/TravelPlus_head.png" group-title="Documentaries 🌎",Travel+ 🇧🇷
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16313&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_br&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
