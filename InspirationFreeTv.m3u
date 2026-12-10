@@ -152,7 +152,6 @@ https://github.com/iprtl/m3u/raw/live/Streams/sicnoticias.m3u8
 #EXTINF:-1 tvg-chno="15" cuid="19" tvg-name="SIC Noticias 🇵🇹" tvg-id="SIC.Notícias.HD.pt" user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.106 Safari/537.36 OPR/38.0.2220.41" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/sic-noticias-pt.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="News 🇵🇹🇧🇷",SIC Noticias 🇵🇹
 https://cdnapisec.kaltura.com/p/4526593/sp/4526593/playManifest/entryId/1_j8ztwihx/deliveryProfileId/672/protocol/https/format/applehttp/a.m3u8
 
-
 #EXTINF:-1 tvg-chno="16" cuid="20" tvg-name="SIC Replay 🇵🇹" tvg-id="SIC.Replay.pt" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/SICReplay.webp" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",SIC Replay 🇵🇹
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://opto.sic.pt
@@ -187,14 +186,14 @@ https://github.com/LITUATUI/M3UPT/raw/main/M3U/TVI.m3u8
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/tvi.m3u8
 
 #EXTINF:-1 tvg-chno="22" cuid="26" tvg-name="TVI 🇵🇹" tvg-id="TVI.HD.pt" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/tvi.webp" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",TVI 🇵🇹
-https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvMjMvMjAyNiAxOjM5OjMwIFBNJmhhc2hfdmFsdWU9Nk9wUlhjM1FFT2pkWTRGMnl0SUhMQT09JnZhbGlkbWludXRlcz0xNDQwJmlkPWQ4OTVjMDk4LWI1ODUtNDVlYy1iNmUwLTNmYmUzOTcyOGU1MA==/
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/tvi.m3u8
 
 
 #EXTINF:-1 tvg-chno="24" cuid="27" tvg-name="CNN Portugal 🇵🇹" tvg-id="CNN.Portugal.HD.pt" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/cnnpt.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="News 🇵🇹🇧🇷",CNN Portugal 🇵🇹
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 
 #EXTINF:-1 tvg-chno="25" cuid="28" tvg-name="CNN Portugal 🇵🇹" tvg-id="CNN.Portugal.HD.pt" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/cnnpt.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="News 🇵🇹🇧🇷",CNN Portugal 🇵🇹
-https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvMjMvMjAyNiAxOjM5OjMwIFBNJmhhc2hfdmFsdWU9U2xYMWx4UjJrQVMycXNRR2hSSFV5UT09JnZhbGlkbWludXRlcz0xNDQwJmlkPWM3MDhjYTkxLTNlZDQtNDI3MC05YjhiLWFlMWY1YWZiMTNkNQ==/
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 
 
 
@@ -228,17 +227,32 @@ https://github.com/LITUATUI/M3UPT/raw/refs/heads/main/M3U/TVI_Reality.m3u
 #EXTINF:-1 tvg-chno="30" cuid="33" tvg-name="Porto Canal" tvg-id="Porto.Canal.HD.pt" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/PortoCanal.webp" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Porto Canal ⚽️ 🇵🇹
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8?wowzasessionid=@iprtlk
 
----
+#EXTINF:-1  tvg-id="Canal.11.HD.pt" logo="https://logo.m3uassets.com/canal11.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Canal 11 Internacional ⚽️ 🇵🇹
+https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
+#EXTINF:-1  tvg-id="Canal.11.HD.pt" logo="https://logo.m3uassets.com/canal11.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Canal 11 ⚽️ 🇵🇹
+http://50.7.120.34:8080/CANAL_11/index.m3u8
+
+#EXTINF:-1 tvg-name="Sport tv +" tvg-id="SPORT.TV+.HD.pt" group-logo="https://cdn-icons-png.freepik.com/512/207/207185.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Sport tv+ ⚽️ 🇵🇹
+http://50.7.120.34:8080/SPORT_TV_MAIS/index.m3u8
+
+=====================❖========================
+EXTRAS & INTERNACIONAIS 🇧🇷🇲🇴🇲🇿
+=====================❖========================
+
+#EXTINF:-1 tvg-id="AXN.Movies.HD.pt" tvg-name="AXN Movies" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",AXN Movies 🇵🇹
+http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 
 #EXTINF:-1 tvg-chno="59" cuid="34" tvg-name="Record" tvg-id="Record.pt" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/recordtv.webp" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Record Internacional 🇧🇷
-http://200.77.176.130:8000/udp/224.0.0.4:49152?RecordInteriorBR
+http://200.77.176.130:8000/udp/224.0.0.4:49152
 
-=====================❖========================
-INTERNACIONAIS & EXTRAS 🇧🇷🇲🇴🇲🇿
-=====================❖========================
+#EXTINF:-1 cuid="565" cuid="49" tvg-name="My Time Movie Network 🇧🇷" tvg-id="USBC3900018K6" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/myTimeMovie.webp" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",My Time Movie Network (💬 🇧🇷)
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8?@iprtlk
 
-#EXTINF:-1 cuid="35" tvg-chno="" tvg-name="" tvg-id="" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/39a979b9-49df-48c1-8c1c-5763828b60aa-width200-quality90.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Top Movies (💬🇧🇷)
-https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6741/master.m3u8
+#EXTINF:-1 cuid="35" tvg-chno="" tvg-name="" tvg-id="" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/39a979b9-49df-48c1-8c1c-5763828b60aa-width200-quality90.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",RakutenTop Movies (💬🇧🇷)
+https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6741-playout/master.m3u8
+
+#EXTINF:-1 tvg-id="documentaries-rakuten-tv" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rakutendocumentarios.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Rakuten Documentaries (💬 🇧🇷)
+https://documentaries-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6222-playout/master.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="168" tvg-name="" tvg-id="Cubavisión.Internacional.es" tvg-logo="https://logo.m3uassets.com/cubavisioninternacional.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Cubavision Internacional 🇨🇺
 #KODIPROP:inputstream=inputstream.adaptive
@@ -249,15 +263,15 @@ https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/pl
 #EXTINF:-1 tvg-chno="36" cuid="40" tvg-name="TDM Macau" tvg-id="" tvg-logo="https://logo.m3uassets.com/tdmmacau.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Teledifusão de Macau 🇲🇴
 https://globallive.tdm.com.mo/ch2/ch2.live/playlist.m3u8?wowzasessionid=@iprtlk
 
-#EXTINF:-1 tvg-chno="034" cuid="41" tvg-name="Zap viva " tvg-id="ZAP.Viva.HD.pt" tvg-logo="https://logo.m3uassets.com/zapviva.png"group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Zap viva Internacional 🇦🇴
-+http://37.187.138.41:80/153/index.m3u8
+#EXTINF:-1 tvg-chno="034" cuid="41" tvg-name="Zap viva " tvg-id="ZAP.Viva.HD.pt" tvg-logo="https://logo.m3uassets.com/zapviva.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Zap viva Internacional 🇦🇴
+http://37.187.138.41:80/153/index.m3u8
 
-#EXTINF:-1 tvg-chno="034" cuid="42" tvg-name="TV Zimbo" tvg-id="TV.Zimbo.pt" tvg-logo="https://i.imgur.com/SFD8CBh.png"group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",TV Zimbo 🇦🇴
-+https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
-+http://37.187.138.41:80/ZimboTV/index.m3u8
+#EXTINF:-1 tvg-chno="034" cuid="42" tvg-name="TV Zimbo" tvg-id="TV.Zimbo.pt" tvg-logo="https://i.imgur.com/SFD8CBh.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",TV Zimbo 🇦🇴
+https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
+http://37.187.138.41:80/ZimboTV/index.m3u8
 
 #EXTINF:-1 tvg-chno="34" cuid="43" tvg-name="TVM Internacional" tvg-id="TVM.HD.mt" tvg-logo="https://www.tvm.co.mz/templates/templatetvmmain/favicon.ico" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",TVM Internacional ᴸᴼᵂ 🇲🇿
-+http://online.tvm.co.mz:1935/live/Channel2.smil/playlist.m3u8?wowzasessionid=@iprtlk
+http://online.tvm.co.mz:1935/live/Channel2.smil/playlist.m3u8?wowzasessionid=@iprtlk
 
 =====================❖========================
 LOCAIS 🇵🇹
