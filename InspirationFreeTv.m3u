@@ -1276,6 +1276,9 @@ https://tvbrasil-stream.ebc.com.br/index.m3u8
 https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8
 https://tv02.zas.media:1936/rbatv/rbatv/playlist.m3u8
 
+#EXTINF:-1 tvg-chno="" cuid="337" tvg-name="TV Brasil" tvg-id="TVBRASIL" tvg-logo="https://i.imgur.com/9dGaIdY.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",TV Brasil Internacional 🇧🇷
+https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
+
 #EXTINF:-1 tvg-chno="" cuid="" tvg-name="Rede.TV" tvg-id="Rede.TV.br" tvg-logo="https://imgur.com/zgorH51.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷", Rede tv ᴘʀ 🇧🇷
 https://tv02.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
