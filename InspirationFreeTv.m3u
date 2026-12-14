@@ -2312,33 +2312,70 @@ https://bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/k58vbwnfxd/out/v1
 
 
 
+
+
+=====================🔹========================
+ESPN SPORTS 🇦🇷
+=====================🔹========================
+
+#EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPNwhite.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 🇦🇷
+#EXTGRP:ESPN 🇨🇴🇦🇷;Premier League⚽️;Serie A⚽️;La Liga⚽️;Champions League⚽️
+http://190.7.19.206:8098/play/a0oz/index.m3u8
+
+---
+
+#EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.2.(Bolivia).ar" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPN2white.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 2 🇦🇷
+#EXTGRP:ESPN 🇨🇴🇦🇷;Premier League⚽️;Serie A⚽️;La Liga⚽️;Champions League⚽️
+http://190.7.19.197:9000/play/a03m/index.m3u8
+
+---
+
+#EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.3.(Argentina).ar" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPN3white.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 3 🇦🇷
+#EXTGRP:ESPN 🇨🇴🇦🇷
+http://181.209.38.115:8000/play/a00d/index.m3u8
+
+---
+
+#EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.4.(Ecuador).ec" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPN4white.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 4 🇦🇷
+#EXTGRP:ESPN 🇨🇴🇦🇷
+http://190.7.19.197:9000/play/a05t/index.m3u8
+
+---
+
+#EXTINF:-1 tvg-chno="" cuid="1660" tvg-name="ESPN" tvg-id="Canal.ESPN.Premium.(Chile).sv" tvg-logo="https://logo.m3uassets.com/espnpremium.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN Premium 🇦🇷
+#EXTGRP:ESPN 🇨🇴🇦🇷
+http://190.7.19.206:8098/play/a0nx/index.m3u8
+
 =====================🔹========================
 FOX SPORTS 🇲🇽
 =====================🔹========================
 
-#EXTINF:-1 tvg-chno="" tvg-id="FOX.SPORTS.HD.(FoxSportsHD).pe" tvg-name="" tvg-logo="https://github.com/iprtl/tv-logos/raw/main/countries/argentina/fox-sports-ar.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",FOX Sports 🇦🇷
-#EXTGRP:All Sports 🌎;Bundesliga⚽️
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5017e89955f44ff5b4ddf04e5f5151c6:55136a837a0c8bbcfc7ce65cbd9a547c
-+https://ciades.providers.com.ar/FOXSPORTS/index.mpd?token=eYDBYv2P6E0MKxqEilWGwuYWGsbUpcb4
+#EXTINF:-1 tvg-chno="" tvg-id="FOX.SPORTS.HD.(FoxSportsHD).pe" tvg-name="" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/fox-sports-ar.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",FOX Sports 🇦🇷
+#EXTGRP:All Sports 🌎;Bundesliga⚽️;Champions League⚽️
+http://190.7.19.197:9000/play/a05u/index.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="Canal.Fox.Sports.2.(Cono.Norte).sv" tvg-name="" tvg-logo="https://github.com/iprtl/tv-logos/raw/main/countries/argentina/fox-sports-2-ar.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",FOX Sports 2 🇦🇷
-#EXTGRP:All Sports 🌎
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e0e38315c40c4176bab472b349c551ae:d2f1712fc296fee968c7ae0750b2c45b
-+https://ciades.providers.com.ar/FOXSPORTS2/index.mpd?token=eYDBYv2P6E0MKxqEilWGwuYWGsbUpcb4
 
-#EXTINF:-1 tvg-chno="" tvg-id="FOX.SPORTS.3.HD.(FoxSports3HD).pe" tvg-name="" tvg-logo="https://logo.m3uassets.com/foxsports3.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",FOX Sports 3 🇦🇷
+#EXTINF:-1 tvg-chno="" tvg-id="Canal.Fox.Sports.2.(Cono.Norte).sv" tvg-name="" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/fox-sports-2-ar.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",FOX Sports 2 🇦🇷
 #EXTGRP:All Sports 🌎
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c72cc2fd2ce34ff78b71765fb85f990d:05fcda26315ffe49f178eca1423831f5
-+https://ciades.providers.com.ar/FOXSPORTS3/index.mpd?token=eYDBYv2P6E0MKxqEilWGwuYWGsbUpcb4
+http://45.188.229.33:8000/play/a1b1/index.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="Canal.Fox.Sports.2.(Cono.Norte).sv" tvg-name="" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/fox-sports-2-ar.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",FOX Sports 2 🇦🇷
+#EXTGRP:All Sports 🌎
+http://190.7.19.197:9000/play/a03p/index.m3u8
+
+---
+
+#EXTINF:-1 tvg-chno="" tvg-id="FOX.SPORTS.3.HD.(FoxSports3HD).pe" tvg-name="" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/fox-sports-3-ar.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",FOX Sports 3 🇦🇷
+#EXTGRP:All Sports 🌎
+http://190.7.19.197:9000/play/a04x/index.m3u8
+
+=====================🔹========================
+TYC SPORTS 🇦🇷
+=====================🔹========================
+
+#EXTINF:-1 tvg-chno="" cuid="1685" tvg-name="Canal.TyC.Sports" tvg-id="Canal.TyC.Sports.ar" tvg-logo="https://raw.githubusercontent.com/iprtl/tv-logos/main/countries/argentina/tyc-sports-ar.png" group-logo="https://logo.m3uassets.com/tycsports.png" group-title="All Sports 🌎",TYC Sports 🇦🇷
+#EXTGRP:All Sports 🌎
+http://190.7.19.197:9000/play/a04w/index.m3u8
 
 ---
 
