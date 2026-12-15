@@ -1557,11 +1557,14 @@ https://live-edge-ams-1.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live
 
 #EXTINF:-1 tvg-chno="" cuid="528" tvg-name="ETB 1" tvg-id="ETB1.es" tvg-logo="https://logo.m3uassets.com/etb1.png" group-logo="https://cdn-icons-png.freepik.com/512/2146/2146764.png" group-title="Channels 🇪🇸",ETB 1 🇪🇸
 #EXTGRP: Channels 🇪🇸
-https://multimedia.eitb.eus/live-content/etb1hd-hls/master.m3u8?wowzasessionid=@iprtlk
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-referrer=https://www.eitb.eus/
+https://multimedia.eitb.eus/live-content/etb1eus-hls/master.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="529" tvg-name="ETB 2" tvg-id="ETB2.es" tvg-logo="https://logo.m3uassets.com/etb2.png" group-logo="https://cdn-icons-png.freepik.com/512/2146/2146764.png" group-title="Channels 🇪🇸",ETB 2 🇪🇸
 #EXTGRP: Channels 🇪🇸
-https://multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8?wowzasessionid=@iprtlk
+#EXTVLCOPT:http-referrer=https://www.eitb.eus/
+https://multimedia.eitb.eus/live-content/etb2eus-hls/master.m3u8
 
 
 #EXTINF:-1 tvg-chno="" cuid="530" tvg-name="Galicia Europa 🇪🇸" tvg-id="TVG.Europa.es" tvg-logo="https://logo.m3uassets.com/galicia.png" group-logo="https://cdn-icons-png.freepik.com/512/2146/2146764.png" group-title="Channels 🇪🇸",Galicia Europa 🇪🇸
@@ -2319,31 +2322,31 @@ ESPN SPORTS 🇦🇷
 =====================🔹========================
 
 #EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPNwhite.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 🇦🇷
-#EXTGRP:ESPN 🇨🇴🇦🇷;Premier League⚽️;Serie A⚽️;La Liga⚽️;Champions League⚽️
+#EXTGRP:All Sports 🌎;Premier League⚽️;Serie A⚽️;La Liga⚽️;Champions League⚽️
 http://190.7.19.206:8098/play/a0oz/index.m3u8
 
 ---
 
 #EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.2.(Bolivia).ar" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPN2white.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 2 🇦🇷
-#EXTGRP:ESPN 🇨🇴🇦🇷;Premier League⚽️;Serie A⚽️;La Liga⚽️;Champions League⚽️
+#EXTGRP:All Sports 🌎;Premier League⚽️;Serie A⚽️;La Liga⚽️;Champions League⚽️
 http://190.7.19.197:9000/play/a03m/index.m3u8
 
 ---
 
 #EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.3.(Argentina).ar" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPN3white.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 3 🇦🇷
-#EXTGRP:ESPN 🇨🇴🇦🇷
+#EXTGRP:All Sports 🌎
 http://181.209.38.115:8000/play/a00d/index.m3u8
 
 ---
 
 #EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.4.(Ecuador).ec" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPN4white.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 4 🇦🇷
-#EXTGRP:ESPN 🇨🇴🇦🇷
+#EXTGRP:All Sports 🌎
 http://190.7.19.197:9000/play/a05t/index.m3u8
 
 ---
 
 #EXTINF:-1 tvg-chno="" cuid="1660" tvg-name="ESPN" tvg-id="Canal.ESPN.Premium.(Chile).sv" tvg-logo="https://logo.m3uassets.com/espnpremium.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN Premium 🇦🇷
-#EXTGRP:ESPN 🇨🇴🇦🇷
+#EXTGRP:All Sports 🌎
 http://190.7.19.206:8098/play/a0nx/index.m3u8
 
 =====================🔹========================
@@ -2457,7 +2460,7 @@ https://421b2081187a40368f24e4fb496bfc26.msvdn.net/channel4/manifest.mpd
 https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="1805" tvg-name="Rai Sport" tvg-id="RaiSport.it" tvg-logo="https://logo.m3uassets.com/raisport.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Rai Sport 🇮🇹
-#EXTGRP:All Sports 🌎;Tennis🎾";Europa League⚽️;Premier League⚽️
+#EXTGRP:All Sports 🌎;Tennis🎾;Europa League⚽️;Premier League⚽️
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 http://233d3515.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/19106/manifest.m3u8
 
@@ -2781,12 +2784,12 @@ BEIN SPORTS Xtra
 =====================🔹========================
 
 #EXTINF:-1 tvg-chno="" cuid="1810" tvg-name="beIN.SPORTS.XTRA" tvg-id="plex.tv.beIN.SPORTS.XTRA.plex" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-xtra-us.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports Xtra 🇬🇧🇲🇽
-#EXTGRP:Bein Sports 🇬🇧🇲🇽🇹🇷🇫🇷;Formula1🏎️
+#EXTGRP:All Sports 🌎;Formula1🏎️
 https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8
 https://dbrb49pjoymg4.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=&ads._fw_did=effb0e3f-354d-4967-bec6-3fe0a91c16ab&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_web_BeInSportsESP_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991785&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
 
 #EXTINF:-1 tvg-chno="" cuid="1811" tvg-name="beIN.SPORTS.XTRA n" tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://image.xumo.com/v1/channels/channel/99991785/600x600.webp?type=color_onBlack" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sport Xtra ñ 🇺🇸🇲🇽
-#EXTGRP:Bein Sports 🇬🇧🇲🇽🇹🇷🇫🇷
+#EXTGRP:All Sports 🌎
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
@@ -2802,7 +2805,7 @@ BEIN SPORTS 🇦🇺
 =====================🔹========================
 
 #EXTINF:-1 tvg-chno="" cuid="1812" tvg-name="Bein Sports 1" tvg-id="beINSports1.au" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports 1 🇦🇺
-#EXTGRP:Bein Sports 🇬🇧🇲🇽🇹🇷🇫🇷;Tennis🎾;La Liga⚽️
+#EXTGRP:All Sports 🌎;Tennis🎾;La Liga⚽️
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -2812,7 +2815,7 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 ---
 
 #EXTINF:-1 tvg-chno="" cuid="1814" tvg-name="Bein Sports 2" tvg-id="beINSports2.au" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS2_DIGITAL_Mono.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports 2 🇦🇺
-#EXTGRP:Bein Sports 🇬🇧🇲🇽🇹🇷🇫🇷;La Liga⚽️;Serie A⚽️;Fifa Competition⚽️
+#EXTGRP:All Sports 🌎;La Liga⚽️;Serie A⚽️;Fifa Competition⚽️
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"0b42be2664d7e811d04f3e504e0924c5":"ae24090123b8c72ac5404dc152847cb8"}
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
@@ -2820,7 +2823,7 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/
 ---
 
 #EXTINF:-1 tvg-chno="" cuid="1816" tvg-name="Bein Sports 3" tvg-id="beINSports3.au" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports 3 🇦🇺
-#EXTGRP:Bein Sports 🇬🇧🇲🇽🇹🇷🇫🇷;Serie A⚽️;Fifa Competition⚽️
+#EXTGRP:All Sports 🌎;Serie A⚽️;Fifa Competition⚽️
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
