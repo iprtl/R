@@ -1628,6 +1628,9 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-name="" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-classic.webp" group-logo="https://cdn-icons-png.freepik.com/512/2146/2146764.png" group-title="Channels 🇪🇸",Ent Classic 🇪🇸
 https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
 
+#EXTINF:-1 tvg-name="" tvg-logo="https://www.40mediagroup.com/channels/sm/cuarentatv-color.webp" group-logo="https://cdn-icons-png.freepik.com/512/2146/2146764.png" group-title="Channels 🇪🇸",Cuarenta tv 🇪🇸
+https://cdn.40mediagroup.com/live/c7eds/cuarentaTV/SA_LIVE_hls_enc/master.m3u8
+
 
 
 
