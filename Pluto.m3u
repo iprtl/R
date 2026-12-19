@@ -16,7 +16,7 @@
 
 #EXTINF:-1 tvg-chno="" tvg-name="Contact: https://t.me/iprtlk" tvg-logo="https://jerrymoz.files.wordpress.com/2024/03/qr_paypal.png" group-logo="https://jerrymoz.files.wordpress.com/2024/03/qr_paypal.png" group-title="Buy me a Coffee",Buy me a Coffee
 https://jerrymoz.wordpress.com/wp-content/uploads/2024/03/qr_paypal.png
-
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=83
 
 =====================❖======================== 
 🌈Novelas 🌎
@@ -318,7 +318,7 @@ https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
 https://jmp2.uk/plu-667f3852efa2a10008e1e514.m3u8
 
 #EXTINF:-1 cuid="270" tvg-name="Inspector Gadget 🇺🇸" tvg-id="5d765786aad587cf4d0e2bf6" tvg-logo="https://images.pluto.tv/channels/5d765786aad587cf4d0e2bf6/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ Inspector Gadget 🇺🇸
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99982011&ads.xumo_streamId=99982011&ads.channelId=99982011&ads.ad_tag_id=49512&ads.csid=lgchannels_de_inspectorgadget_ssai&ads.channelName=inspectorgadget&ads.xumo_contentName=inspectorgadget&ads.xumo_contentId=3926&ads.xumo_providerName=inspectorgadget&ads.xumo_providerId=3926&ads.content_category=IAB6&ads.content_genre=Entertainment,Family,GV&ads.content_language=de&ads.content_rating=tv-g&ads.coppa=1&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
++https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99982011&ads.xumo_streamId=99982011&ads.channelId=99982011&ads.ad_tag_id=49512&ads.csid=lgchannels_de_inspectorgadget_ssai&ads.channelName=inspectorgadget&ads.xumo_contentName=inspectorgadget&ads.xumo_contentId=3926&ads.xumo_providerName=inspectorgadget&ads.xumo_providerId=3926&ads.content_category=IAB6&ads.content_genre=Entertainment,Family,GV&ads.content_language=de&ads.content_rating=tv-g&ads.coppa=1&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
 
 #EXTINF:-1 cuid="271" tvg-name="90's Kids 🇺🇸" tvg-id="6452c814939a590008567a3b" tvg-logo="https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ 90's Kids 🇺🇸
 https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
@@ -352,6 +352,12 @@ https://jmp2.uk/plu-60faf9ddfcc1f200070a5932.m3u8
 
 #EXTINF:-1 cuid="280" tvg-name="Duck tv 🇪🇸🇺🇸" tvg-id="US3400003HI" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700001E6_20221214T045010SQUARE.png_20221214045011.png" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ Duck tv 🇺🇸
 https://d6lk10bkdgfae.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n0stmvwxmsf5c/playlist.m3u8
+
+#EXTINF:-1 tvg-id="plex.tv.KidsFlix.plex" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyeF06ZtGcsWp5cARiqiGJ47Nge3ZrnPpxtA&usqp=CAU" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ KidsFlix TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=50
+
+#EXTINF:-1 tvg-id="plex.tv.KidsFlix.plex" tvg-name="KidsFlix 2" tvg-logo="https://i.imgur.com/T5Gtuln.png" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ KidsFlix 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=134
 
 =====================❖======================== 
 🌈 𝙆𝙞𝙙𝙨 🧒 🇪🇸
@@ -487,7 +493,7 @@ https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
 https://tglmp01.akamaized.net/out/v1/de55fad9216e4fe7ad8d2eed456ba1ec/manifest.mpd
 
 #EXTINF:-1 cuid="336" tvg-name="Anime Max" tvg-logo="https://esportsmax.tv/wp-content/uploads/2024/02/Max-anime-logo-1.png" group-logo="https://img.icons8.com/?size=512&id=sxtLRm71kvmx&format=png" group-title="Anime",☆ Anime Max 🇪🇸
-https://streamlov.alsolnet.com/maxanime/live/playlist.m3u8
++https://streamlov.alsolnet.com/maxanime/live/playlist.m3u8
 
 #EXTINF:-1 cuid="337" tvg-name="loading tv 🇧🇷" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/Canal_Loading.png" group-logo="https://img.icons8.com/?size=512&id=sxtLRm71kvmx&format=png" group-title="Anime",☆ loading tv 🇧🇷
 +https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
@@ -607,7 +613,7 @@ https://jmp2.uk/stvp-USBD12000038K
 https://b84386a1af744d68ab1a216c8dbb5f3b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Vizio_Portlandia/playlist.m3u8?ads.wurl_channel=928&ads.wurl_name=Portlandia&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzk5NjU2NzQ3OH0
 
 #EXTINF:-1 cuid="362" tvg-name="Slightly Off IFC" tvg-id="plex.tv.Slightly.Off.IFC.plex" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/836ae5bf33d76b6a6bbb10e510978b11.png" group-logo="https://cdn-icons-png.freepik.com/512/5625/5625746.png" group-title="​Fanny & Comedy 😂",☆ Slightly Off IFC 🇺🇸
-https://jmp2.uk/plex-6a1610bebdf296985fd95603-5fc705eea2236e002d69f5ae.m3u8
++https://jmp2.uk/plex-6a1610bebdf296985fd95603-5fc705eea2236e002d69f5ae.m3u8
 
 
 #EXTINF:-1 cuid="363" tvg-name="U&Laughs" tvg-id="64c0d6f34096290008132d6b" tvg-logo="https://images.pluto.tv/channels/64c0d6f34096290008132d6b/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/5625/5625746.png" group-title="​Fanny & Comedy 😂",☆ U&Laughs 🇬🇧
@@ -713,7 +719,7 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/midRollAndPipA
 https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
 
 #EXTINF:-1 cuid="389" tvg-name="Tastemade 🇪🇸 [xɪᴀᴏᴍɪ]" tvg-id="Tastemade.en.Español.us2" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cc603999-a138-434c-9bd9-ddad49009913/LogosPLEX_ESPANOL_1500X1000_ForDarkBackground.png" group-logo="https://cdn-icons-png.freepik.com/512/8376/8376891.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Tastemade 🇪🇸
-https://d6b383jzkrtyn.cloudfront.net/hls/playlist.m3u8?ads.xumo_channelId=99992411&ads.caid=Tastemade&ads.csid=lgchannels_[COUNTRY]_TastemadeSpanishMexico_ssai&ads.lat=&ads.lon=&ads.os=webOS&ads.osv=&ads.xumo_platform=lg&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_content_category=IAB8&ads._fw_content_genre=Food%20TV&ads._fw_content_language=es&ads._fw_content_rating=TV-G&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads._fw_gdpr=[GDPR]&ads._fw_gdpr_consent=[GDPR_CONSENT]&ads._fw_h_x_country=[COUNTRY]&ads.appName=[APP_NAME]&ads.xumo_contentId=2483&ads.xumo_contentName=TastemadeSpanishMexico&ads.xumo_providerId=2483&ads.xumo_providerName=TastemadeSpanishMexico&ads.channelId=99992411&ads.xumo_imdb_genre=Reality-TV%252CTalk%2520Show&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads._fw_app_store_url=[APP_STOREURL]&ads._fw_app_bundle=[APP_BUNDLE]&ads.appVersion=[APP_VERSION]&ads.amznappId=61009c470a264b7c8322f1c45792cc5c&ads.amznslotId=9c67d46e-238a-49e6-a34f-f50fe8eed913&ads.givn=[NONCE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
++https://d6b383jzkrtyn.cloudfront.net/hls/playlist.m3u8?ads.xumo_channelId=99992411&ads.caid=Tastemade&ads.csid=lgchannels_[COUNTRY]_TastemadeSpanishMexico_ssai&ads.lat=&ads.lon=&ads.os=webOS&ads.osv=&ads.xumo_platform=lg&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_content_category=IAB8&ads._fw_content_genre=Food%20TV&ads._fw_content_language=es&ads._fw_content_rating=TV-G&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads._fw_gdpr=[GDPR]&ads._fw_gdpr_consent=[GDPR_CONSENT]&ads._fw_h_x_country=[COUNTRY]&ads.appName=[APP_NAME]&ads.xumo_contentId=2483&ads.xumo_contentName=TastemadeSpanishMexico&ads.xumo_providerId=2483&ads.xumo_providerName=TastemadeSpanishMexico&ads.channelId=99992411&ads.xumo_imdb_genre=Reality-TV%252CTalk%2520Show&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads._fw_app_store_url=[APP_STOREURL]&ads._fw_app_bundle=[APP_BUNDLE]&ads.appVersion=[APP_VERSION]&ads.amznappId=61009c470a264b7c8322f1c45792cc5c&ads.amznslotId=9c67d46e-238a-49e6-a34f-f50fe8eed913&ads.givn=[NONCE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
 
 #EXTINF:-1 cuid="390" tvg-name="Andalucía Cocina 🇪🇸" tvg-logo="https://www.andaluciacocina.com/wp-content/uploads/ACocina.png" group-logo="https://cdn-icons-png.freepik.com/512/8376/8376891.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Andalucía Cocina 🇪🇸
 https://cloud.fastchannel.es/mic/manifiest/hls/acocina/acocina.m3u8
@@ -732,7 +738,7 @@ https://d74d877d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 =====================❖========================
 
 #EXTINF:-1 cuid="394" tvg-name="Viajes & Sabores" tvg-id="ES300033TI" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300033TI_20250805T005128SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/8376/8376891.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Viajes & Sabores 🇪🇸
-https://jmp2.uk/stvp-ES300033TI
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67f2761b1fb052501107c3fa&AV_CONTENT_LANGUAGE=sp&AV_CONTENT_GENRE=Entertainment&AV_CONTENT_CAT=IAB1-6&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=viajes_y_sabores_lovetv&content_channel_name=Viajes_y_sabores&content_livestream=1&ads.vidaa_ads_param=1190602996&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=8427
 
 #EXTINF:-1 cuid="395" tvg-name="" tvg-id="" tvg-logo="https://canvas-lb.tubitv.com/opts/0q-jutLap8eUeg==/d2ad86e1-c1b3-4758-abec-a75aabd439d0/CHgQeDoFMS4xLjdAAQ==" group-logo="https://cdn-icons-png.freepik.com/512/8376/8376891.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Travel + Adventure WBtv (vᴘɴ 🇺🇸)
 https://live-manifest.production-public.tubi.io/live/399519f7-b848-4c8e-aaac-884546a1d916/playlist.m3u8
@@ -794,7 +800,7 @@ https://bit.ly/3QLfTvi?profile=inspirationLinks.m3u8
 
 #EXTINF:-1 cuid="411" tvg-name="AWE 🇺🇸" tvg-id="AWE.A.Wealth.of.Entertainment.HD.us2" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Carbon_Integration_Station_Image_Update/s117260_lw_h8_aa.png" group-logo="https://cdn-icons-png.freepik.com/512/7396/7396628.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ AWE 🇺🇸
 https://aweencore-tcl.amagi.tv/playlist.m3u8
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/awe-encore/playlist.m3u8?ads.vf=bLfQxpbhE6y
++https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/awe-encore/playlist.m3u8?ads.vf=bLfQxpbhE6y
 
 #EXTINF:-1 cuid="412" tvg-name="Superyacht tv 🇺🇸" tvg-logo="https://superyacht.tv/wp-content/uploads/2022/06/Logo-Superyacht-tv-white-1536x163.png" group-logo="https://cdn-icons-png.freepik.com/512/7396/7396628.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Superyacht tv 🇺🇸
 https://sy.wns.live/hls/stream.m3u8
@@ -852,7 +858,7 @@ https://the-boat-show-ita-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b74
 https://live-manifest.production-public.tubi.io/live/01eff731-e659-4011-9c28-bc1e7b0d8151/playlist.m3u8
 
 #EXTINF:-1 cuid="428" tvg-name="¡HOLA! Play 🇪🇸" tvg-id="ES:.¡HOLA!.Play.be" tvg-logo="https://tvpmlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/70/02/48/ESBA1400008NE_20210512T003430.png" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="Tv • Celebrities 🤩",☆ ¡HOLA! Play 🇪🇸
-https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8
+https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6433-playout/master.m3u8?ads.app_bundle=&ads.app_name=LG%20Channel%20Plus&ads.app_store_url=&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.device_lmt=&ads.device_model=&ads.did=&ads.fck=&ads.gdpr_consent=&ads.givn=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.market=es&ads.platform=lg_channelplus&ads.pod_type=playerpage_midroll&ads.rtv_channel_name=hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1_es&ads.rtv_content_id=6433&ads.rtv_language=es&ads.viewsize=&channel_id=6433&disable_subtitles=true&publishing_platform_id=2&tenant_identifier=rtv
 
 #EXTINF:-1 cuid="429" tvg-name="Imagen TV+ 🇲🇽" tvg-id="64e35aff6b1fdb0008ea8441" tvg-logo="https://images.pluto.tv/channels/64e35aff6b1fdb0008ea8441/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="Tv • Celebrities 🤩",☆ Imagen TV+ 🇲🇽
 https://jmp2.uk/plu-64e35aff6b1fdb0008ea8441.m3u8
@@ -882,11 +888,11 @@ https://d3f4oii5n0oeqi.cloudfront.net/11701/88814610a/hls/master.m3u8?includeAss
 https://connection3-ent-br.tcl.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 cuid="437" tvg-name="GQ" tvg-id="66f55d205e4a6e0008c2b92b" tvg-logo="https://images-fio.6play.fr/v2/images/4243132/raw?auto=webp&blur=0&fit=max&height=180&interlace=1&optimize=high&width=320&hash=b1c989286073c995064ac876410a316a37c99bcc" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="Tv • Celebrities 🤩",☆ Incroyables Transformations 🇫🇷
-https://jmp2.uk/plu-66f55d205e4a6e0008c2b92b.m3u8
++https://jmp2.uk/plu-66f55d205e4a6e0008c2b92b.m3u8
 
 
 #EXTINF:-1 cuid="438" tvg-name="" tvg-id="66f55cf2483d460008f68746" tvg-logo="https://images.pluto.tv/channels/66f55cf2483d460008f68746/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="Tv • Celebrities 🤩",☆ Zone Interdite 🇫🇷
-https://jmp2.uk/plu-66f55cf2483d460008f68746.m3u8
++https://jmp2.uk/plu-66f55cf2483d460008f68746.m3u8
 
 #EXTINF:-1 cuid="439" tvg-name="Popstar! TV 🇺🇸" tvg-id="FRBD4100002R7" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/popstartv.webp" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="Tv • Celebrities 🤩",☆ Popstar! TV 🇺🇸
 https://is.gd/56CFLD?FRBD4100002R7.m3u8
@@ -957,7 +963,7 @@ https://jmp2.uk/stvp-CABD1700002R4
 https://amg00793-bbcstudios-amg00793c4-lg-us-2527.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8min-lgus/playlist.m3u8
 
 #EXTINF:-1 cuid="445" tvg-name="The ChatShow 🇬🇧" tvg-id="UK:.The.Chat.Show.Channel.be" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/TheChatShow.webp" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Shows 📺",☆ The ChatShow 🇬🇧
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8
++https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8
 
 #EXTINF:-1 cuid="446" tvg-name="The Graham Norton Show 🇬🇧" tvg-id="66166ce7aec96800080f6bd3" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4000027F_20240214T034922SQUARE.png_20240214034923.png" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Shows 📺",☆ The Graham Norton Show 🇬🇧
 https://jmp2.uk/plu-66166ce7aec96800080f6bd3.m3u8
@@ -1188,7 +1194,7 @@ https://jmp2.uk/stvp-USBA300035FV
 https://jmp2.uk/plu-604f8f8622166000071a929f.m3u8
 
 #EXTINF:-1 cuid="487" tvg-name="Ebony Drama by Lionsgate 🇺🇸" tvg-id="6675c713fc3a46000863dde7" tvg-logo="https://images.pluto.tv/channels/6675c713fc3a46000863dde7/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Series 📺",☆ Ebony Drama by Lionsgate 🇺🇸
-https://jmp2.uk/plu-6675c713fc3a46000863dde7.m3u8
+https://jmp2.uk/rok-d0c6ac240cb8529992ee3340e5b7f102.m3u8
 
 #EXTINF:-1 cuid="488" tvg-name="her Sphere by Lionsgate 🇺🇸" tvg-id="plex.tv.HerSphere.by.Lionsgate.plex" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/HerSphereLionsgate.webp" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Series 📺",☆ her Sphere by Lionsgate 🇺🇸
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-hersphere-lgus/playlist.m3u8
@@ -1498,10 +1504,10 @@ https://jmp2.uk/stvp-FRBC9000041F
 ---
 
 #EXTINF:-1 cuid="548" tvg-name="Channel 1 🇧🇷" tvg-logo="https://channel1.ipgotv.top/LOGO_CH1.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ Channel 1 🇧🇷
-https://stmv2.painelvideocast.com.br/movies1/movies1/playlist.m3u8
+https://stmv2.srvif.com/movies1/movies1/playlist.m3u8
 
 #EXTINF:-1 cuid="549" tvg-name="1980 Channel 🇧🇷" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/1980.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ 1980 Channel 🇧🇷
-https://stmv2.painelvideocast.com.br/channel80/channel80/playlist.m3u8
+https://stmv1.srvif.com/channel80s/channel80s/playlist.m3u8
 
 #EXTINF:-1 cuid="550" tvg-name="Sessão Trash" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/SessaoTrash.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ Sessão Trash 🇧🇷
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/4ddd716806a344f397c726a9dcdb7908/playlist.m3u8
@@ -1893,7 +1899,7 @@ https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
 =====================❖========================
 
 #EXTINF:-1 cuid="671" tvg-name="Dark Shadows" tvg-id="5ef3958c66ac540007d6e6a7" tvg-logo="https://images.pluto.tv/channels/5ef3958c66ac540007d6e6a7/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/256/8592/8592326.png" group-title="Films • Terror & Sci-Fi 😱",☆ Dark Shadows 🇺🇸
-https://jmp2.uk/plu-5ef3958c66ac540007d6e6a7.m3u8
++https://jmp2.uk/plu-5ef3958c66ac540007d6e6a7.m3u8
 
 #EXTINF:-1 cuid="673" tvg-name="Horror Stories by WB" tvg-id="plex.tv.Horror.Stories.plex" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/horror_stories.png" group-logo="https://cdn-icons-png.freepik.com/256/8592/8592326.png" group-title="Films • Terror & Sci-Fi 😱",☆ Horror Stories by WB  (vᴘɴ 🇺🇸)
 +https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-66b136d2a9ef8c41ec0841ae/?X-Plex-Token=xePfG98DiSxDoEPoY91x
@@ -1916,7 +1922,8 @@ https://jmp2.uk/stvp-USBC100001175
 #EXTINF:-1 cuid="679" tvg-name="Wedo Movies 🇬🇧 [xɪᴀᴏᴍɪ]" tvg-id="GBBA3300050RG" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA3300050RG_20220323T071656SQUARE.png_20220323071659.png" group-logo="https://cdn-icons-png.freepik.com/256/8592/8592326.png" group-title="Films • Terror & Sci-Fi 😱",☆ Wedo Movies 🇬🇧
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00735-videosolutionsa-movies4free-xiaomi/playlist.m3u8
 
-#EXTINF:-1 cuid="680" tvg-name="IFC Films Picks 🇺🇸" tvg-id="plex.tv.IFC.Films.Picks.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/amc_ifc_picks.png" group-logo="https://cdn-icons-png.freepik.com/256/8592/8592326.png" group-title="Films • Terror & Sci-Fi 😱",☆ IFC Films Picks 🇺🇸
+#EXTINF:-1 cuid="680" tvg-name="IFC Films Picks 🇺🇸" tvg-id="plex.tv.IFC.Films.Picks.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/amc_ifc_picks.png" group-logo="https://cdn-icons-png.freepik.com/256/8592/8592326.png" group-title="Films • Terror & Sci-Fi 😱",☆ IFC Films Picks (vpn 🇺🇸)
+https://jmp2.uk/plex-6a1610bebdf296985fd95603-5fc705eb052f6f002ef46057.m3u8
 https://amc-ifc-films-picks-1-us.tablo.wurl.tv/playlist.m3u8
 
 
@@ -1924,7 +1931,7 @@ https://amc-ifc-films-picks-1-us.tablo.wurl.tv/playlist.m3u8
 https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
 
 #EXTINF:-1 cuid="682" tvg-name="American Horrors 🇺🇸" tvg-id="AmericanHorrors.us" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/americanhorrors.webp" group-logo="https://cdn-icons-png.freepik.com/256/8592/8592326.png" group-title="Films • Terror & Sci-Fi 😱",☆ American Horrors 🇺🇸
-http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
++http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 
 #EXTINF:-1 cuid="683" tvg-name="Bizzarro Movies 🇮🇹🇺🇸" tvg-id="ITBA3300024IU" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA3300024IU_20240214T034959SQUARE.png_20240214034959.png" group-logo="https://cdn-icons-png.freepik.com/256/8592/8592326.png" group-title="Films • Terror & Sci-Fi 😱",☆ Cine Aliens 🇮🇹🇺🇸
 https://jmp2.uk/stvp-ITBA3300024IU
@@ -2043,7 +2050,7 @@ https://jmp2.uk/stvp-USBC1300012VK
 =====================❖========================
 
 #EXTINF:-1 cuid="" tvg-name="Sony One Clássicos 🇧🇷" tvg-logo="https://play-lh.googleusercontent.com/7DRaDczy1zOuBcLdixMRf_NAxAFq6BuNJ1OQdlmN-nuSWfGYj_phTEpa_PiFqHxMRF_-=w0" group-logo="https://cdn-icons-png.freepik.com/256/2013/2013355.png" group-title="Films • Clássicos & Western 🤠",☆ Sony One Clássicos 🇧🇷
-https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8
++https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 cuid="739" tvg-name="Samuel Goldwyn Classics 🇺🇸" tvg-id="plex.tv.Classic.Cinema.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Freevee_ClassicCinema_1920x1080._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/256/2013/2013355.png" group-title="Films • Clássicos & Western 🤠",☆ Classic Cinema (vpn 🇺🇸)
 https://live-manifest.production-public.tubi.io/live/c9a11be6-98bc-4a1b-a8f0-6236bffa7286/playlist.m3u8
@@ -2185,15 +2192,6 @@ https://bozztv.com/gusa/gusa-tvsdriveinmovie/tracks-v1a1/mono.m3u8
 🌈DOC & HISTORY 🇧🇷
 =====================❖========================
 
-#EXTINF:-1 cuid="789" tvg-name="" tvg-id="64c0d697b0cf5c000824e5d9" tvg-logo="https://images.pluto.tv/channels/64c0d697b0cf5c000824e5d9/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ U&The Past 🇬🇧
-+https://jmp2.uk/plu-64c0d697b0cf5c000824e5d9.m3u8
-
-#EXTINF:-1 cuid="786" tvg-name="Space Live" tvg-id="GB3800007C5" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3800007C5_20251209T004625SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Space Live Powered by Sen
-https://jmp2.uk/stvp-GB3800007C5
-
-#EXTINF:-1 cuid="787" tvg-name="Curiosity Now" tvg-id="UK:.Curiosity.Now.be" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900010X3_20220824T022304SQUARE.png_20220824022305.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Curiosity Now
-https://amg00170-amg00170c1-lg-us-3478.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynow-lgus/playlist.m3u8?vpnusa
-
 #EXTINF:-1 cuid="788" tvg-name="Hallo! doc" tvg-id="" tvg-logo="https://hallo.tv.br/img/DOC.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Hallo! Doc 🇧🇷
 https://eitvplay.appmembers.com.br/event162/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 
@@ -2222,6 +2220,18 @@ https://s8host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b
 🌈DOC & HISTORY 🇺🇸
 =====================❖========================
 
+#EXTINF:-1 cuid="833" tvg-name="" tvg-id="Galxy.distro" tvg-logo="https://i.imgur.com/iuosgyp.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆,Galxy TV 🇺🇸
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=82
+
+#EXTINF:-1 cuid="789" tvg-name="" tvg-id="64c0d697b0cf5c000824e5d9" tvg-logo="https://images.pluto.tv/channels/64c0d697b0cf5c000824e5d9/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ U&The Past 🇬🇧
++https://jmp2.uk/plu-64c0d697b0cf5c000824e5d9.m3u8
+
+#EXTINF:-1 cuid="786" tvg-name="Space Live" tvg-id="GB3800007C5" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3800007C5_20251209T004625SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Space Live Powered by Sen
+https://jmp2.uk/stvp-GB3800007C5
+
+#EXTINF:-1 cuid="787" tvg-name="Curiosity Now" tvg-id="UK:.Curiosity.Now.be" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900010X3_20220824T022304SQUARE.png_20220824022305.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Curiosity Now
+https://amg00170-amg00170c1-lg-us-3478.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynow-lgus/playlist.m3u8?vpnusa
+
 #EXTINF:-1 cuid="796" tvg-name="" tvg-id="plex.tv.True.History.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f37684ab-5eb6-48dd-8999-fbb6345689d4/1500x1000-DarkBG.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ True History 🇺🇸
 +https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-614398a08f30fa61e0da7c97.m3u8?X-Plex-Client-Identifier=xgkz9ui5tipdsflhzmh1ar3h&X-Plex-Client-Platform=Chrome&X-Plex-Token=pAYwv6yWYjbLp7fkRvGU
 https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-614398a08f30fa61e0da7c97.m3u8
@@ -2242,7 +2252,7 @@ https://jmp2.uk/plu-650315163a0d700008bb07f8.m3u8
 https://dkaiai6digij6.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0b4k8pos9f7h8/Lights_Legends_Icons.m3u8
 https://jmp2.uk/stvp-US26000201N
 
-#EXTINF:-1 cuid="805" tvg-name="CGTN Documentary 🇺🇸" tvg-id="CGTN.Documentary.distro" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/CGTNDoc.webp?raw=true" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ CGTN Documentary 🇺🇸
+#EXTINF:-1 cuid="805" tvg-name="CGTN Documentary 🇺🇸" tvg-id="CGTN.Documentary.distro" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/CGTNDoc.webp?raw=true" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ CGTN Documentary (vpn 🇺🇸)
 https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 
 #EXTINF:-1 cuid="807" tvg-name="REELZ Famous & Infamous 🇺🇸 [ᴛυʙɪ]" tvg-id="USBB3200001MG" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8bcf761d-cf7d-4ee5-84f8-985dcef2cf78/REELZ_Famous_Infamous_1500x1000_Logo_Light_-_Kenneth_Kirtley.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ REELZ Famous & Infamous 🇺🇸
@@ -2266,8 +2276,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantllc-historytime-lgca/p
 #EXTINF:-1 cuid="812" tvg-name="Intervention by A&E 🇺🇸" tvg-id="GB2700002F7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acee4d52-4641-4ccf-bae2-120bec86f481/Intervention_COLOR_WIDE_logo.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Intervention by A&E 🇺🇸
 https://amg00276-aenetwork-amg00276c17-lg-ca-7271.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-interventionsubfeedall-lgca/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]
 
-#EXTINF:-1 cuid="813" tvg-name="PBS Digital Studios 🇺🇸" tvg-id="USBB800001O7" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB800001O7_20250325T020244SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ PBS Digital Studios 🇺🇸
-https://jmp2.uk/stvp-USBB800001O7
+#EXTINF:-1 cuid="813" tvg-name="PBS Digital Studios 🇺🇸" tvg-id="USBB800001O7" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB800001O7_20250325T020244SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ PBS Digital Studios (vpn 🇺🇸)
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992244&ads.xumo_streamId=99992244&ads.channelId=99992244&ads.inventory_router_id=377&ads.csid=lgchannels_br_pbs_ssai&ads.channelName=&ads.xumo_contentName=PBS&ads.xumo_contentId=110&ads.xumo_providerName=PBS&ads.xumo_providerId=110&ads.content_category=IAB1-7&ads.content_genre=television&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads._fw_content_genre=television&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL]
 
 #EXTINF:-1 cuid="814" tvg-name="" tvg-id="10953" tvg-id="titanic-tv" tvg-logo="https://d14c63magvk61v.cloudfront.net/hls/22719/titanic-tv/logo_20191213_193719.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ The Titanic Channel 🇺🇸
 +https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/titanic-tv/master.m3u8
@@ -2297,7 +2307,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-inwonderhd-xi
 https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
 
 #EXTINF:-1 cuid="823" tvg-name="Doc+ 🇺🇸" tvg-id="CABC2300019UD" tvg-logo="https://image.xumo.com/v1/channels/channel/99991638/168x168.png?type=color_onBlack" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Doc+ 🇺🇸
-https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/de43b575-6d7e-4fd2-88fb-0a294bbdbbdc/4.m3u8
++https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/de43b575-6d7e-4fd2-88fb-0a294bbdbbdc/4.m3u8
 
 #EXTINF:-1 cuid="824" tvg-name="Documentary+" tvg-id="USAJ3504701A" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f9a845dc-b33b-49af-b7dd-1de1b50a61d3/documentaryplus_logo_dark_1_.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Documentary+ 🇺🇸
 https://linear-887.frequency.stream/mt/documentaryplus/887/hls/master/playlist.m3u8
@@ -2329,6 +2339,8 @@ https://jmp2.uk/plu-657883cab228b700084414b3.m3u8
 
 #EXTINF:-1 cuid="833" tvg-name="Military 🇺🇸" tvg-id="5bb3fea0f711fd76340eebff" tvg-logo="https://images.pluto.tv/channels/5bb3fea0f711fd76340eebff/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Military 🇺🇸
 https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8
+
+
 
 
 
@@ -2992,8 +3004,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoorchanne
 #EXTINF:-1 cuid="1424" tvg-name="Outdoor Action tv 🇺🇸 [xɪᴀᴏᴍɪ]" tvg-logo="https://play-lh.googleusercontent.com/vg29-dGpzrOGcVy2kmSQX-qlynqJiIp49dB4YZERAsZOlBsN6TzTXKb2SIA4Ac8SBZSc=w0" group-logo="https://cdn-icons-png.freepik.com/512/1729/1729079.png?ga=GA1.1.1708404123.1771428954" group-title="Sports • Hunt & Fishing 🐗🎣",☆ Outdoor Action tv 🇺🇸
 https://careco-outdoor-action-1-eu.xiaomi.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 cuid="1425" tvg-name="MeatEater" tvg-id="5d4af39510fd17b31a528eda" tvg-logo="https://images.ctfassets.net/pujs1b1v0165/4FPALMSU5b60iPSLR34y6H/360203fd9e4d2e968d4d7093d0b08822/ME_Podcast_MeatEater-firstlite.jpg" group-logo="https://cdn-icons-png.freepik.com/512/1729/1729079.png?ga=GA1.1.1708404123.1771428954" group-title="Sports • Hunt & Fishing 🐗🎣",☆ MeatEater 🇺🇸
-https://amg01201-amg01201c35-cineverse-us-3139.playouts.now.amagi.tv/playlist/amg01201-cinedigmentertainment-meateater-cineverseus/playlist.m3u8
+#EXTINF:-1 cuid="1425" tvg-name="MeatEater" tvg-id="5d4af39510fd17b31a528eda" tvg-logo="https://images.ctfassets.net/pujs1b1v0165/4FPALMSU5b60iPSLR34y6H/360203fd9e4d2e968d4d7093d0b08822/ME_Podcast_MeatEater-firstlite.jpg" group-logo="https://cdn-icons-png.freepik.com/512/1729/1729079.png?ga=GA1.1.1708404123.1771428954" group-title="Sports • Hunt & Fishing 🐗🎣",☆ MeatEater (vpn 🇺🇸)
+https://linear-934.frequency.stream/dist/vizio/934/hls/master/playlist.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ3NjAzNTQxNTR9
 
 #EXTINF:-1 cuid="1426" tvg-name="Waypoint TV 🇺🇸" tvg-id="plex.tv.Waypoint.TV.plex" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Carbon_Integration_Station_Image_Update/Waypoint_ChannelLogo_Freevee_1920_1080.png" group-logo="https://cdn-icons-png.freepik.com/512/1729/1729079.png?ga=GA1.1.1708404123.1771428954" group-title="Sports • Hunt & Fishing 🐗🎣",☆ Waypoint TV 🇺🇸
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991358
@@ -3285,7 +3297,7 @@ https://jmp2.uk/stvp-USAJ2200023Z0
 #EXTINF:-1 cuid="1498" tvg-name="Unbeaten Sports Channel 🇺🇸" tvg-id="plex.tv.Unbeaten.plex" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Carbon_Integration_Station_Image_Update/Unbeaten_1920x1080_logo.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ Unbeaten Sports Channel 🇺🇸
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeaten-xiaomi/playlist.m3u8
 
-#EXTINF:-1 cuid="1499" tvg-name="European League of Football 🇺🇸" tvg-id="HBCUGO.SPORTS.us2" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/HBCUGO_16x9_White._SL170_FMpng_.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ HBCU GO Sports 🇺🇸
+#EXTINF:-1 cuid="1499" tvg-name="European League of Football 🇺🇸" tvg-id="HBCUGO.SPORTS.us2" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/HBCUGO_16x9_White._SL170_FMpng_.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ HBCU GO Sports (vpn 🇺🇸)
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-631a212e82b744e0309aa56e.m3u8
 
 #EXTINF:-1 cuid="1500" tvg-name="Cowboy+ Sports" tvg-id="" tvg-logo="https://canvas-lb.tubitv.com/opts/u4W97Evqtq5RMQ==/3f8686fa-f328-4833-a8f1-c055986fdcdd/CHgQeDoFMS4xLjlAAQ==" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ Cowboy+ Sports 🇺🇸
@@ -3334,8 +3346,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-dazntv-lgca/playlist.m3u
 #EXTINF:-1 cuid="1510" tvg-name="FloHockey 24/7" tvg-id="NO:.FloHockey.24/7.be" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/FloHockey_Station_Logo_Art_Fallback_Image._SL500_FMpng_.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ FloHockey 24/7 🇺🇸
 https://amg02278-amg02278c6-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg02278-amg02278c6-amgplt0023/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=FloSports%20Inc
 
-#EXTINF:-1 cuid="1512" tvg-name="FTF.Sports" tvg-id="plex.tv.FTF.Sports.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa1c5515-a30f-4790-a384-ca23a3ba0740/FTFSportsWHT.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ FTF Sports 🇩🇪
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/ftf/FTF_SCTE_B.m3u8?ads.vf=ouqJUqYkzMC
+#EXTINF:-1 cuid="1512" tvg-name="FTF.Sports" tvg-id="plex.tv.FTF.Sports.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa1c5515-a30f-4790-a384-ca23a3ba0740/FTFSportsWHT.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ FTF Sports 🇩🇪 (vpn 🇺🇸)
+https://jmp2.uk/plex-697140a85d851f5e69414688-605a309dc5acdc002c7a20aa.m3u8
 
 #EXTINF:-1 cuid="1513" tvg-name="DAZN Womens Football 🇬🇧 [ᴛυʙɪ]" tvg-id="ATBC4700001JX" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBC4700001JX_20250610T010306SQUARE.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ DAZN Fast+
 +https://jmp2.uk/stvp-ATBC4700001JX
@@ -3527,7 +3539,7 @@ https://amg01444-amg01444c3-localnow-us-3483.playouts.now.amagi.tv/playlist/amg0
 https://amg01444-amg01444c3-freelivesports-emea-11542.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01444-tennischannelfast-pickleball-freelivesportsemea/playlist.m3u8?channel_name=Pickleball%20TV&content_genre=Sport%2CTennis&ic=IAB17%2CIAB17-40&rating=G&language=US&provider=FreeLiveSports&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&gdpr_consent=[CONSENT_STRING]&coppa=0&content_livestream=1&p=sportstribal&url=[REF]&lmt=[LAT]&did=[DEVICE_ID]
 
 #EXTINF:-1 cuid="1680" tvg-name="PickleTV" tvg-id="plex.tv.PickleTV.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9bcbd116-5f47-4868-a002-5dbc5ecf5ed7/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png" group-logo="https://cdn-icons-png.freepik.com/512/18650/18650951.png" group-title="Sports • Tennis 🎾🏸🏓",☆ PickleTV 🇺🇸
-https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8
++https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8
 
 
 
@@ -3674,6 +3686,7 @@ https://linear-916.frequency.stream/dist/vizio/916/hls/master/playlist.m3u8?ads.
 https://a-cdn.klowdtv.com/live2/nautical_720p/chunks.m3u8?wowzasessionid=@iprtlk
 
 #EXTINF:-1 cuid="1760" tvg-name="Red Bull TV 🇺🇸" tvg-id="UK:.Red.Bull.TV.be" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/red_bull_us.png" group-logo="https://cdn-icons-png.freepik.com/512/5971/5971575.png" group-title="Sports • Radical 🏄⛷️",☆ Red Bull TV 🇺🇸
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/7f1acf7c00bf4d13a0170e0e8c4bcf3b/playlist.m3u8
 http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 
 #EXTINF:-1 cuid="1761" tvg-name="Infast 🇺🇸" tvg-id="USBA300022JX" tvg-logo="https://cdn.prod.website-files.com/66674f5e1df7751fcf01ae62/66bcf02e2df833b1662d7069_INFAST.png" group-logo="https://cdn-icons-png.freepik.com/512/5971/5971575.png" group-title="Sports • Radical 🏄⛷️",☆ Infast 🇺🇸
@@ -3705,7 +3718,7 @@ https://is.gd/SwgJ8x?5e20b730f2f8d5003d739db7-652875586425fdb1f32d2169.m3u8
 https://dr4jwhk0sty71.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/STIRR-MuxIP-SurfingPlus/444.m3u8
 
 #EXTINF:-1 cuid="1770" tvg-name="Surfer 🇺🇸 🏄" tvg-id="plex.tv.Surf.Cinema.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png" group-logo="https://cdn-icons-png.freepik.com/512/5971/5971575.png" group-title="Sports • Radical 🏄⛷️",☆ Surf Cinema 🇺🇸 🏄
-https://amg13231-actve-amg13231c4-samsung-nz-3093.playouts.now.amagi.tv/playlist/amg13231-actvefast-surfer-samsungnz/playlist.m3u8
++https://amg13231-actve-amg13231c4-samsung-nz-3093.playouts.now.amagi.tv/playlist/amg13231-actvefast-surfer-samsungnz/playlist.m3u8
 
 #EXTINF:-1 cuid="1771" tvg-name="Surf Channel 🇪🇸 🏄" tvg-id="ES:.Surf.Channel.be" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/SurfChannel.webp" group-logo="https://cdn-icons-png.freepik.com/512/5971/5971575.png" group-title="Sports • Radical 🏄⛷️",☆ Surf Channel 🇪🇸 🏄
 https://jmp2.uk/stvp-ES3400002PY
@@ -3925,7 +3938,7 @@ https://amg16186-amg16186c1-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 
 
 #EXTINF:-1 cuid="1803" tvg-name="Kozoom 🇺🇸" tvg-logo="https://tv.kozoom.com/favicon.ico" group-logo="https://cdn-icons-png.freepik.com/512/531/531170.png" group-title="Sports •  Billard & Snooker 🎱",☆ Kozoom 🇺🇸
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01743-sportstribal-kozoom-sportstribal/playlist.m3u8
++https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01743-sportstribal-kozoom-sportstribal/playlist.m3u8
 
 #EXTINF:-1 cuid="1804" tvg-name="Billiards+ 🇺🇸" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/BilliardsPlus.webp" group-logo="https://cdn-icons-png.freepik.com/512/531/531170.png" group-title="Sports •  Billard & Snooker 🎱",☆ Billiards+ 🇺🇸
 +https://lte.wiseplayout.com/WiseM3U8_18/master.m3u8
@@ -3987,6 +4000,7 @@ https://1621590671.rsc.cdn77.org/HLS/BILLIARDTV_SCTE.m3u8
 =====================❖========================
 
 #EXTINF:-1 cuid="1814" tvg-name="tiktok" tvg-id="" tvg-logo="https://radioink.com/wp-content/uploads/2021/05/Tik-Tok.jpg" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • Diversos",☆ TIKTOK Radio by Stingray
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/0fabf47f68dc4f97932c5a04c5a2ae09/playlist.m3u8
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
 
 #EXTINF:-1 cuid="1815" tvg-name="Stingray Movie Music" tvg-id="64240d00dbdaaa00085bc5e2" tvg-logo="https://images.pluto.tv/channels/64240d00dbdaaa00085bc5e2/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • Diversos",☆ Movie Music
@@ -4067,7 +4081,7 @@ https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8
 https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index_1.m3u8
 
 #EXTINF:-1 cuid="1903" tvg-name="Rockola tv" tvg-logo="https://www.freecast.com/_next/image?url=https%3A%2F%2Fd3e3bui7xn67l.cloudfront.net%2Fcms_media%2Fmedia%2Flive%2Fchannel%2F0a1d51ea-22ca-42cd-8afb-de4a2db1116c-1678921793.94842.256x256.jpg&w=384&q=75" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • Diversos",☆ Rockola tv
-https://e46fa4a445464f8a9150fa7d510eb85c.mediatailor.us-west-2.amazonaws.com/v1/manifest/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp/f1e41991-852e-4879-9352-73da780e9230/2.m3u8
++https://e46fa4a445464f8a9150fa7d510eb85c.mediatailor.us-west-2.amazonaws.com/v1/manifest/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp/f1e41991-852e-4879-9352-73da780e9230/2.m3u8
 
 =====================❖========================
 
