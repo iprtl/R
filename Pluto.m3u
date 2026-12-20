@@ -2300,7 +2300,7 @@ https://jmp2.uk/plu-6319ee0cf78bb10007ee5e6b.m3u8
 #EXTINF:-1 cuid="820" tvg-name="Wonder tv 🇺🇸" tvg-id="plex.tv.Wonder.plex" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wonder-logo.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Wonder tv 🇺🇸
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wonder-tcl/playlist.m3u8
 
-#EXTINF:-1 cuid="821" tvg-name="Inwonder tv 🇺🇸 [xɪᴀᴏᴍɪ]" tvg-id="USBA300023G8" tvg-logo="https://static-us-east-2-fastly-a.www.philo.com/images/channel_logos/INWONUS/large.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Inwonder tv 🇺🇸 [xɪᴀᴏᴍɪ]
+#EXTINF:-1 cuid="821" tvg-name="Inwonder tv 🇺🇸 [xɪᴀᴏᴍɪ]" tvg-id="USBA300023G8" tvg-logo="https://static-us-east-2-fastly-a.www.philo.com/images/channel_logos/INWONUS/large.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Inwonder tv 🇺🇸
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-inwonderhd-xiaomi/playlist.m3u8
 
 #EXTINF:-1 cuid="822" tvg-name="Smithsonian Channel Selects 🇺🇸" tvg-id="5f21ea08007a49000762d349" tvg-logo="https://images.pluto.tv/channels//5f21ea08007a49000762d349/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Smithsonian Channel Selects 🇺🇸
@@ -3335,6 +3335,10 @@ https://bit.ly/3u6nprG?USBA300034DB.m3u8
 #EXTINF:-1 cuid="1509" tvg-name="Goal TV" tvg-id="Goal.TV.us" tvg-logo="https://www.tineye.com/api/v1/query/f81e68b54adb22ec2242c97d9cabfc7460e96801" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ Goal TV 🇺🇸
 https://streams2.sofast.tv/ptnr-khabriya/title-Goal_TV_khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/42c099e0-2600-480e-827e-f0a2439d43ba/master.m3u8
 
+#EXTINF:-1 cuid="1788" tvg-name="Unbeaten Sports Channel 🇺🇸" tvg-id="639b549d69e63c0007854fa0" tvg-logo="https://images.pluto.tv/channels/639b549d69e63c0007854fa0/colorLogoPNG.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ Unbeaten Sports Channel 🇺🇸
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeatengb-lggb/playlist.m3u8
+https://jmp2.uk/stvp-CA11000032G
+
 
 #EXTINF:-1 cuid="1510" tvg-name="Trace Sport Stars 🇺🇸" tvg-id="IN8000085E" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/3/30/Trace_Sport_Stars_(2013-.n.v.).png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ Trace Sport Stars 🇺🇸
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
@@ -3530,6 +3534,7 @@ https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
 https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-6761f91555e174e95ccc4e4c.m3u8
 
 #EXTINF:-1 cuid="1681" tvg-name="Tennis tv" tvg-id="UK:.Tennis.TV.be" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/829754629ab517a89117db405e1bbe01.webp" group-logo="https://cdn-icons-png.freepik.com/512/18650/18650951.png" group-title="Sports • Tennis 🎾🏸🏓",☆ Tennis tv 🇺🇸 
+https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8?channel_name=Tennis%20TV&content_genre=Sport%2CTennis&ic=IAB17%2CIAB17-40&provider=FreeLiveSports&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&gdpr_consent=[CONSENT_STRING]&coppa=0&content_livestream=1&p=sportstribal&language=en&url=[REF]&lmt=[LAT]&did=[DEVICE_ID]
 https://amg01470-amg01470c1-samsung-br-4768.playouts.now.amagi.tv/1080p/index.m3u8
 
 ---
@@ -3540,6 +3545,9 @@ https://amg01444-amg01444c3-freelivesports-emea-11542.playouts.now.amagi.tv/ts-e
 
 #EXTINF:-1 cuid="1680" tvg-name="PickleTV" tvg-id="plex.tv.PickleTV.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9bcbd116-5f47-4868-a002-5dbc5ecf5ed7/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png" group-logo="https://cdn-icons-png.freepik.com/512/18650/18650951.png" group-title="Sports • Tennis 🎾🏸🏓",☆ PickleTV 🇺🇸
 +https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8
+
+#EXTINF:-1 cuid="1680" tvg-name="PickleTV" tvg-id="Pickleball.Now.in" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/timesgroup/Pickleball400x200.png" group-logo="https://cdn-icons-png.freepik.com/512/18650/18650951.png" group-title="Sports • Tennis 🎾🏸🏓",☆ Pickleball Now 🇺🇸
+https://amg00790-amg00790c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00790-amg00790c3-amgplt0173/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=Times%20Global%20Broadcasting%20Co.%20Ltd.
 
 
 
@@ -3596,6 +3604,8 @@ https://jmp2.uk/stvp-USBB400000145
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993009/hls/master.m3u8?ads.xumo_channelId=99993009&ads.xumo_streamId=99993009&ads.channelId=99993009&ads.asnw=535279&ads.afid=440667964&ads.sfid=23817285&ads.csid=lgchannels_us_versantgolfpass_ssai_cro&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_language=en&ads._fw_content_rating=TV-14&ads.xumo_contentId=4292&ads.xumo_contentName=VersantGOLFPASS&ads.xumo_providerId=4292&ads.xumo_providerName=VersantGOLFPASS&ads.appName=lgchannels&ads._fw_deviceType=3-Connected_TV&ads._fw_vcid2=512116:[IFA]&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_ifa_type=dpid&ads._fw_did=[IFA]&ads.givn=[NONCE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[APP_BUNDLE]&ads._fw_app_store_url=[APP_STOREURL]
 
 
+#EXTINF:-1 cuid="1714" tvg-name="Golf Network" tvg-id="Golf.Network.distro" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202603/14003_720p_f_16x9.webp?v=1772695850" group-logo="https://cdn-icons-png.freepik.com/512/7869/7869283.png" group-title="Sports • Golf 🏌️",☆ Golf Network 🇺🇸
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=69a93174afc6032e2903ee86&AV_CHANNEL_NAME=GOLF-NETWORK&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB17-15&AV_TITLE=GOLF-NETWORK&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Golf&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=GOLF-NETWORK&AV_CUSTOM17=Google--520678__86__14003__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-14003
 
 #EXTINF:-1 cuid="1716" tvg-name="Golf Nation 🇬🇧" tvg-logo="https://discover.golfnation.com/assets/imgs/icons/logo.svg" group-logo="https://cdn-icons-png.freepik.com/512/7869/7869283.png" group-title="Sports • Golf 🏌️",☆ Golf Nation 🇬🇧
 +https://now.golfnation.com/gnlive_1280x720.m3u8
@@ -3711,7 +3721,7 @@ https://horizonsports.b-cdn.net/horizonsports-global/playlist.m3u8?url=[REF]&lmt
 
 ---
 
-#EXTINF:-1 cuid="1681" tvg-name="Court Sports Network" tvg-id="plex.tv.World.Surf.League.24/7.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/WSL_Station_Logo_Art_White_1920_x_1080_px._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/18650/18650951.png" group-title="Sports • Tennis 🎾🏸🏓",☆ World surf League 24/7 🇺🇸 🏄
+#EXTINF:-1 cuid="1681" tvg-name="Court Sports Network" tvg-id="plex.tv.World.Surf.League.24/7.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/WSL_Station_Logo_Art_White_1920_x_1080_px._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/5971/5971575.png" group-title="Sports • Radical 🏄⛷️",☆ World surf League 24/7 🇺🇸 🏄
 https://is.gd/SwgJ8x?5e20b730f2f8d5003d739db7-652875586425fdb1f32d2169.m3u8
 
 #EXTINF:-1 cuid="1769" tvg-name="Surfing+ 🇺🇸 🏄" tvg-logo="https://vcz-ktest2-cloud-vodlix-com.b-cdn.net/u/ktest2/files/thumbs/2024/05/02/17146738219e46A2lfds-300x300-square.png" group-logo="https://cdn-icons-png.freepik.com/512/5971/5971575.png" group-title="Sports • Radical 🏄⛷️",☆ Surfing+ 🇺🇸 🏄
@@ -3810,10 +3820,6 @@ https://bit.ly/3NjCdK6?profile=inspirationLinks.m3u8
 #EXTINF:-1 cuid="1787" tvg-name="PFL MMA 🇺🇸" tvg-id="64f6180130ab3300083d896b" tvg-logo="https://images.pluto.tv/channels/64f6180130ab3300083d896b/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/1714/1714310.png" group-title="Sports • Combat & Box 🥊",☆ PFL MMA 🇺🇸
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 
-#EXTINF:-1 cuid="1788" tvg-name="Unbeaten Sports Channel 🇺🇸" tvg-id="639b549d69e63c0007854fa0" tvg-logo="https://images.pluto.tv/channels/639b549d69e63c0007854fa0/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/1714/1714310.png" group-title="Sports • Combat & Box 🥊",☆ Unbeaten Sports Channel 🇺🇸
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeatengb-lggb/playlist.m3u8
-https://jmp2.uk/stvp-CA11000032G
-
 #EXTINF:-1 cuid="1789" tvg-name="Strongman Champion League 🇺🇸" tvg-id="GBBC90001089" tvg-logo="https://images.pluto.tv/channels/5e1452156c07b50009d0230e/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/1714/1714310.png" group-title="Sports • Combat & Box 🥊",☆ Strongman Champion League 🇺🇸
 https://rightsboosterltd-scl-1-nl.samsung.wurl.tv/playlist.m3u8
 
@@ -3878,6 +3884,7 @@ https://amg00966-amg00966c1-distrotv-us-7706.playouts.now.amagi.tv/playlist/amg0
 =====================❖========================
 
 #EXTINF:-1 cuid="1796" tvg-name="Triton Poker 🇺🇸" tvg-id="661827ffe8fba800086b217d" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3083db91-a573-4a57-aa4b-5313378c4b7f/Triton_1500x1000_white_-_Eddie_Hunter-Higgins.png" group-logo="https://cdn-icons-png.freepik.com/512/5971/5971683.png" group-title="Sports • Poker 🃏",☆ Triton Poker 🇺🇸
+https://jmp2.uk/rok-3b1bd759566ea4c0fe9d7d6eb354d23d.m3u8
 https://jmp2.uk/plu-661827ffe8fba800086b217d.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-678fe95d389daa346544d501.m3u8
 https://dbrb49pjoymg4.cloudfront.net/10001/99951531/hls/master.m3u8?ads.xumo_channelId=99951531&ads.xumo_streamId=99951531&ads.channelId=99951531&ads.channelName=C15TritonPoker_us&ads.caid=C15TritonPoker&ads.csid=xumo_web_C15TritonPoker_ssai&ads.genre=Sport,Sports,SC&ads._fw_content_genre=Sport,Sports,SC&ads._fw_coppa=0&ads.xumo_contentId=4404&ads.xumo_contentName=C15TritonPoker&ads.xumo_providerId=4404&ads.xumo_providerName=C15TritonPoker&ads._fw_ifa_type=&ads._fw_did=3bea8bff-957d-47fd-b3db-fe5596ffe42f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
@@ -3893,6 +3900,7 @@ https://jmp2.uk/stvp-ATBD290000127
 https://jmp2.uk/plu-6080381ab7c9ea00074ec64c.m3u8
 
 #EXTINF:-1 cuid="1800" tvg-name="PokerGo 🇺🇸" tvg-id="5fc54366b04b2300072e31af" tvg-logo="https://images.pluto.tv/channels/5fc54366b04b2300072e31af/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/5971/5971683.png" group-title="Sports • Poker 🃏",☆ PokerGo 🇺🇸
+https://amg16186-amg16186c1-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg16186-amg16186c1-amgplt0201/playlist.m3u8?channel_name=PokerGo&content_genre=Poker%2CSport&ic=IAB17&rating=PG&language=US&provider=FreeLiveSports&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&gdpr_consent=[CONSENT_STRING]&coppa=0&content_livestream=1&p=sportstribal&url=[REF]&lmt=[LAT]&did=[DEVICE_ID]
 https://live-manifest.production-public.tubi.io/live/66b710ce-f250-41d7-a052-7c4353f5e77d/playlist.m3u8
 https://amg16186-amg16186c1-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg16186-amg16186c1-amgplt0201/playlist.m3u8?channel_name=PokerGo&content_genre=Poker%2CSport&ic=IAB17&rating=PG&language=US&provider=FreeLiveSports&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&gdpr_consent=[CONSENT_STRING]&coppa=0&content_livestream=1&p=sportstribal&url=[REF]&lmt=[LAT]&did=[DEVICE_ID]
 
@@ -3941,12 +3949,13 @@ https://amg16186-amg16186c1-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 +https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01743-sportstribal-kozoom-sportstribal/playlist.m3u8
 
 #EXTINF:-1 cuid="1804" tvg-name="Billiards+ 🇺🇸" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/BilliardsPlus.webp" group-logo="https://cdn-icons-png.freepik.com/512/531/531170.png" group-title="Sports •  Billard & Snooker 🎱",☆ Billiards+ 🇺🇸
-+https://lte.wiseplayout.com/WiseM3U8_18/master.m3u8
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67a2edffcbc7e69e5d05350c&AV_CHANNEL_NAME=BILLIARD-CHANNEL&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB17&AV_TITLE=BILLIARD-CHANNEL&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Billiards&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=BILLIARD-CHANNEL&AV_CUSTOM17=Google--520678__86__13588__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-13588
 
 #EXTINF:-1 cuid="1805" tvg-name="World Billiards tv 🇺🇸" tvg-id="KRBC3200011N3" tvg-logo="https://provider-static.plex.tv/epg/cms/production/55d069fe-0219-447a-a712-e3ecaed26241/_Plex__WBT_Logo_Dark_Mode.png" group-logo="https://cdn-icons-png.freepik.com/512/531/531170.png" group-title="Sports •  Billard & Snooker 🎱",☆ World Billiards tv 🇺🇸
 https://bit.ly/3JYZmO5?profile=inspirationLinks.m3u8
 
 #EXTINF:-1 cuid="1806" tvg-name="Billiard TV 🇺🇸" tvg-id="65df112b66eec8000897b965" tvg-logo="https://images.pluto.tv/channels/65df112b66eec8000897b965/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/531/531170.png" group-title="Sports •  Billard & Snooker 🎱",☆ Billiard TV 🇺🇸
+https://jmp2.uk/rok-0b4814b9a5e53029e2b9aba64ddc1df0.m3u8
 https://1621590671.rsc.cdn77.org/HLS/BILLIARDTV_SCTE.m3u8
 
 
@@ -4187,29 +4196,29 @@ https://jmp2.uk/plu-623a1b5188ecdc0007c9ef5a.m3u8
 #EXTINF:-1 cuid="1879" tvg-name="MTV Love Music" tvg-id="65410176770cf1000866bf31" tvg-logo="https://images.pluto.tv/channels/65410176770cf1000866bf31/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Biggest Pop
 https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8
 
-#EXTINF:-1 cuid="1881" tvg-name="MTV On Tour" tvg-id="5fab088b3279760007d4e4fd" tvg-logo="https://images.pluto.tv/channels/5fab088b3279760007d4e4fd/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Pluto 🇬🇧
-https://jmp2.uk/plu-5fab088b3279760007d4e4fd.m3u8
-
-#EXTINF:-1 cuid="1882" tvg-name="MTV best off" tvg-id="632afdf820e83e000710ea12" tvg-logo="https://images.pluto.tv/channels/632afdf820e83e000710ea12/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Best Off 🇬🇧
-https://jmp2.uk/plu-632afdf820e83e000710ea12.m3u8
-
-#EXTINF:-1 cuid="1883" tvg-name="MTV" tvg-id="66a01b52a4ee27000808ea36" tvg-logo="https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Rock 🇬🇧
-https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
-
 #EXTINF:-1 cuid="1884" tvg-name="MTV " tvg-id="5d14fdb8ca91eedee1633117" tvg-logo="https://images.pluto.tv/channels/5d14fdb8ca91eedee1633117/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Spankin' New 🇬🇧
 https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
 
 #EXTINF:-1 cuid="1885" tvg-name="MTV Classic 🇬🇧" tvg-id="66a11a21a79dea0008aa90ca" tvg-logo="https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Classic 🇬🇧
 https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
 
-#EXTINF:-1 cuid="1886" tvg-name="MTV Unplugged" tvg-id="5f98471110cca20007d39f76" tvg-logo="https://images.pluto.tv/channels/5f98471110cca20007d39f76/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Unplugged
-+https://jmp2.uk/plu-5f98471110cca20007d39f76.m3u8
+#EXTINF:-1 cuid="1883" tvg-name="MTV" tvg-id="66a01b52a4ee27000808ea36" tvg-logo="https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Rock 🇬🇧
+https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
 
 #EXTINF:-1 cuid="1887" tvg-name="MTV Made in Spain" tvg-id="60a26a056d55b30007918d5a" tvg-logo="https://images.pluto.tv/channels/60a26a056d55b30007918d5a/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Made in Spain
 +https://jmp2.uk/plu-60a26a056d55b30007918d5a.m3u8
 
 #EXTINF:-1 cuid="1888" tvg-name="MTV Flow Latino 🇪🇸" tvg-id="5d3609cd6a6c78d7672f2a81" tvg-logo="https://images.pluto.tv/channels/5d3609cd6a6c78d7672f2a81/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Flow Latino 🇪🇸
 https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
+
+#EXTINF:-1 cuid="1881" tvg-name="MTV On Tour" tvg-id="5fab088b3279760007d4e4fd" tvg-logo="https://images.pluto.tv/channels/5fab088b3279760007d4e4fd/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Pluto 🇬🇧
+https://jmp2.uk/plu-5fab088b3279760007d4e4fd.m3u8
+
+#EXTINF:-1 cuid="1882" tvg-name="MTV best off" tvg-id="632afdf820e83e000710ea12" tvg-logo="https://images.pluto.tv/channels/632afdf820e83e000710ea12/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Best Off 🇬🇧
+https://jmp2.uk/plu-632afdf820e83e000710ea12.m3u8
+
+#EXTINF:-1 cuid="1886" tvg-name="MTV Unplugged" tvg-id="5f98471110cca20007d39f76" tvg-logo="https://images.pluto.tv/channels/5f98471110cca20007d39f76/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music • MTV",☆ MTV Unplugged
++https://jmp2.uk/plu-5f98471110cca20007d39f76.m3u8
 
 =====================❖======================== 
 🌈TRACE
