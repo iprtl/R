@@ -1271,17 +1271,41 @@ https://tv02.zas.media:1936/rbatv/rbatv/playlist.m3u8
 #EXTINF:-1 tvg-chno="" cuid="337" tvg-name="TV Brasil" tvg-id="TVBRASIL" tvg-logo="https://i.imgur.com/9dGaIdY.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",TV Brasil Internacional 🇧🇷
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="" tvg-name="Rede.TV" tvg-id="Rede.TV.br" tvg-logo="https://imgur.com/zgorH51.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷", Rede tv ᴘʀ 🇧🇷
+#EXTINF:-1 tvg-chno="" cuid="" tvg-name="Rede.TV" tvg-id="Rede.TV.br" tvg-logo="https://imgur.com/zgorH51.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",Rede tv ᴘʀ 🇧🇷
 https://tv02.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
-https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
-https://stmv6.voxtvhd.com.br/imperialtv/imperialtv/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="" tvg-id="Rede.Brasil.HD.br" tvg-name="Rede Brasil" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",Rede Brasil 🇧🇷
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="" tvg-name="" tvg-id="" tvg-logo="https://i.postimg.cc/tTf06J3D/tvgazeta-logo.jpg" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",Gazeta 🇧🇷
+https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="" tvg-name="Canal Educação" tvg-id="" tvg-logo="https://i.imgur.com/LMeLMRn.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",Canal Educação 🇧🇷
+https://canaleducacao-stream.ebc.com.br/index.m3u8
 
 =====================🔹========================
 CANAIS SINAL ABERTO 🇧🇷
 =====================🔹========================
 
-#EXTINF:-1 tvg-chno="" cuid="" tvg-name="Canal Educação" tvg-id="" tvg-logo="https://i.imgur.com/LMeLMRn.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",Canal Educação 🇧🇷
-https://canaleducacao-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-chno="" cuid="" tvg-id="Local.canaldousuario.br" tvg-name="Canal do Usuário" tvg-logo="https://i.postimg.cc/q7jx015D/cana-do-usuario.jpg" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",Canal do Usuário 🇧🇷
+https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="" tvg-name="" tvg-id="" tvg-logo="https://i.imgur.com/R0aflu1.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",Loading 🇧🇷
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="" tvg-id="PlusMaisUm.br" tvg-name="+MaisUm" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",+MaisUm 🇧🇷
+https://stream.ichibansys.com:3230/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="" tvg-id="TVClube.br" tvg-name="TV Clube" tvg-logo="https://i.imgur.com/CpXjcyE.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",TV Clube 🇧🇷
+https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="" tvg-id="Local.tvcom.br" tvg-name="TV Com" tvg-logo="https://i.postimg.cc/vZDMM775/tvcom.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",TV Com 🇧🇷
+https://video11.logicahost.com.br/comunidadefm/comunidadefm/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="" tvg-id="Local.nbxpipoca.br" tvg-name="NBX Pipoca" tvg-logo="https://i.postimg.cc/cJtJkw6X/nbx-pipoca.jpg" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",NBX Pipoca 🇧🇷
+https://stmv4.voxtvhd.com.br/nbxpipoca/nbxpipoca/playlist.m3u8
+
+---
 
 #EXTINF:-1 tvg-chno="" cuid="338" tvg-name="LIKE" tvg-id="LIKE" tvg-logo="https://logo.m3uassets.com/l!ke.png" group-logo="https://cdn-icons-png.freepik.com/512/4087/4087498.png" group-title="Channels 🇧🇷",L!ke 🇧🇷
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8?wowzasessionid=@iprtlk
