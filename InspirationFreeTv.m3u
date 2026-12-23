@@ -979,6 +979,12 @@ https://d2a6g6zgxepbwi.cloudfront.net/wbrz-edge/weather.stream_360p/playlist.m3u
 #EXTVLCOPT:http-origin=https://webtv.sk
 https://dash2.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 
+#EXTINF:-1 cuid="402" tvg-name="Jamaica.Travel.Channel.jm" tvg-id="Jamaica.Travel.Channel.jm" http-referrer="https://player.castr.com/live_2e935360c78c11eea7a2615e1a7388f3" tvg-logo="https://i.imgur.com/ewdPTh8.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",Jamaica Travel Channel 🇺🇸
+https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8
+
+#EXTINF:-1 cuid="386" tvg-name="TV Parana Turismo" tvg-id="" tvg-logo="https://i.imgur.com/IVUjkii.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",TV Parana Turismo 🇧🇷
+https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8
+
 #EXTINF:-1 tvg-chno="" cuid="474" tvg-name="Love Wine 🇺🇸" tvg-id="Love.Wine.es" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/Lovewine.webp" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",Love Wine 🇬🇧
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01821-lovetvchannels-lovewineusuk-lgau/playlist.m3u8?wowzasessionid=@iprtlk
 
@@ -1079,6 +1085,12 @@ https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
 #EXTINF:-1 tvg-chno="" cuid="268" tvg-chno="135" tvg-name="Travel.Channel" tvg-id="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/vamborachannel.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",Vambora Channel 🇧🇷
 https://video07.logicahost.com.br/vamborachannel/vamborachannel/playlist.m3u8?wowzasessionid=@iprtlk
 
+
+#EXTINF:-1 tvg-chno="" cuid="275" tvg-name="Space Today" tvg-id="" tvg-logo="https://imgur.com/EgHTGvn.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",Space Today (💬🇧🇷)
+https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eHbBxDyYany25g-L4QOVH5_l5daXY9tfEZPDJS0YHgpW/a_50acwl5q0f0g.m3u8
+
+---
+
 #EXTINF:-1 tvg-chno="" cuid="269" tvg-name="Travel Escapes" tvg-id="plex.tv.Travel.Escapes.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/554d4be9-632d-4dd3-9b06-46c202311114/travel_escapes__E4E2E2_Bryan_Mcdaid.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",Travel Escapes 🇺🇸
 https://b385eb878e03425999616e7aedfe3605.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCLTVPlus_TravelEscapes/playlist.m3u8?wowzasessionid=@iprtlk
 https://videoelephantlimited-travelescapes-1-ca.tcltvplus.wurl.tv/playlist.m3u8?wowzasessionid=@iprtlk
@@ -1099,11 +1111,6 @@ https://a-cdn.klowdtv.com/live2/nautical_720p/chunks.m3u8?wowzasessionid=@iprtlk
 
 #EXTINF:-1 tvg-chno="" cuid="273" tvg-name="Outdoor.America" tvg-id="Outdoor.America.Field.and.Stream.us2" tvg-logo="https://i.imgur.com/UKfimFD.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",Outdoor America Field and Stream 🇺🇸
 https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
-
----
-
-#EXTINF:-1 tvg-chno="" cuid="275" tvg-name="Space Today" tvg-id="" tvg-logo="https://imgur.com/EgHTGvn.png" group-logo="https://cdn-icons-png.freepik.com/256/11471/11471416.png" group-title="Documentaries 🌎",Space Today (💬🇧🇷)
-https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eHbBxDyYany25g-L4QOVH5_l5daXY9tfEZPDJS0YHgpW/a_50acwl5q0f0g.m3u8
 
 =====================🔹========================  
 🌈 HISTORY CHANNELS 🌎
@@ -1764,25 +1771,31 @@ https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
 ITALIANOS 🇮🇹
 =====================🔹========================
 
+#EXTINF:-1 tvg-chno="" cuid="550" tvg-name="Rai 1" tvg-id="Rai1.it" tvg-logo="https://logo.m3uassets.com/rai1.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",Rai 1 🇮🇹
+https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="551" tvg-name="Rai 2" tvg-id="Rai2.it" tvg-logo="https://logo.m3uassets.com/rai2.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",Rai 2 🇮🇹
+https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="554" tvg-name="Rai 3" tvg-id="Rai3.it" tvg-logo="https://logo.m3uassets.com/rai3.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",Rai 3 🇮🇹
+https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="556" tvg-name="Rai Italia América" tvg-id="Rai.Italia.pt" tvg-logo="https://logo.m3uassets.com/raiitalia.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",Rai Italia 🇮🇹
+https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="558" tvg-name="Rai World Premium" tvg-id="RaiPremium.it" tvg-logo="https://logo.m3uassets.com/raiworldpremium.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",Rai World Premium 🇮🇹
+https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+
+---
+
+#EXTINF:-1 tvg-chno="" cuid="566" tvg-name="MediaSet Itália" tvg-id="Mediaset.Italia.-.Europa.e.Africa.it" tvg-logo="https://logo.m3uassets.com/italia1.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",MediaSet Itália 🇮🇹
+https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
+
 #EXTINF:-1 tvg-chno="" cuid="563" tvg-name="Real time" tvg-id="IT900007I0" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/realtime.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",WB Real time 🇮🇹
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="560" tvg-name="NOVE" tvg-id="IT9000060Q" tvg-logo="https://i.imgur.com/Hp723RU.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",WB NOVE 🇮🇹
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
-
-#EXTINF:-1 tvg-chno="" cuid="560" tvg-name="NOVE" tvg-id="IT9000060Q" tvg-logo="https://i.imgur.com/Hp723RU.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",WB NOVE 🇮🇹 (vpn European)
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0031f2d547834954984a3129ce089065:f7242c56586eae265cfc96e1efc1c3c6
-https://timlivetu0.cb.ticdn.it/Content/DASH/Live/channel(novehd)/manifest.mpd
-
-#EXTINF:-1 tvg-chno="" cuid="559" tvg-name="Frisbee" tvg-id="Frisbee.it" tvg-logo="https://cdn.jsdelivr.net/gh/Tundrak/IPTV-Italia/logos/frisbee.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",WB Frisbee 🇮🇹 (vpn European)
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d5ce25d00a88442eb00991749d3191fc:aa1f60638ab3bb4fde86188666f350c0
-https://timlivetu0.cb.ticdn.it/Content/DASH/Live/channel(frisbee)/manifest.mpd
 
 ---
 
@@ -1796,7 +1809,7 @@ https://d15umi5iaezxgx.cloudfront.net/LA7D/DRM/HLS/Live.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="571" tvg-name="La7" tvg-id="LA7.HD.it" tvg-logo="https://github.com/iprtl/tv-logos/raw/main/countries/italy/la7-it.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",La7 🇮🇹
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; sti6140d360 Build/QT) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.45 TV Safari/537.36
-https://viamotionhsi.netplus.ch/live/eds/la7/browser-dash/la7.mpd
+https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7/DASH/Live.mpd
 
 #EXTINF:-1 tvg-chno="" cuid="571" tvg-name="La7cinema" tvg-id="LA7.CINEMA.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/LA7_Cinema.svg/330px-LA7_Cinema.svg.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",La7Cinema
 https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
@@ -2036,31 +2049,7 @@ https://30a-tv.com/feeds/720p/54.m3u8
 
 
 
-=====================🔹========================
-#EXTGRP:Liga Betclic⚽️
-=====================🔹========================
 
-#EXTINF:-1 tvg-chno="" cuid="1115" tvg-name="Ring Bulgaria" tvg-id="RING.BG.bg" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/bulgaria/ring-bg.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Ring 🇧🇬
-#EXTGRP:Liga Betclic⚽️;All Sports 🌎
-+http://85.14.32.26:8800/udp/239.100.10.81:5000
-
----
-
-#EXTINF:-1 tvg-chno="" cuid="1104" tvg-id="sportdigital.Fussball.de" tvg-logo="https://i.imgur.com/8KiZkJF.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Sportdigital Fussball 🇩🇪 
-#EXTGRP:Liga Betclic⚽️;All Sports 🌎;Eredivisie⚽️;Futebol Brasileiro ⚽️
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 tvg-chno="" cuid="1104" tvg-id="sportdigital.Fussball.de" tvg-logo="https://i.imgur.com/8KiZkJF.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Sportdigital Fussball 🇩🇪 
-#EXTGRP:Liga Betclic⚽️;All Sports 🌎;Eredivisie⚽️;Futebol Brasileiro ⚽️
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://a122aivottlinear-a.akamaihd.net/OTTB/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 
 
@@ -2216,6 +2205,9 @@ https://ac-003.live.p7s1video.net/7db15d2f/t_009/eurosport1-de/cenc-default.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd?wowzasessionid=@iprtlk
 http://89.44.231.120:7000/eurosport
+http://88.212.7.14/live/esp1_hun/index.m3u8
+https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 
 ---
 
@@ -2228,6 +2220,8 @@ http://89.44.231.120:7000/eurosport
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd?wowzasessionid=@iprtlk
 http://89.44.231.120:7000/eurosport2
+http://88.212.7.14/live/esp2_hun/index.m3u8
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 
 
 
@@ -2248,6 +2242,134 @@ http://89.44.231.120:7000/eurosport2
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=====================🔹========================
+BEIN SPORTS Xtra
+=====================🔹========================
+
+#EXTINF:-1 tvg-chno="" cuid="1810" tvg-name="beIN.SPORTS.XTRA" tvg-id="plex.tv.beIN.SPORTS.XTRA.plex" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-xtra-us.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports Xtra 🇬🇧🇲🇽
+#EXTGRP:All Sports 🌎;Formula1🏎️
+https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8
+https://dbrb49pjoymg4.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=&ads._fw_did=effb0e3f-354d-4967-bec6-3fe0a91c16ab&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_web_BeInSportsESP_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991785&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+
+#EXTINF:-1 tvg-chno="" cuid="1811" tvg-name="beIN.SPORTS.XTRA n" tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://image.xumo.com/v1/channels/channel/99991785/600x600.webp?type=color_onBlack" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sport Xtra ñ 🇺🇸🇲🇽
+#EXTGRP:All Sports 🌎
+https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
+https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+https://dbrb49pjoymg4.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785
+https://jmp2.uk/stvp-US2700004DX
+https://live-manifest.production-public.tubi.io/live/6cd31e43-d255-4ab4-b065-7f28bd541047/playlist.m3u8
+
+=====================🔹========================
+BEIN SPORTS 🇦🇺
+=====================🔹========================
+
+#EXTINF:-1 tvg-chno="" cuid="1812" tvg-name="Bein Sports 1" tvg-id="beINSports1.au" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports 1 🇦🇺
+#EXTGRP:All Sports 🌎;Tennis🎾;La Liga⚽️
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335DAD778109954503DCBB21DC92015F:24bfd75d436cbf73168a2a2dccd40281
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+
+---
+
+#EXTINF:-1 tvg-chno="" cuid="1814" tvg-name="Bein Sports 2" tvg-id="beINSports2.au" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS2_DIGITAL_Mono.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports 2 🇦🇺
+#EXTGRP:All Sports 🌎;La Liga⚽️;Serie A⚽️;Fifa Competition⚽️
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"0b42be2664d7e811d04f3e504e0924c5":"ae24090123b8c72ac5404dc152847cb8"}
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+---
+
+#EXTINF:-1 tvg-chno="" cuid="1816" tvg-name="Bein Sports 3" tvg-id="beINSports3.au" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports 3 🇦🇺
+#EXTGRP:All Sports 🌎;Serie A⚽️;Fifa Competition⚽️
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"7995c724a13748ed970840a8ab5bb9b3":"67bdaf1e2175b9ff682fcdf0e2354b1e"}
+https://a83aivottlinear-a.akamaihd.net/OTTB/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=====================🔹========================
+LIGA BETCLIC⚽️
+=====================🔹========================
+
+#EXTINF:-1 tvg-chno="" cuid="1115" tvg-name="Ring Bulgaria" tvg-id="RING.BG.bg" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/bulgaria/ring-bg.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Ring 🇧🇬
+#EXTGRP:Liga Betclic⚽️;All Sports 🌎
++http://85.14.32.26:8800/udp/239.100.10.81:5000
+
+---
+
+#EXTINF:-1 tvg-chno="" cuid="1104" tvg-id="sportdigital.Fussball.de" tvg-logo="https://i.imgur.com/8KiZkJF.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Sportdigital Fussball 🇩🇪 
+#EXTGRP:Liga Betclic⚽️;All Sports 🌎;Eredivisie⚽️;Futebol Brasileiro ⚽️
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+#EXTINF:-1 tvg-chno="" cuid="1104" tvg-id="sportdigital.Fussball.de" tvg-logo="https://i.imgur.com/8KiZkJF.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Sportdigital Fussball 🇩🇪 
+#EXTGRP:Liga Betclic⚽️;All Sports 🌎;Eredivisie⚽️;Futebol Brasileiro ⚽️
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://a122aivottlinear-a.akamaihd.net/OTTB/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+=====================🔹========================
+HISPANICOS SPORT CHANNELS ⚽️
+=====================🔹========================
 =====================🔹========================
 DSPORTS CHANNELS 
 =====================🔹========================
@@ -2347,6 +2469,13 @@ https://amg17560-amg17560c1-freelivesports-emea-10991.playouts.now.amagi.tv/ts-e
 #EXTINF:-1 cuid="1487" tvg-name="Real Madrid" tvg-id="Real.Madrid.TV.es" tvg-logo="https://image.xumo.com/v1/channels/channel/99951381/168x168.png?type=color_onBlack" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Real Madrid 🇪🇸
 https://wurlcineverse.global.transmit.live/hls/69164d577103068e2adf5fb3/v1/cinedigm_entertainment_corp_realmadrid_1/tcltvplus_us/latest/main/hls/playlist.m3u8?wurl_channel=1865&wurl_name=RealMadrid&coppa=0&rdid=%7BDEVICE_ID%7D&dnt=%7BDNT%7D&pr=%7BUS_PRIVACY%7D&gdpr=%7BGDPR%7D&isgdpr=%7BCONSENT%7D&appname=%7BAPP_NAME%7D&bundleid=%7BAPP_BUNDLE%7D&appstoreurl=%7BAPP_STORE_URL%7D&ifatype=%7BIFA_TYPE%7D&custom=%7BCUSTOM%7D&make=%7BDEVICE_MAKE%7D&model=%7BDEVICE_MODEL%7D&givn=%7BGIVN%7D&u_paln=%7BU_PALN%7D
 https://b96bc664.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVFZQbHVzLWNhX1JlYWxNYWRyaWRfSExT/playlist.m3u8?ads.wurl_channel=1865&ads.wurl_name=RealMadrid&ads.coppa=0&ads.device_id=%7BDEVICE_ID%7D&ads.dnt=%7BDNT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.gdpr=%7BGDPR%7D&ads.consent=%7BCONSENT%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.ifa_type=%7BIFA_TYPE%7D&ads.custom=%7BCUSTOM%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.device_model=%7BDEVICE_MODEL%7D&ads.givn=%7BGIVN%7D&ads.u_paln=%7BU_PALN%7D
+
+
+
+
+
+
+
 
 
 
@@ -2497,6 +2626,35 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=15601&avod=1&coppa=0&td=6&
 https://d1cctoeg0n48w5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mnixw9wn5ugmv/TeledeporteES.m3u8
 https://jmp2.uk/stvp-ESBC410000577
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=====================🔹========================
+FRANCESES E ITALIANOS 🇫🇷🇮🇹
+=====================🔹========================
+
 #EXTINF:-1 tvg-chno="" cuid="1800" tvg-name="L'Equipe 1 🇫🇷" tvg-id="La.chaine.l’Équipe.fr" tvg-logo="https://logo.m3uassets.com/lequipe.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎;Rugby&NFL🏈🏉",la chaine L'Equipe 🇫🇷
 #EXTGRP:All Sports 🌎;Fifa Competition⚽️
 https://jmp2.uk/stvp-FR200016Y5
@@ -2518,26 +2676,37 @@ https://421b2081187a40368f24e4fb496bfc26.msvdn.net/channel4/manifest.mpd
 #EXTINF:-1 tvg-chno="" cuid="1805" tvg-name="BIKE" tvg-id="BIKE.it" tvg-logo="https://logo.m3uassets.com/bikechannel.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bike Channel 🇮🇹
 https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="1805" tvg-name="Rai Sport" tvg-id="RaiSport.it" tvg-logo="https://logo.m3uassets.com/raisport.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Rai Sport 🇮🇹
+---
+
+#EXTINF:-1 tvg-chno="" cuid="1806" tvg-name="Rai Sport" tvg-id="RaiSport.it" tvg-logo="https://logo.m3uassets.com/raisport.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Rai Sport 🇮🇹
 #EXTGRP:All Sports 🌎;Tennis🎾;Europa League⚽️;Premier League⚽️
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 +http://233d3515.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/19106/manifest.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="1805" tvg-name="SoloCacio" tvg-id="Solocalcio.it.it" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/Solocalcio.webp" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",SoloCalcio 🇮🇹
+#EXTINF:-1 tvg-chno="" cuid="1807" tvg-name="SoloCacio" tvg-id="Solocalcio.it.it" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/Solocalcio.webp" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",SoloCalcio 🇮🇹
+#EXTGRP:All Sports 🌎
 https://origin-004.b-cdn.net/sportitalia/sisolocalcio_abr/playlist.m3u8
 https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="1805" tvg-name="SportItalia" tvg-id="Sportitalia.HD.it" tvg-logo="https://logo.m3uassets.com/sportitalia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",SportItalia 🇮🇹
+#EXTINF:-1 tvg-chno="" cuid="1808" tvg-name="SportItalia" tvg-id="Sportitalia.HD.it" tvg-logo="https://logo.m3uassets.com/sportitalia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",SportItalia 🇮🇹
+#EXTGRP:All Sports 🌎
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-wg4eophtzml6o.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="1805" tvg-name="SportItalia" tvg-id="" tvg-logo="https://logo.m3uassets.com/sportitalia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",SportItalia Primavera 🇮🇹
+#EXTINF:-1 tvg-chno="" cuid="1809" tvg-name="SportItalia" tvg-id="" tvg-logo="https://logo.m3uassets.com/sportitalia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",SportItalia Primavera 🇮🇹
+#EXTGRP:All Sports 🌎
 https://origin-004.b-cdn.net/sportitalia/silive24_abr/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="1805" tvg-name="SportItalia" tvg-id="Lazio.Style.TV.Dummy.us" tvg-logo="https://mediaverse.sslazio.hiway.media/VMFS1/FILES/public/upload/63984ed7/logo_lazio.png?webp&q=70&size=300x-" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Lazio Style tv 🇮🇹
+#EXTINF:-1 tvg-chno="" cuid="1810" tvg-name="SportItalia" tvg-id="Lazio.Style.TV.Dummy.us" tvg-logo="https://mediaverse.sslazio.hiway.media/VMFS1/FILES/public/upload/63984ed7/logo_lazio.png?webp&q=70&size=300x-" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Lazio Style tv 🇮🇹
+#EXTGRP:All Sports 🌎
 https://origin-004.b-cdn.net/livein/laziostyle/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="1805" tvg-name="Juventus Play" tvg-id="IT:.Juventus.Play.be" tvg-logo="https://www.juventus.com/images/image/upload/f_auto/dev/assets/logo/juventus_logo_white" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Juventus Play 🇮🇹
+#EXTINF:-1 tvg-chno="" cuid="1811" tvg-name="Juventus Play" tvg-id="IT:.Juventus.Play.be" tvg-logo="https://www.juventus.com/images/image/upload/f_auto/dev/assets/logo/juventus_logo_white" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Juventus Play 🇮🇹
+#EXTGRP:All Sports 🌎
 https://amg27604-amg27604c3-amgplt0148.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27604-amg27604c3-amgplt0148/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="1812" tvg-name="Inter TV" tvg-id="InterTV.it@SD" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Inter TV 🇮🇹
+#EXTGRP:All Sports 🌎
+https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 
 
 
@@ -2593,7 +2762,7 @@ https://amg27604-amg27604c3-amgplt0148.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 
 
 =====================🔹========================
-FS SPORTS CHANNELS 🇺🇸
+USA & UK SPORTS CHANNELS 🇺🇸🇬🇧
 =====================🔹========================
 
 #EXTINF:-1 tvg-chno="" cuid="1300" tvg-id="NBA.TV.Canada.HD.ca2" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/Nba.webp" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",NBA Canada 🇺🇸🏀
@@ -2629,6 +2798,10 @@ https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/z1mmauev
 SKY SPORTS CHANNELS 🇺🇸🇬🇧
 =====================🔹========================
 
+#EXTINF:-1 tvg-chno="" cuid="1201" tvg-name="MUTV" tvg-id="MUTV.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",MUTV 🇬🇧
+#EXTGRP:All Sports 🌎
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
 #EXTINF:-1 tvg-chno="" cuid="1201" tvg-name="W-Sport" tvg-id="W-Sport.pt" tvg-logo="https://raw.githubusercontent.com/djdoolky76/tv-channel-logos/60962050390d4bcbfd85ab4f303594934b1ae89d/misc/custom/W-%20Sport.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",W-Sport 🇬🇧
 #EXTGRP:All Sports 🌎;Women's Sports⚽️
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
@@ -2636,11 +2809,11 @@ SKY SPORTS CHANNELS 🇺🇸🇬🇧
 #KODIPROP:inputstream.adaptive.license_key=9e8888ac964d430cbfef9c922ee6714b:9b1dbd9f59a39a9ebaf1fb8e665a3ef3
 https://tglmp02.akamaized.net/out/v1/1063ebb215c14312ba9d4e415ac706d2/manifest.mpd
 
-#EXTINF:-1 tvg-chno="90.2" tvg-id="65ea8b928145cb0008509426" tvg-logo="https://images.pluto.tv/channels/65ea8b928145cb0008509426/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",UEFA Champions League
+#EXTINF:-1 tvg-chno="90.2" tvg-id="65ea8b928145cb0008509426" tvg-logo="https://images.pluto.tv/channels/65ea8b928145cb0008509426/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",UEFA Champions League 🇬🇧
 #EXTGRP:All Sports 🌎;Champions league⚽️
 https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="1517" tvg-id="" tvg-name="Premier League" tvg-logo="https://raw.githubusercontent.com/zokerpunk/logo/refs/heads/main/sport/primier.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Premier League TV
+#EXTINF:-1 tvg-chno="" cuid="1517" tvg-id="" tvg-name="Premier League" tvg-logo="https://raw.githubusercontent.com/zokerpunk/logo/refs/heads/main/sport/primier.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Premier League TV 🇬🇧
 #EXTGRP:All Sports 🌎;Premier League⚽️
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=002046c9a49b9ab1cdb6616bec5d26c3:d2f92f6b7edc9a1a05d393ba0c20ef9e
@@ -2665,227 +2838,183 @@ https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6571186d9a46
 
 #EXTINF:-1 tvg-chno="" cuid="1514" tvg-id="" tvg-logo="https://iili.io/KWn2Z0u.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Fancode Live₂ 🇬🇧
 #EXTGRP:All Sports 🌎;La Liga⚽️;Formula1🏎️;Women's Sports⚽️
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835
-+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
++
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-=====================🔹========================
-BEIN SPORTS Xtra
-=====================🔹========================
-
-#EXTINF:-1 tvg-chno="" cuid="1810" tvg-name="beIN.SPORTS.XTRA" tvg-id="plex.tv.beIN.SPORTS.XTRA.plex" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-xtra-us.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports Xtra 🇬🇧🇲🇽
-#EXTGRP:All Sports 🌎;Formula1🏎️
-https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8
-https://dbrb49pjoymg4.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=&ads._fw_did=effb0e3f-354d-4967-bec6-3fe0a91c16ab&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_web_BeInSportsESP_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991785&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
-
-#EXTINF:-1 tvg-chno="" cuid="1811" tvg-name="beIN.SPORTS.XTRA n" tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://image.xumo.com/v1/channels/channel/99991785/600x600.webp?type=color_onBlack" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sport Xtra ñ 🇺🇸🇲🇽
+#EXTINF:-1 tvg-chno="" cuid="1514" tvg-name="Horse & Country TV" tvg-id="Horse.&amp;.Country.us" tvg-logo="https://i.imgur.com/1x6zYZr.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Horse & Country TV 🇬🇧
 #EXTGRP:All Sports 🌎
-https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
-https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
-https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-https://dbrb49pjoymg4.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785
-https://jmp2.uk/stvp-US2700004DX
-https://live-manifest.production-public.tubi.io/live/6cd31e43-d255-4ab4-b065-7f28bd541047/playlist.m3u8
+https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
+
+#EXTINF:-1 tvg-chno="" cuid="1514" tvg-name="Horse TV" tvg-id="Horse.TV.pt" tvg-logo="https://i.imgur.com/nK4UUX4.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Horse TV by squirrel 🇬🇧
+#EXTGRP:All Sports 🌎
+https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 
 
 
 
-=====================🔹========================
-BEIN SPORTS 🇦🇺
-=====================🔹========================
 
-#EXTINF:-1 tvg-chno="" cuid="1812" tvg-name="Bein Sports 1" tvg-id="beINSports1.au" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports 1 🇦🇺
-#EXTGRP:All Sports 🌎;Tennis🎾;La Liga⚽️
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=335DAD778109954503DCBB21DC92015F:24bfd75d436cbf73168a2a2dccd40281
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
 
----
 
-#EXTINF:-1 tvg-chno="" cuid="1814" tvg-name="Bein Sports 2" tvg-id="beINSports2.au" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS2_DIGITAL_Mono.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports 2 🇦🇺
-#EXTGRP:All Sports 🌎;La Liga⚽️;Serie A⚽️;Fifa Competition⚽️
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"0b42be2664d7e811d04f3e504e0924c5":"ae24090123b8c72ac5404dc152847cb8"}
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
----
 
-#EXTINF:-1 tvg-chno="" cuid="1816" tvg-name="Bein Sports 3" tvg-id="beINSports3.au" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Bein Sports 3 🇦🇺
-#EXTGRP:All Sports 🌎;Serie A⚽️;Fifa Competition⚽️
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"7995c724a13748ed970840a8ab5bb9b3":"67bdaf1e2175b9ff682fcdf0e2354b1e"}
-https://a83aivottlinear-a.akamaihd.net/OTTB/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2948,6 +3077,7 @@ http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="1869" tvg-name="Sport1" tvg-id="Sport1.HD.sk" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/SPORT1_CZ.webp" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Sport 1 🇨🇿⚽️🎯
 #EXTGRP:All Sports 🌎;Europa League⚽️;Liga Betclic⚽️
+http://88.212.7.14/live/sport1_hun/index.m3u8
 http://141.94.193.53:80/Sport_1_HD/index.m3u8
 
 ---
@@ -2968,6 +3098,7 @@ http://88.212.15.50/live/test_sport_2/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="1871" tvg-name="Sport2" tvg-id="Sport2.cz" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/SPORT2_CZ.webp" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Sport 2₂ 🇨🇿⚽️🎾🃏
 #EXTGRP:All Sports 🌎;Europa League⚽️;Serie A⚽️;Liga Betclic⚽️
+http://88.212.7.14/live/sport2_hun/index.m3u8
 http://141.94.193.53:80/Sport_2_HD/index.m3u8
 
 ---
@@ -3018,16 +3149,6 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
----
-
-#EXTINF:-1 tvg-chno="" cuid="1103" tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Start_Russia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Старт 
-#EXTGRP:Liga Betclic⚽️;All Sports 🌎
-http://45.67.32.9:8000/play/4304.m3u8
-#EXTINF:-1 tvg-chno="" cuid="1103" tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Start_Russia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Старт 
-#EXTGRP:Liga Betclic⚽️;All Sports 🌎
-http://cdntv.online/high/x5i3aj9m7r/58.m3u8
-+http://iptv.tvzatak.uk:80/live/HxnSbJgDPX/bhYQUR31B/888.ts
 
 =====================🔹========================
 ARENA SPORT 🇧🇦
@@ -3146,6 +3267,25 @@ https://video.beeline.tv/live/d/channel320.isml/manifest-stb.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6cfb55b12aaa9df1626a8adaa4f26329:84486e2e8e5fdee2ef8240019923078c
 https://video.beeline.tv/live/d/channel321.isml/manifest-stb.mpd
+
+---
+
+#EXTINF:-1 tvg-chno="" cuid="1103" tvg-name="Fightbox" tvg-id="Fightbox.HD.ro" tvg-logo="https://i.imgur.com/mRsnztA.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",FightBox HD
+#EXTGRP:All Sports 🌎
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+http://194.213.121.1:4321/udp/228.0.0.229:1234
+
+#EXTINF:-1 tvg-chno="" cuid="1104" tvg-name="Старт" tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Start_Russia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Старт 
+#EXTGRP:All Sports 🌎
+http://45.67.32.9:8000/play/4304.m3u8
+#EXTINF:-1 tvg-chno="" cuid="1105" tvg-name="Старт" tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Start_Russia.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Старт 
+#EXTGRP:All Sports 🌎
+http://cdntv.online/high/x5i3aj9m7r/58.m3u8
++http://iptv.tvzatak.uk:80/live/HxnSbJgDPX/bhYQUR31B/888.ts
+
+#EXTINF:-1 tvg-chno="" cuid="1105" tvg-name="Старт" tvg-id="FBTV.tr@SD" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Fenerbahce tv
+#EXTGRP:All Sports 🌎
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 
 
 
