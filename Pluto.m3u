@@ -765,8 +765,7 @@ https://travelxp-travelxp-1-eu.xiaomi.wurl.tv/playlist.m3u8
 https://mediaworldwidelimited-travelxp-6-br.tcl.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 cuid="402" tvg-name="Jamaica.Travel.Channel.jm" tvg-id="Jamaica.Travel.Channel.jm" http-referrer="https://player.castr.com/live_2e935360c78c11eea7a2615e1a7388f3" tvg-logo="https://i.imgur.com/ewdPTh8.png" group-logo="https://cdn-icons-png.freepik.com/512/8376/8376891.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Jamaica Travel Channel 🇺🇸
-#EXTVLCOPT:http-referrer=https://player.castr.com/live_2e935360c78c11eea7a2615e1a7388f3
-+https://stream.castr.com/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.fmp4.m3u8
+https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8
 
 #EXTINF:-1 cuid="403" tvg-name="Autentic Travel" tvg-logo="https://cdn-01.watch4.com/01/1739459845_autentic-travel_red_logo.png" group-logo="https://cdn-icons-png.freepik.com/512/8376/8376891.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Autentic Travel
 https://autentic-autentictravel-1-gb.lg.wurl.tv/playlist.m3u8
@@ -783,6 +782,9 @@ http://media4.tripsmarter.com:1935/LiveTV/KTVHD/playlist.m3u8
 =====================❖======================== 
 🌈Lifestyles
 =====================❖========================
+
+#EXTINF:-1 cuid="407" tvg-name="Tastemade Home 🇺🇸" tvg-id="Tastemade.Home.us2" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Carbon_Integration_Station_Image_Update/16x9_TMHomeLogo_FreeVee.png" group-logo="https://cdn-icons-png.freepik.com/512/7396/7396628.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Tastemade Casa 🇧🇷
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Tastemade/TastemadeHome_BR/1080p-vtt/index.m3u8
 
 #EXTINF:-1 cuid="407" tvg-name="Tastemade Home 🇺🇸" tvg-id="Tastemade.Home.us2" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Carbon_Integration_Station_Image_Update/16x9_TMHomeLogo_FreeVee.png" group-logo="https://cdn-icons-png.freepik.com/512/7396/7396628.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Tastemade Home 🇺🇸
 https://amg00047-amg00047c2-vidaa-us-10072.playouts.now.amagi.tv/playlist/amg00047-tastemadefast-tastemadehome-vidaaus/playlist.m3u8?ads.did=REPLACEME&ads.dnt=REPLACEME&ads.gender=REPLACEME&ads.app_bundle=REPLACEME&ads.brand_name=REPLACEME&ads.ua=REPLACEME&ads.ifa=REPLACEME&ads.app_version=REPLACEME&ads.ifa_type=REPLACEME&ads.device_make=REPLACEME&ads.vauth=REPLACEME&ads.client_section=REPLACEME&ads.device_type=REPLACEME&ads.device_country=REPLACEME&ads.device_language=REPLACEME&ads.device_osv=REPLACEME&ads.client_id=REPLACEME&ads.app_name=REPLACEME&ads.app_store_url=REPLACEME&ads.url=REPLACEME&ads.genre=REPLACEME&ads.ic=REPLACEME&ads.us_privacy=REPLACEME&ads.gdpr=REPLACEME&ads.gdpr_consent=REPLACEME&ads.coppa=REPLACEME&ads.schain=REPLACEME&ads.w=REPLACEME&ads.h=REPLACEME&ads.vidaa_ads_param=1190602996&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=10068
@@ -1045,6 +1047,8 @@ https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 
 #EXTINF:-1 cuid="" tvg-name="CSI Miami 🇧🇷" tvg-id="63eb9c5351f5d000085e8d7e" tvg-logo="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Series 📺",☆ CSI Miami 🇧🇷
 https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8
+
+http://200.194.238.229:8383/live/urbanseries/playlist.m3u8
 
 =====================❖======================== 
 🌈TV SERIES 📺 🇬🇧
@@ -1510,6 +1514,7 @@ https://stmv2.srvif.com/movies1/movies1/playlist.m3u8
 https://stmv1.srvif.com/channel80s/channel80s/playlist.m3u8
 
 #EXTINF:-1 cuid="550" tvg-name="Sessão Trash" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/SessaoTrash.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ Sessão Trash 🇧🇷
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=6891c073831507a0fc09693a&AV_CONTENT_LANGUAGE=pt&AV_CONTENT_GENRE=Action&AV_CONTENT_CAT=IAB1-5&AV_CONTENT_RATING=PG13&AV_CLIENT_SECTION=Zylo_Sessao_trash&content_channel_name=Sessao_trash&content_livestream=1&AV_CONTENT_PROVIDER=Zylo&ads.vidaa_ads_param=1191723366
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/4ddd716806a344f397c726a9dcdb7908/playlist.m3u8
 
 #EXTINF:-1 cuid="551" tvg-name="Ficção Científica 🇧🇷" tvg-id="5fa15ad6367e170007cdd098" tvg-logo="https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ Ficção Científica 🇧🇷
@@ -1794,7 +1799,7 @@ https://jmp2.uk/plu-615c1e5ce3039400070a0547.m3u8
 #EXTINF:-1 cuid="640" tvg-name="Korean tv" tvg-id="N3600005NF" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3600005NF_20260318T004139SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ Korean tv 🇺🇸🇰🇷
 https://jmp2.uk/stvp-IN3600005NF
 
-#EXTINF:-1 cuid="641" tvg-name="CineLife 🇺🇸" tvg-id="plex.tv.CineLife.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e4ba10a4-dbb2-4d15-b268-1ed43ddf7e4b/cinelife-logo.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ CineLife 🇺🇸
+#EXTINF:-1 cuid="641" tvg-name="CineLife 🇺🇸" tvg-id="plex.tv.Magnolia.Selects.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e4ba10a4-dbb2-4d15-b268-1ed43ddf7e4b/cinelife-logo.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ Magnolia Selects 🇺🇸
 https://magnolia-cinelife.amagi.tv/playlist.m3u8
 
 
@@ -2049,6 +2054,9 @@ https://jmp2.uk/stvp-USBC1300012VK
 🌈FILMES CLÁSSICOS 📼
 =====================❖========================
 
+#EXTINF:-1 cuid="755" tvg-name="" tvg-id="" tvg-logo="https://www.urban.tv.br/canais/logo-urbanretro.png" group-logo="https://cdn-icons-png.freepik.com/256/2013/2013355.png" group-title="Films • Clássicos & Western 🤠",☆ Urban Retro 🇧🇷
+http://200.194.238.229:8383/live/urbanretro/playlist.m3u8
+
 #EXTINF:-1 cuid="" tvg-name="Sony One Clássicos 🇧🇷" tvg-logo="https://play-lh.googleusercontent.com/7DRaDczy1zOuBcLdixMRf_NAxAFq6BuNJ1OQdlmN-nuSWfGYj_phTEpa_PiFqHxMRF_-=w0" group-logo="https://cdn-icons-png.freepik.com/256/2013/2013355.png" group-title="Films • Clássicos & Western 🤠",☆ Sony One Clássicos 🇧🇷
 +https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8
 
@@ -2103,9 +2111,6 @@ https://jmp2.uk/stvp-CA35000078O
 
 #EXTINF:-1 cuid="754" tvg-name="Cinevault Classics 🇺🇸 [ᴛυʙɪ]" tvg-id="USBB3200015M8" tvg-logo="https://canvas-lb.tubitv.com/opts/Skmb-4dsXftLLw==/07448ddf-973b-4340-8779-32376a973248/CHgQeDoFMS4xLjJAAQ==" group-logo="https://cdn-icons-png.freepik.com/256/2013/2013355.png" group-title="Films • Clássicos & Western 🤠",☆ Cinevault Classics 🇺🇸
 https://gsn-cinevault-classics-1-us.roku.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 cuid="755" tvg-name="" tvg-id="" tvg-logo="https://d14z5zgripclfw.cloudfront.net/account351-i1091/archive/17/public/1666632625/retro-1666632625.png" group-logo="https://cdn-icons-png.freepik.com/256/2013/2013355.png" group-title="Films • Clássicos & Western 🤠",☆ Urban Retro 🇧🇷
-http://200.194.238.229:8383/live/urbanretro/playlist.m3u8
 
 #EXTINF:-1 cuid="758" tvg-name="Action Hollywood Movies 🇺🇸" tvg-id="plex.tv.Action.Hollywood.Movies.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c94e3220-9a45-42e9-8bdb-01fc43e0f27c/white_textAction_Hollywood_Movies_logo_dark_-_Angela_Chan.png" group-logo="https://cdn-icons-png.freepik.com/256/2013/2013355.png" group-title="Films • Clássicos & Western 🤠",☆ Action Hollywood Movies 🇺🇸
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
@@ -2213,8 +2218,8 @@ https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
 #EXTINF:-1 cuid="794" tvg-name="Docs Ville" tvg-id="" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/B85AFD06-BBEB-4D60-9766-AAB20068F4E4/3-1x1.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Docs Ville 🇺🇸
 https://s8host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config10/playlist.m3u8?ads.cdnhost=s8host2.localnow.api.cms.amdvids.com&ads.playbackid=B85AFD06-BBEB-4D60-9766-AAB20068F4E4&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=B85AFD06-BBEB-4D60-9766-AAB20068F4E4&ads.n4=content_name&ads.v4=EPG%20%7C%20Docsville&ads.n21=channel_id&ads.v21=B85AFD06-BBEB-4D60-9766-AAB20068F4E4
 
-#EXTINF:-1 cuid="795" tvg-name="Urban Doc 🇧🇷" tvg-logo="https://d14z5zgripclfw.cloudfront.net/account351-i1091/archive/18/public/1666632630/urban_docs-1666632630.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Urban Doc 🇧🇷
-+http://200.194.238.229:8383/live/urbandocs/playlist.m3u8
+#EXTINF:-1 cuid="795" tvg-name="Urban Doc 🇧🇷" tvg-logo="https://www.urban.tv.br/canais/logo-urbandocs.jpg" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Urban Doc 🇧🇷
+http://200.194.238.229:8383/live/urbandocs/playlist.m3u8
 
 =====================❖======================== 
 🌈DOC & HISTORY 🇺🇸
@@ -2773,7 +2778,10 @@ https://jmp2.uk/plu-5cabdf1437b88b26947346b2.m3u8
 
 #EXTINF:-1 cuid="1065" tvg-name="BBC Earth" tvg-id="656535fc2c46f30008870fae" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/BBCEarth.webp" group-logo="https://cdn-icons-png.freepik.com/512/8420/8420425.png" group-title="​Animals & Nature",☆ BBC Earth 🇬🇧
 https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8
+https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
 https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
+http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
+http://88.212.7.14/live/bbce_hun/index.m3u8
 
 #EXTINF:-1 cuid="1066" tvg-name="Wild Nature" tvg-id="" tvg-logo="https://ugc.production.linktr.ee/b23a6c07-ebcd-447c-9d9d-830577fb0abf_WildNature-Bug-RGB.png" group-logo="https://cdn-icons-png.freepik.com/512/8420/8420425.png" group-title="​Animals & Nature",☆ Wild Nature 🇬🇧
 +https://d3vqzhzmvqrbon.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV2-MuxIP-WildNature/491.m3u8?ads.vf=6GM0P4tqoZS
@@ -3074,8 +3082,9 @@ https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
 #EXTINF:-1 cuid="1435" tvg-name="TV Turbo 🇧🇷" tvg-id="6014761dfb91870008ea6463" tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/1714/1714340.png" group-title="Sports • Motors 🏎️🏍",☆ TV Turbo 🇧🇷
 https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
 
-#EXTINF:-1 cuid="1436" tvg-name="Urban Turbo 🇧🇷" tvg-logo="https://d14z5zgripclfw.cloudfront.net/account351-i1091/archive/15/public/1666631616/urban_turbo-1666631616.png" group-logo="https://cdn-icons-png.freepik.com/512/1714/1714340.png" group-title="Sports • Motors 🏎️🏍",☆ Urban Drive 🇧🇷
-+https://gerenciar.vivatele.com/viva_padrao/viva2384/106.m3u8
+#EXTINF:-1 cuid="1436" tvg-name="Urban Turbo 🇧🇷" tvg-logo="https://www.urban.tv.br/canais/logo-urbanturbo.jpg" group-logo="https://cdn-icons-png.freepik.com/512/1714/1714340.png" group-title="Sports • Motors 🏎️🏍",☆ Urban Turbo 🇧🇷
+http://200.194.238.229:8383/live/urbanturbo/playlist.m3u8
+https://gerenciar.vivatele.com/viva_padrao/viva2384/106.m3u8
 
 #EXTINF:-1 cuid="1437" tvg-name="TV Esporte 🇧🇷" tvg-id="5f32d2db0af67400077f29c4" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/1714/1714340.png" group-title="Sports • Motors 🏎️🏍",☆ TV Esporte 🇧🇷
 https://is.gd/BdIRpQ?5f32d2db0af67400077f29c4.m3u8
@@ -3378,6 +3387,8 @@ https://wurlrainbowmedia.global.transmit.live/hls/68c49d5a192b2a4e99da1da4/v1/am
 https://e22b3abd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVFZQbHVzX092ZXJ0aW1lX0hMUw/playlist.m3u8
 https://c9fa922c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U3BvcnRzVHJpYmFsX092ZXJ0aW1lLTFfSExT/playlist_hd.m3u8
 
+#EXTINF:-1 tvg-id="UK:.Eurovision.Sport.be" tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ Eurovision Sport 🇺🇸
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 
 
 #EXTINF:-1 cuid="1582" tvg-name="Scooore 🇩🇪" tvg-id="ATBD26000124P" tvg-logo="https://images.pluto.tv/channels/660e97bce8fba8000853d43f/colorLogoPNG.png" group-logo="https://github.com/iprtl/p1/raw/master/iconsGrups/Desportos.png" group-title="Sports 🌍",☆ Scooore 🇩🇪
