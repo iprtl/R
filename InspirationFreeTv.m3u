@@ -2080,32 +2080,7 @@ https://30a-tv.com/feeds/720p/54.m3u8
 
 
 
-=====================🔹========================
-CANAIS GENERALISTAS QUE TRANSMITEM EVENTOS DESPORTIVOS
-=====================🔹========================
 
-#EXTINF:-1 tvg-chno="74.8" tvg-id="ZDF.de" tvg-name="" tvg-logo="https://epg.iptvx.one/picons/zdf.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ZDF 🇩🇪⚽️
-#EXTGRP:Fifa Competition⚽️
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://webtv.sk/
-#EXTVLCOPT:http-origin=https://webtv.sk
-https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="74.8" tvg-id="ZDF.de" tvg-name="" tvg-logo="https://epg.iptvx.one/picons/zdf.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ZDF 🇩🇪⚽️
-#EXTGRP:Fifa Competition⚽️
-http://41.205.93.154/ZDF/index.m3u8
-
-#EXTINF:-1  tvg-name="SAT.1" tvg-id="SAT.1.de" tvg-logo="https://logo.m3uassets.com/sat1.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎", Sat.1 🇩🇪⚽️
-#EXTGRP:Fifa Competition⚽️
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=540313f2e5eda2c17df277afc085f33c:3a2ac903e4299a7815111e256369d9d4
-https://ac-009.live.p7s1video.net/27a90190/t_009/sat1-de-hd/cenc-default.mpd
-
-#EXTINF:-1  tvg-name="SAT.1" tvg-id="SAT.1.at" tvg-logo="https://logo.m3uassets.com/sat1.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎", Sat.1 🇦🇹⚽️
-#EXTGRP:Fifa Competition⚽️
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=47d68f825cdea389eb3b75a39275fc61:97e8875d20f9b95a2b59ed79b4a358a1
-https://ac-001.live.p7s1video.net/a30b657a/t_001/sat1-at/cenc-default.mpd
 
 =====================🔹========================
 CAZETV & SPORTV 🇧🇷
@@ -2459,6 +2434,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1
 #KODIPROP:inputstream.adaptive.license_key=cb308ff4c4ec835baa2956212507de52:aa45e839f15058df50342ace8d040a48
 https://bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/k58vbwnfxd/out/v1/9d17735364d64fe9ad310d6c9648c975/cenc.mpd
 
+---
+
+#EXTINF:-1 tvg-chno="" cuid="183" tvg-id="Canal.TVC.Deportes.mx" tvg-logo="https://www.deportestvc.com/_next/static/media/logo-deportes-white-yellow-stripes-374x47.36kgbi2hq708i.webp" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Deportes TVC 🇲🇽
+#EXTGRP:All Sports 🌎
+rtmp://190.5.109.106:1010
+
+---
+
 #EXTINF:-1 cuid="1485" tvg-name="" tvg-id="67a52c8397782f00081879aa" tvg-logo="https://images.pluto.tv/channels/67a52c8397782f00081879aa/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",Top Barça 🇪🇸🇺🇸
 https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8
 https://jmp2.uk/rok-b3eb95a883bfcd7b458d9ec965cedb35.m3u8
@@ -2507,12 +2490,18 @@ ESPN SPORTS 🇦🇷
 
 #EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPNwhite.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 🇦🇷
 #EXTGRP:All Sports 🌎;Premier League⚽️;Serie A⚽️;La Liga⚽️;Champions League⚽️
+http://191.97.61.32:8000/play/a0e9/index.m3u8
+#EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.(Argentina).ar" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPNwhite.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 🇦🇷
+#EXTGRP:All Sports 🌎;Premier League⚽️;Serie A⚽️;La Liga⚽️;Champions League⚽️
+http://191.97.61.32:8000/play/a0e9/index.m3u8
 http://190.7.19.206:8098/play/a0oz/index.m3u8
 
 ---
 
 #EXTINF:-1 tvg-chno="" tvg-id="Canal.ESPN.2.(Bolivia).ar" tvg-name="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/ESPN2white.png" group-logo="https://cdn-icons-png.freepik.com/512/1080/1080994.png" group-title="All Sports 🌎",ESPN 2 🇦🇷
 #EXTGRP:All Sports 🌎;Premier League⚽️;Serie A⚽️;La Liga⚽️;Champions League⚽️
+http://191.97.61.32:8000/play/a091/index.m3u8
+http://181.224.200.5:2277/play/a02c/index.m3u8
 http://190.7.19.197:9000/play/a03m/index.m3u8
 
 ---
