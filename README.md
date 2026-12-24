@@ -1,3 +1,5 @@
+Telegram: https://t.me/insplinks
+
 Egs Utilizadas na Inspiration Free tv & Pluto.
 
 - https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz
