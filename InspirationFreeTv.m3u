@@ -1773,10 +1773,10 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/KZnIdie9F2Lc/res/6tXosl16EWXYURX-highest.m3u8
 
 #EXTINF:-1 tvg-country="FR" tvg-chno="" cuid="542" tvg-name="TF1" tvg-id="TF1.fr" tvg-logo="https://logo.m3uassets.com/tf1.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",TF1 🇫🇷
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/KZnIdie9F2Lc/hkfH6voOBQBUzlF7.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-country="FR" tvg-chno="" cuid="543" tvg-name="TF1" tvg-id="TF1.Séries-Films.fr" tvg-logo="https://logo.m3uassets.com/tf1seriesfilms.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",TF1 Series Films 🇫🇷
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/KZnIdie9F2Lc/f5YBUTWlvocFk83.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
 
 ---
 
@@ -1790,13 +1790,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/canalplus/cstar-dm.m3u8
 
 #EXTINF:-1 tvg-country="FR" tvg-chno="46" id="Arte.fr" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_arte-5637da-a7b07d-0@3x.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",Arte 🇫🇷
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/KZnIdie9F2Lc/bJQwTra5cspEU1WP.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-country="FR" tvg-chno="" cuid="542" tvg-name="TMC" tvg-id="TMC.fr" tvg-logo="https://logo.m3uassets.com/tmc.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",TMC 🇫🇷
-https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/KZnIdie9F2Lc/res/79pq0ye5MCNuAP-highest.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-country="FR" tvg-chno="" cuid="545" tvg-name="TFX" tvg-id="TFX.fr" tvg-logo="https://logo.m3uassets.com/tfx.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",TFX 🇫🇷
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/KZnIdie9F2Lc/VzYlAnQlxDQSVvVf.m3u8
++https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/KZnIdie9F2Lc/VzYlAnQlxDQSVvVf.m3u8
 
 #EXTINF:-1 tvg-country="FR" tvg-chno="" cuid="541" tvg-name="W9" tvg-id="W9.fr" tvg-logo="https://logo.m3uassets.com/w9.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",W9 🇫🇷
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
