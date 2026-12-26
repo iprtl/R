@@ -124,21 +124,18 @@ https://playout175.livextend.cloud/livenlin4/2liveartvpub2/playlist.m3u8?wowzase
 🌈 𝙎𝙡𝘾
 =====================❖======================== 
 
-#EXTINF:-1 tvg-country="PT" tvg-chno="13" cuid="17" tvg-name="SIC 🇵🇹" tvg-id="SIC.HD.pt" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/portugal/sic-pt.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",SIC 🇵🇹 (vpn 🇵🇹)
+#EXTINF:-1 tvg-country="PT" tvg-chno="13" cuid="17" tvg-name="SIC 🇵🇹" tvg-id="SIC.HD.pt" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/portugal/sic-pt.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",SIC 🇵🇹 (Geo-blocked)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
 #EXTVLCOPT:http-origin=https://sic.pt
 #EXTVLCOPT:http-referrer=https://sic.pt/
 https://sic.live.impresa.pt/sic1080p.m3u8
 https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/b89cc37caa6d418eb423cf092a2ef970/index.m3u8?wowzasessionid=@iprtlk
 
-#EXTINF:-1 tvg-country="PT" tvg-chno="14" cuid="18" tvg-name="SIC Noticias 🇵🇹" tvg-id="SIC.Notícias.HD.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/sic-noticias-pt.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="News 🇵🇹🇧🇷",SIC Noticias 🇵🇹
+#EXTINF:-1 tvg-country="PT" tvg-chno="14" cuid="18" tvg-name="SIC Noticias 🇵🇹" tvg-id="SIC.Notícias.HD.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/sic-noticias-pt.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="News 🇵🇹🇧🇷",SIC Noticias 🇵🇹 (Geo-blocked)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
 #EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://sicnot.live.impresa.pt/sicnot.m3u8
-
-#EXTINF:-1 tvg-country="PT" tvg-chno="15" cuid="19" tvg-name="SIC Noticias 🇵🇹" tvg-id="SIC.Notícias.HD.pt" user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.106 Safari/537.36 OPR/38.0.2220.41" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/sic-noticias-pt.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="News 🇵🇹🇧🇷",SIC Noticias 🇵🇹
-+https://cdnapisec.kaltura.com/p/4526593/sp/4526593/playManifest/entryId/1_j8ztwihx/deliveryProfileId/672/protocol/https/format/applehttp/a.m3u8
 
 #EXTINF:-1 tvg-country="PT" tvg-chno="16" cuid="20" tvg-name="SIC Replay 🇵🇹" tvg-id="SIC.Replay.pt" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/SICReplay.webp" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",SIC Replay 🇵🇹
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
@@ -1638,6 +1635,12 @@ https://cdn-canalextremadura.watchity.net/fast1/master.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-chno="" cuid="536" tvg-id="ElToroTV.TV" tvg-logo="https://graph.facebook.com/eltorotv.es/picture?width=200&height=200" group-logo="https://cdn-icons-png.freepik.com/512/2146/2146764.png" group-title="Channels 🇪🇸",El Toro TV 🇪🇸
 https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 
+#EXTINF:-1 tvg-country="ES" cuid="280" tvg-chno="" tvg-name="TV3CAT 🇪🇸" tvg-id="TV3CAT.es" tvg-logo="https://www.3cat.cat/_resources/favicons/3cat-favicon-192x192.png" group-logo="https://cdn-icons-png.freepik.com/512/2146/2146764.png" group-title="Channels 🇪🇸",TV3CAT 🇪🇸
+https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8
+
+#EXTINF:-1 tvg-country="ES" cuid="280" tvg-chno="" tvg-name="Bon dia" tvg-id="TV3CAT.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Logo_Bon_Dia_TV.png" group-logo="https://cdn-icons-png.freepik.com/512/2146/2146764.png" group-title="Channels 🇪🇸",Bon Dia 🇪🇸
+https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+
 #EXTINF:-1 tvg-country="ES" tvg-chno="" cuid="504" tvg-name="¡HOLA!.TV" tvg-id="¡HOLA!.TV.es" tvg-logo="https://logo.m3uassets.com/holatv.png" group-logo="https://cdn-icons-png.freepik.com/512/2146/2146764.png" group-title="Channels 🇪🇸",¡Hola! TV 🇪🇸
 #EXTGRP: Channels 🇪🇸
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -1791,6 +1794,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/can
 
 #EXTINF:-1 tvg-country="FR" tvg-chno="46" id="Arte.fr" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_arte-5637da-a7b07d-0@3x.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",Arte 🇫🇷
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
+
 
 #EXTINF:-1 tvg-country="FR" tvg-chno="" cuid="542" tvg-name="TMC" tvg-id="TMC.fr" tvg-logo="https://logo.m3uassets.com/tmc.png" group-logo="https://cdn-icons-png.freepik.com/512/2490/2490481.png" group-title="Channels 🇫🇷",TMC 🇫🇷
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
@@ -2020,6 +2024,9 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-country="IT" tvg-chno="" cuid="285" tvg-name="Discovery.Channel" tvg-id="Discovery.Channel.it" tvg-logo="https://logo.m3uassets.com/discoveryturbo.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",Discovery Turbo 🇮🇹
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 https://wp7-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09723/stb-dash-fhd-avc/SV09723.mpd
+
+#EXTINF:-1 tvg-country="IT" tvg-chno="" cuid="285" tvg-name="" tvg-id="" tvg-logo="https://i.imgur.com/aXAUyLN.png" group-logo="https://cdn-icons-png.freepik.com/512/10710/10710379.png" group-title="Channels 🇮🇹",Club tv 🇮🇹
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 
 ---
 
