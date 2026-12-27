@@ -1,4 +1,6 @@
-Telegram: https://t.me/insplinks
+
+ Blog: https://jerrymoz.wordpress.com/
+ Telegram: https://t.me/insplinks
 
 Egs Utilizadas na Inspiration Free tv & Pluto.
 
