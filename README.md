@@ -8,7 +8,7 @@ Egs Utilizadas na Inspiration Free tv.
 - https://raw.githubusercontent.com/rootcoder/epgtv/main/guide.xml.gz
 - https://www.open-epg.com/generate/JVDwzRJDcu.xml.gz
 - https://warningfm.github.io/x1/epg/guide.xml.gz
-- 
+
  Egs Utilizadas na Pluto
 
 - https://i.mjh.nz/PlutoTV/all.xml.gz
