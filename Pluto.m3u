@@ -31,6 +31,12 @@ https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8
 #EXTINF:-1 cuid="101" tvg-name="❖ Multi Mix" tvg-id="" tvg-logo="https://imgur.com/9X4qU4M.png" group-logo="https://cdn-icons-png.freepik.com/512/2112/2112926.png" group-title="Novelas 🌎",☆ Multi Mix 🇧🇷
 +https://stmv.webtvninjas.com.br/multimix/multimix/playlist.m3u8
 
+#EXTINF:-1 cuid="124" tvg-name="Novelisima 🇲🇽" tvg-id="plex.tv.Novelisima.plex" tvg-logo="https://nov.vod.immergo.tv/nov/uploaded/f61c1bb0-b804-4ce6-9050-27879ba43004.png" group-logo="https://cdn-icons-png.freepik.com/512/2112/2112926.png" group-title="Novelas 🌎",☆ Novelisima 🇧🇷
+https://cis-no-samsung.otteravision.com/cis/no/no_h265.m3u8
+
+#EXTINF:-1 cuid="100" tvg-name="A Escrava Isaura" tvg-id="" tvg-logo="https://i.imgur.com/851wj7w.png" group-logo="https://cdn-icons-png.freepik.com/512/2112/2112926.png" group-title="Novelas 🌎",A Escrava Isaura 🇧🇷
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/A_Escrava_Isaura_BR/A_Escrava_Isaura.m3u8
+
 #EXTINF:-1 cuid="102" tvg-name="❖ A terra Prometida" tvg-id="BR30002677" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR30002677_20250528T010250SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/2112/2112926.png" group-title="Novelas 🌎",☆ A terra Prometida 🇧🇷
 https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Samsung/ATerraPrometida_BR/ATerraPrometida.m3u8
 
