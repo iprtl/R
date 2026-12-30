@@ -279,7 +279,7 @@ http://37.187.138.41:80/ZimboTV/index.m3u8
 #EXTINF:-1 tvg-chno="34" cuid="43" tvg-name="TVM Internacional" tvg-id="TVM.HD.mt" tvg-logo="https://www.tvm.co.mz/templates/templatetvmmain/favicon.ico" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",TVM Internacional ᴸᴼᵂ 🇲🇿
 +http://online.tvm.co.mz:1935/live/Channel2.smil/playlist.m3u8?wowzasessionid=@iprtlk
 
-#EXTINF:-1 tvg-id="TVBRICSPortuguese.br" tvg-logo="https://i.imgur.com/vLpm8tN.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",TV BRICS Portuguese
+#EXTINF:-1 tvg-id="TVBRICSPortuguese.br" tvg-logo="https://i.imgur.com/vLpm8tN.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",TV BRICS Portuguese 🇵🇹
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/tracks-v1a1/mono.ts.m3u8
 
 =====================❖========================
@@ -298,7 +298,7 @@ https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8?wowzasessionid=@iprtlk
 #EXTINF:-1 tvg-country="PT" tvg-chno="033" cuid="47" tvg-name="Assim é Portugal 🇵🇹" tvg-id="" tvg-logo="https://assimeportugal.com/wp-content/uploads/2020/10/lg-assim.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",Assim é Portugal 🇵🇹
 https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8
 
-#EXTINF:-1 tvg-country="PT" tvg-chno="035" cuid="48" tvg-name="RFPtv" tvg-id="" tvg-logo="https://www.rfptv.pt/storage/479/config/MYvhCGImba3MPCwmRu2pZgGkFhy2L6tkTLsSO3LN.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",RFPtv ᴸᴼᵂ 🇵🇹
+#EXTINF:-1 tvg-country="PT" tvg-chno="035" cuid="48" tvg-name="RFPtv" tvg-id="" tvg-logo="https://rfptv.pt/uploads/slides/img_6a481c3e6fea67.33335108.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",RFPtv ᴸᴼᵂ 🇵🇹
 #EXTVLCOPT:http-origin=https://player.logicahost.com.br/
 #EXTVLCOPT:http-referrer=https://player.logicahost.com.br/
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
@@ -550,20 +550,20 @@ https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
 #EXTINF:-1 tvg-chno="" cuid="072" tvg-id="Celebrity Scene TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/celebrityscene.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="World News 🌍",Celebrity Scene TV 🇺🇸
 https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8?wowzasessionid=@iprtlk
 
-#EXTINF:-1 tvg-chno="" cuid="073" tvg-name="24h 🇪🇸" tvg-id="ESBC4100004J1" tvg-logo="https://logo.m3uassets.com/24h.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="World News 🌍",24h 🇪🇸
+#EXTINF:-1 tvg-country="ES"tvg-chno="" cuid="073" tvg-name="24h 🇪🇸" tvg-id="ESBC4100004J1" tvg-logo="https://logo.m3uassets.com/24h.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="World News 🌍",24h 🇪🇸
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15621
 https://ztnr.rtve.es/ztnr/1694255.m3u8
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 
-#EXTINF:-1 tvg-chno="" cuid="74" tvg-name="El.País" tvg-id="El.País.es" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/ElPais.webp" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="World News 🌍",El País 🇪🇸
+#EXTINF:-1 tvg-country="ES"tvg-chno="" cuid="74" tvg-name="El.País" tvg-id="El.País.es" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/ElPais.webp" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="World News 🌍",El País 🇪🇸
 https://daiconnect.com/live/hls/tvup/lg-elpais/.m3u8?DID=[DEVICE_ID]&DAdID=[IFA]&DAdIDT=[IFA_TYPE]&ULAdT=[LMT]&UDNS=[DNS]&UUA=[UA]&UIP=[IP]&UGDPR=[GDPR]&USrGDPRC=[GDPR_CONSENT]&Ucntr=[COUNTRY]&UPP=[US_PRIVACY]&ApStURL=[APP_STOREURL]&ApBdl=[APP_BUNDLE]&ApNm=[APP_NAME]&ApV=[APP_VERSION]&DT=[DEVICE_TYPE]&DMk=[DEVICE_MAKE]&DMdl=[DEVICE_MODEL]&VwSz=[VIEWSIZE]&FCK=[FCK]
 https://jmp2.uk/stvp-ESBC39000033J
 
 
-#EXTINF:-1 tvg-chno="" cuid="76" tvg-name="Negócios tv 🇪🇸" tvg-id="ESBD3400001AA" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3400001AA_20241022T050601SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="World News 🌍",Negócios tv 🇪🇸
+#EXTINF:-1 tvg-country="ES"tvg-chno="" cuid="76" tvg-name="Negócios tv 🇪🇸" tvg-id="ESBD3400001AA" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3400001AA_20241022T050601SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="World News 🌍",Negócios tv 🇪🇸
 https://streaming013.gestec-video.com/hls/negociostv.m3u8?ads.vf=RyS71-C7hNm
 
-#EXTINF:-1 tvg-chno="" cuid="78" tvg-name="Canal Sur Más Noticias 🇪🇸" tvg-logo="https://cdn2.rtva.interactvty.com/clients_logos/325c2f9998e74cc38e88d68e23b9c3a8.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="World News 🌍",Canal Sur Más Noticias 🇪🇸
+#EXTINF:-1 tvg-country="ES"tvg-chno="" cuid="78" tvg-name="Canal Sur Más Noticias 🇪🇸" tvg-logo="https://cdn2.rtva.interactvty.com/clients_logos/325c2f9998e74cc38e88d68e23b9c3a8.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="World News 🌍",Canal Sur Más Noticias 🇪🇸
 https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8?wowzasessionid=@iprtlk
 
 =====================❖======================== 
