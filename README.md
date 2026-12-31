@@ -14,9 +14,10 @@ Thanks for visiting! ✨ Let's build something awesome together.
 
 - **[Blog: Inspiration Links](https://jerrymoz.wordpress.com/)**
 - **[Telegram: Inspiration Links](https://t.me/insplinks)**
-- [Listas Inspiration](#Listas-disponibilizadas)
-- [EPGS](#Epgs-Utilizadas-na-Inspiration-Free-tv)
-- [Lista de Canais Freetv](#Lista-de-Canais-da-Inspiration-Freetv)
+- **[Listas Inspiration](#Listas-disponibilizadas)**
+- **[EPGS](#Epgs-Utilizadas-na-Inspiration-Free-tv)**
+- **[Lista de Canais Freetv](#Lista-de-Canais-da-Inspiration-Freetv)**
+- **[Lista de Canais Pluto](#Lista-de-Canais-da-Pluto)**
 
 ---
 
@@ -595,6 +596,873 @@ Thanks for visiting! ✨ Let's build something awesome together.
 - Miami DJ
 - Spoops tv
 - Fashion Secrets 🇺🇸
+
+---
+
+## Lista de Canais da Pluto.
+
+- Tela Brasil tv ᴸᴼᵂ 🇧🇷
+- Multi Mix 🇧🇷
+- Novelisima 🇧🇷
+- A Escrava Isaura 🇧🇷
+- A terra Prometida 🇧🇷
+- Os Dez Mandamentos 🇧🇷
+- Minha Identidade e Beleza de Gangnam 🇧🇷
+- Wedo tv Amor 🇧🇷
+- Malhação Fast 🇧🇷
+- Rakuten viki 🇺🇸🇰🇷
+- Fréquence Novelas 🇫🇷
+- TeleNovela tv 🇫🇷
+- Novela Channel 🇫🇷
+- Televisa Telenovelas 🇫🇷
+- Passion Novelas 🇫🇷
+- Canela.TV Narco-Drama 🇲🇽 (vᴘɴ 🇺🇸)
+- Todo Novelas Más Pasiones 🇲🇽
+- Canela tv 🇲🇽 (vᴘɴ 🇺🇸)
+- Novelas México 🇲🇽
+- Azteca Corazon 🇲🇽
+- TV Novelas 🇻🇪
+- Novelas Dramas 🇲🇽
+- Novelas Romance 🇲🇽
+- Todo Novelas 🇲🇽
+- Sony One Novelas 🇲🇽
+- Novelas Turcas 🇺🇸🇲🇽
+- ViX Novelas de Romance 🇲🇽
+- ViX Villanos de Novela 🇲🇽
+- ViX Novelas en familia 🇲🇽
+- ViX Novelas de oro 🇲🇽
+- Telemundo Novelas Clasicas 🇵🇷
+- 13 Teleseries 🇨🇱
+- Kuriakos Kids 🇵🇹
+- GLN 🇧🇷
+- Duck tv 🇧🇷
+- Pica Pau 🇧🇷
+- De Criança para Criança 🇧🇷
+- HTO Kids 🇧🇷
+- Rakuten Família 🇵🇹
+- Pocoyo 🇧🇷
+- Léo e Lully 🇧🇷
+- Patrulha Canina 🇧🇷
+- Os Padrinhos Mágicos 🇧🇷
+- Tom & Jerry 🇧🇷
+- Popeye 🇧🇷
+- Nickelodeon Bob Esponja 🇧🇷
+- Toon Goggles 🇧🇷
+- Os Smurf 🇧🇷
+- Os Smurf₂ 🇧🇷
+- Teletubbies 🇧🇷
+- Moranguinho 🇧🇷
+- Kids Club 🇧🇷
+- O Reino Infantil 🇧🇷
+- BabyFirst 🇧🇷
+- Nick Jr. Club 🇧🇷
+- Nickelodeon iCarly 🇧🇷
+- Nickelodeon Rocker Power TV 🇧🇷
+- Nickelodeon Clássico 🇧🇷
+- As Tartarugas Ninja 🇧🇷
+- Retro Cartoon 🇧🇷
+- Desenhos Clássicos 🇧🇷
+- Turma da Mônica 🇧🇷
+- Kids Mais 🇧🇷
+- FoX Kids 🇧🇷
+- Oggy e as Baratas Tontas 🇧🇷
+- PBS Retro 🇺🇸
+- Super Mario Bros 🇺🇸
+- Animation+ 🇺🇸
+- BBC Kids 🇺🇸
+- Camp Spoopy 🇺🇸
+- TG Junior Kids 🇺🇸
+- Barbie and Friends 🇺🇸
+- Xtrema Cartoons 🇦🇷
+- Moonbug 🇺🇸 [ʀᴏkυ]
+- Tortues Ninja 🇺🇸
+- GoGO Gadget 🇺🇸
+- Inspector Gadget 🇺🇸
+- 90's Kids 🇺🇸
+- Smurf tv 🇺🇸
+- Sonic the Hedgehog 🇺🇸
+- PBS Kids 🇺🇸
+- Cartoon Rewind By WB (vᴘɴ 🇺🇸)
+- ZooMoo 🇺🇸
+- Lego Kids 🇺🇸
+- Garfield and Friends 🇺🇸
+- Duck tv 🇺🇸
+- KidsFlix TV
+- KidsFlix 2
+- Duck tv 🇪🇸
+- Boing 🇮🇹
+- Clan 🇪🇸
+- Os Simpsons 🇧🇷
+- TVG Xabarin 🇪🇸
+- Torococo TV 🇻🇪
+- Pequeradio TV 🇪🇸
+- South Park (Coleção Cartman) 🇧🇷
+- South Park (Coleção Kenny) 🇧🇷
+- South Park (Coleção Kyle) 🇧🇷
+- South Park (Coleção Stan) 🇧🇷
+- Comedy Central South Park 🇧🇷
+- Animax
+- Anime Max 🇪🇸
+- loading tv 🇧🇷
+- Geekdot 🇧🇷
+- Anime Ação 🇧🇷
+- Hallo! Anime 🇧🇷
+- Locomotion 🇪🇸
+- Anime Onegai₁ 🇧🇷
+- Anime Onegai₂ 🇧🇷
+- Anime Onegai₃ 🇧🇷
+- Anime Onegai₄ 🇧🇷
+- Anime Onegai₅ 🇧🇷
+- Ztv 🇨🇱
+- America's Funniest Home Videos 🇺🇸
+- Sitecom Legends
+- National Lampoon 🇺🇸
+- BBC Comedy 🇬🇧 (vᴘɴ 🇺🇸)
+- Portlandia 🇺🇸 (vᴘɴ 🇺🇸)
+- Portlandia IFC 🇺🇸
+- Slightly Off IFC 🇺🇸
+- U&Laughs 🇬🇧
+- Mr. Bean Live Action 🇬🇧
+- Mr.Bean 🇪🇸
+- Mr.Bean 🇫🇷
+- Pegadinhas Just for Laughs
+- LOL tv
+- LOL! Network
+- Porta tv 🇧🇷
+- Always Funny 🇺🇸
+- Comedy Central Roast 🇺🇸
+- Comedy Central Animation 🇺🇸
+- The Pet Collective 🇺🇸🇲🇽
+- Voyages & Saveurs 🇫🇷
+- CTV @ Home 🇬🇧
+- Hungry 🇺🇸
+- Tastemade Smokehouse 🇺🇸
+- The Jamie Oliver Channel 🇺🇸
+- TV Parana Turismo 🇧🇷
+- Sabor & Arte 🇧🇷
+- Tastemade 🇧🇷
+- Tastemade 🇪🇸
+- Andalucía Cocina 🇪🇸
+- Cocina Familiar 🇪🇸
+- Tv Cocina 🇪🇸
+- BBC Food 🇺🇸
+- Viajes & Sabores 🇪🇸
+- Travel + Adventure WBtv (vᴘɴ 🇺🇸)
+- Journy 🇺🇸
+- Mundo Viajero 🇪🇸
+- Andalucía Turismo 🇪🇸
+- The Beach Show 🇺🇸
+- Travel & Living 🇮🇹
+- Travelxp 🇩🇪🇬🇧
+- Jamaica Travel Channel 🇺🇸
+- Autentic Travel
+- Tastemade Travel 🇺🇸
+- GoUSA 🇺🇸
+- Trips Marter 🇺🇸
+- Tastemade Casa 🇧🇷
+- Tastemade Home 🇺🇸
+- The Bob Ross Channel 🇺🇸
+- Escape to the Country 🇺🇸
+- 5 Minute Crafts 🇺🇸
+- AWE 🇺🇸
+- Superyacht tv 🇺🇸
+- Architectural Digest 🇺🇸
+- The Boat Show 🇮🇹
+- The Breakfast Club 🇺🇸
+- ¡HOLA! Play 🇪🇸
+- Imagen TV+ 🇲🇽
+- ET Live Entertainment Tonight 🇺🇸
+- Celeb Reality 🇺🇸
+- Hollywire 🇺🇸
+- Young Hollywood tv 🇺🇸
+- Sidewalks 🇺🇸
+- E! Keeping Up 🇺🇸
+- Made In Hollywood 🇺🇸
+- Incroyables Transformations 🇫🇷
+- Zone Interdite 🇫🇷
+- Popstar! TV 🇺🇸
+- Fashion Secrets 🇺🇸
+- FashionTV L'Original 🇺🇸
+- The TMZ Channel 🇺🇸
+- Conan O'Brien TV (vᴘɴ 🇺🇸)
+- BBC Top Gear 🇬🇧
+- The ChatShow 🇬🇧
+- The Graham Norton Show 🇬🇧
+- Best of The Drew Barrymore Show 🇺🇸
+- Letterman TV 🇨🇦🇺🇸
+- The Ed Sullivan Show 🇧🇷🇺🇸
+- Johnny Carson TV 🇺🇸 (vpn 🇺🇸)
+- Sony One Emoções 🇧🇷
+- BET 🇧🇷
+- NCIS 🇧🇷
+- CSI Miami 🇧🇷
+- FilmRise Series Gratis 🇪🇸
+- Action & Drama tv 🇬🇧
+- Pluto TV Sherlock 🇬🇧
+- The Sherlock Holmes Channel 🇬🇧
+- ABC Entertains 🇬🇧
+- Midsomer Murders 🇬🇧
+- 282 Nip/Tuck 🇺🇸
+- Crime ThrillHer by Lifetime 🇺🇸
+- Lifetime Love & Drama 🇺🇸
+- OuterSphere 🇺🇸
+- Outlaw (vᴘɴ 🇺🇸)
+- Acorn TV Mysteries 🇬🇧
+- Entertainment Hub 🇬🇧
+- Vice 🇺🇸
+- Murder She Wrote 🇺🇸
+- The Love Boat 🇺🇸
+- Dynasty 🇺🇸
+- Family Ties 🇺🇸
+- ALF 🇺🇸
+- Classic TV Drama 🇺🇸
+- Little House on the Prairie (💬 🇺🇸)
+- The Dick Van Dyke Show 🇺🇸
+- Las Vegas 🇺🇸
+- XPTV 2 🇺🇸
+- XPTVUS 🇺🇸
+- The FBI 🇺🇸
+- Lassie 🇺🇸
+- Z Nation 🇧🇷
+- Z Nation 🇪🇸
+- FilmRise Z Nation 🇺🇸
+- The Walking Dead Universe 🇺🇸
+- The Walking Dead Universe² (vᴘɴ 🇺🇸)
+- The Walking Dead by AMC 🇧🇷 (vᴘɴ 🇺🇸)
+- The Addams Family 🇺🇸
+- Alfred Hitchcock Presents 🇺🇸
+- The X Files 🇺🇸
+- The Librarians (vᴘɴ 🇺🇸)
+- CSI 🇺🇸
+- Criminal Minds 🇺🇸
+- BritBox Mysteries 🇬🇧
+- Circle Country 🇺🇸
+- Bet Pluto tv 🇺🇸
+- Ebony Drama by Lionsgate 🇺🇸
+- her Sphere by Lionsgate 🇺🇸
+- ION 🇺🇸
+- ION Plus 🇺🇸
+- ION Mystery⁴ᵏ 🇺🇸
+- Universal Crime 🇺🇸
+- Nonstop Drama 🇺🇸
+- MHz Now 🇺🇸
+- BBC Drama 🇪🇸
+- Stories By AMC 🇺🇸
+- CW Gold 🇺🇸
+- CW Forever 🇺🇸
+- Cheers + Frasier 🇺🇸
+- Cirque du Soleil
+- AMC Cupid 🇬🇧
+- AMC Reality 🇬🇧
+- Love After Lockup We TV 🇺🇸
+- Love After Lockup 🇺🇸
+- Bravo The Real HouseWives Vault 🇺🇸
+- Come Dine With Me 🇬🇧
+- This Old House Makers Channel (vᴘɴ 🇺🇸)
+- The Hotel Inspector 🇺🇸 (vpn 🇺🇸)
+- Science Is Amazing (vpn 🇺🇸)
+- Popular Science (vpn 🇺🇸)
+- Life Down Under 🇺🇸
+- Chip & Jo Feels Like Home by Magnolia Network 🇺🇸
+- Life Below Zero 🇺🇸
+- Dog the Bounty Hunter (vpn 🇺🇸)
+- Wheels & Steel (vᴘɴ 🇺🇸)
+- I (Almost) Got Away with It (vᴘɴ 🇺🇸)
+- Love Kills (vᴘɴ 🇺🇸)
+- Live PD Greatest Shifts 🇺🇸
+- Live PD Presents 🇺🇸
+- 5 Emergency Rescue 🇬🇧
+- Untold Stories of the ER 🇺🇸
+- Medical Incredible (vᴘɴ 🇺🇸)
+- The Repair Shop by WBtv 🇬🇧
+- Wedo Big Stories 🇺🇸
+- The Challenge 🇺🇸
+- NBC Lx Home 🇺🇸
+- Storage Wars by A&E 🇺🇸
+- Million Dollar Listing Vault 🇺🇸
+- HomeFul 🇺🇸
+- Complex TV 🇺🇸
+- Sheriffs El Dorado County 🇺🇸
+- Love Island Danmark 🇺🇸
+- Love Island USA 🇺🇸
+- Matched Married Meet by Lifetime 🇺🇸
+- America's Next Top Model 🇺🇸
+- Britain's Next Top Model 🇺🇸
+- Big Brother 🇺🇸
+- All Weddings WE TV 🇺🇸
+- All Reality WE TV
+- The Amazing Race 🇺🇸
+- This Old House 🇺🇸
+- DCC Making the Team 🇺🇸
+- AX Men 🇺🇸
+- BBC Home & Garden 🇬🇧
+- Homes Under the Hammer 🇬🇧
+- Welcome Home by WB (vᴘɴ 🇺🇸)
+- Beach Day by WB (vᴘɴ 🇺🇸)
+- Extreme Jobs By Lionsgates (vᴘɴ 🇺🇸)
+- Ultimate Builds 🇺🇸
+- Trailers 🇪🇸
+- Trailers 🇮🇹
+- Trailers 🇫🇷
+- Channel 1 🇧🇷
+- 1980 Channel 🇧🇷
+- Sessão Trash 🇧🇷
+- Ficção Científica 🇧🇷
+- Filmes Aventura 🇧🇷
+- Filmes Sucessos 🇧🇷
+- Filmelier TV 🇧🇷
+- Netmovies TV 🇧🇷
+- Cine Classicos 🇧🇷
+- Rakuten Top Movies (💬 🇧🇷)
+- FreeTv Drama (💬 🇧🇷)
+- FreeTv Crime (💬 🇧🇷)
+- Dark Matter (💬 🇧🇷)
+- DarkFlix (💬 🇧🇷)
+- CineMonde (💬🔊 🇧🇷)
+- Cindie Lite (💬🔊 🇧🇷)
+- My Time Movie Network (💬 🇧🇷)
+- Adrenalina Pura TV 🇧🇷
+- Runtime Tv & Filmes 🇧🇷
+- Runtime Família 🇧🇷
+- Runtime Comedia 🇧🇷
+- Runtime CinEspanto 🇧🇷
+- Runtime Crime 🇧🇷
+- Runtime Action 🇧🇷
+- Pluto Comédia 🇧🇷
+- Tv Club 🇧🇷
+- Europa+ 🇧🇷
+- TV Filmes Nacionais 🇧🇷
+- Sou+Pop Tv 🇧🇷
+- Urban Movies 🇧🇷
+- OUTflix Movies (vpn 🇺🇸)
+- MGM Presents 🇺🇸
+- MGM Presents Action 🇺🇸
+- 50 Cent Action (vpn 🇺🇸)
+- Movie Hub 🇺🇸
+- Movie Hub Action 🇺🇸
+- Movie Hub Romance 🇺🇸
+- GoldenTV 🇺🇸
+- FreeTV Estelar 🇲🇽
+- At the Movies (vᴘɴ 🇺🇸)
+- Shout! Movies 🇺🇸 (vpn 🇺🇸)
+- OUTflix Movies 🇬🇧
+- Clic Azteca 🇲🇽 (vpn 🇺🇸)
+- Popflix 🇬🇧
+- CineMadame 🇮🇹
+- Staff Picks 🇺🇸
+- Flicks of Fury 🇺🇸
+- Film Crime Time 🇮🇹 (vpn 🇺🇸)
+- The Wu Tang Collection TV 🇺🇸
+- Viafree Movies 🇺🇸
+- Cine Aventura 🇪🇸
+- CinePride 🇺🇸
+- Cine Drama 🇪🇸
+- Pluto Comedy 🇺🇸
+- Pluto TV Movies 🇺🇸
+- Pluto TV Icons 🇺🇸
+- Pluto Action 🇺🇸
+- Pluto Fantastic Movies 🇺🇸
+- Pluto Crime Movies 🇺🇸
+- Pluto Reaction Movies 🇺🇸
+- Pluto Action Movies 🇺🇸
+- Pluto SCI FI 🇺🇸
+- Trending Now 🇺🇸
+- Family Movie Club 🇺🇸
+- Miramax Movies Cnannel 🇺🇸
+- FilmRise Free Movies 🇺🇸
+- FilmRise Action 🇨🇦
+- FilmRise Action
+- FilmRise Sci-Fi 🇺🇸
+- Universal Movies 🇺🇸
+- Samuel Goldwyn Films 🇺🇸
+- The Twilight Zone 🇺🇸
+- Lifetime Movies Love & Drama (vpn 🇺🇸)
+- Lifetime Holiday Movie Favorites 🇺🇸
+- Hallmark Holiday Favorites 🇺🇸
+- Always Christmas (vpn 🇺🇸)
+- Gravitas Movies 🇺🇸
+- Paramount Movie Channel 🇺🇸
+- MovieSphere 🇺🇸
+- MovieSphere by Lionsgate 🇺🇸
+- gu immortali van Damme vs lunogreen 🇮🇹
+- MovieDome 🇬🇧
+- Korean tv 🇺🇸🇰🇷
+- Magnolia Selects 🇺🇸
+- Movie Italy Channel 🇺🇸🇮🇹
+- Midnight Pulp 🇺🇸🇰🇷 (vpn 🇺🇸)
+- New KMovies 🇪🇸🇰🇷
+- Canela.TV Hollywood y Mas 🇲🇽 (vpn 🇺🇸)
+- Popcorn Central 🇨🇱 (vpn 🇺🇸)
+- 24 Hour Free Movies 🇺🇸
+- Bigtime Peliculas Gratis 🇲🇽
+- Movies! 🇺🇸
+- Movies Action 🇺🇸
+- Movies Thriller 🇺🇸
+- Clube de Terror 🇧🇷
+- Cine Terror 🇧🇷
+- Terror Trash 🇧🇷
+- Dark Shadows 🇺🇸
+- Horror Stories by WB (vᴘɴ 🇺🇸)
+- Free Horror & Thriller 🇺🇸
+- Dark Matter 🇺🇸
+- Trailers From Hell 🇺🇸
+- Nightmare Network 🇺🇸
+- Horror by ALTER 🇺🇸
+- Wedo Movies 🇬🇧
+- IFC Films Picks (vpn 🇺🇸)
+- AMC Thrillers 🇺🇸
+- American Horrors 🇺🇸
+- Cine Aliens 🇮🇹🇺🇸
+- Scream Box tv 🇺🇸
+- ScreamIN 🇫🇷
+- Watch it Scream 🇺🇸
+- TCL Horror 🇺🇸
+- Pluto Terror 🇺🇸
+- Pluto Horror 🇺🇸
+- FrightFlix 🇺🇸
+- Horror Machine 🇺🇸
+- MGM Presents Horror 🇺🇸
+- The Asylum Australiano
+- The Asylum Movie Cnhannel (vpn 🇺🇸)
+- Horror Club 🇮🇹
+- Cine Friki 🇪🇸
+- Tvs Horror 🇺🇸
+- Dread TV 🇺🇸
+- Scares by Shudder
+- Cult Films 🇺🇸
+- Filmrise Horror 🇺🇸
+- Fear Zone 🇺🇸
+- Urban Retro 🇧🇷
+- Sony One Clássicos 🇧🇷
+- Classic Cinema (vpn 🇺🇸)
+- MGM Presents Westerns 🇺🇸
+- Icon Films Classics 🇬🇧
+- Samuel Goldwyn Classics 🇺🇸
+- FilmRise Western 🇺🇸
+- FilmRise Classic TV 🇨🇦
+- 00S REPLAY 🇬🇧
+- 90S Throwback 🇬🇧
+- 80S Rewind 🇬🇧
+- Non-Stop '90s 🇺🇸
+- Western Bound 🇺🇸
+- SHOUT! TV 🇺🇸
+- Universal Monsters 🇺🇸
+- Cinevault Westerns (vpn 🇺🇸)
+- Cinevault Westerns 🇺🇸
+- Cinevault Classics 🇺🇸
+- Action Hollywood Movies 🇺🇸
+- RCM 🇮🇹🇺🇸
+- Charlie Silence Movie 🇺🇸
+- Pluto Classic Movies 🇺🇸
+- Cowboy Movie Channel
+- CineWestern 🇺🇸🇮🇹
+- LoneStar 🇺🇸
+- Wild West tv 🇺🇸
+- TVs Classic Movies 🇺🇸
+- TVs Western Movies 🇺🇸🇮🇹
+- TVS Drive in Movie 🇺🇸🇮🇹
+- Hallo! Doc 🇧🇷
+- Detetives Médicos 🇧🇷
+- TV Investigação 🇧🇷
+- Pronto Socorro 🇧🇷
+- Curiosidade 🇧🇷
+- Quebrando o Tabu 🇧🇷
+- Docs Ville 🇺🇸
+- Urban Doc 🇧🇷
+- Galxy TV 🇺🇸
+- U&The Past 🇬🇧
+- Space Live Powered by Sen
+- Curiosity Now
+- True History 🇺🇸
+- FreeTV Saber Más 🇲🇽
+- Historian 🇺🇸
+- Docu Vision 🇺🇸
+- True Lives By Tv Studios 🇺🇸
+- Biography The Icons 🇺🇸
+- CGTN Documentary (vpn 🇺🇸)
+- REELZ Famous & Infamous 🇺🇸
+- Real Disaster Channel 🇺🇸
+- Real Disaster Channel² 🇺🇸
+- Declassified 🇺🇸
+- Music Legends 🇺🇸
+- Intervention by A&E 🇺🇸
+- PBS Digital Studios (vpn 🇺🇸)
+- The Titanic Channel 🇺🇸
+- TUDiscovery by WB 🇲🇽 (vᴘɴ 🇺🇸)
+- Discovery 🇮🇹
+- Universe Mysteries Solved 🇺🇸
+- Beyond History 🇺🇸
+- World War TV 🇺🇸
+- Wonder tv 🇺🇸
+- Inwonder tv 🇺🇸
+- Smithsonian Channel Selects 🇺🇸
+- Doc+ 🇺🇸
+- Documentary+ 🇺🇸
+- Cosmic Frontiers 🇺🇸
+- Historias de Ultratumba 🇲🇽
+- History 🇲🇽
+- History 🇺🇸
+- Autentic History 🇺🇸
+- Xtreme Outdoor by History 🇺🇸
+- Modern Marvels by History 🇺🇸
+- Military 🇺🇸
+- Assombrações 🇧🇷
+- Paranormal 🇧🇷
+- Unidentified 🇺🇸
+- Supernatural Drama 🇺🇸
+- Pluto Paranormal 🇺🇸
+- Paranormal by WBtv 🇺🇸
+- Ghosts Are real by WBtv 🇺🇸
+- UnXplained Zone 🇺🇸
+- Beyond Belief Fact or Fiction 🇺🇸
+- Ghost Dimension 🇺🇸
+- Ghost Hunters 🇺🇸
+- Haunt tv 🇺🇸
+- Mystery TV 🇺🇸
+- tv Paranormal 🇺🇸
+- Paranormal State 🇺🇸
+- Alien Nation 🇺🇸
+- Love Crime & History (vᴘɴ 🇺🇸🇫🇷)
+- Chasing Criminals by WBtv (vᴘɴ 🇺🇸)
+- FilmRise Mysteries
+- Crime Scene Tv 🇺🇸
+- I Survived… by AE 🇺🇸
+- The First 48 🇺🇸
+- Living With Evil by WBtv 🇺🇸
+- Court tv 🇺🇸
+- Law & Crime 🇺🇸
+- TruBlue 🇺🇸
+- COPS 🇺🇸
+- FilmRise Evil Killers 🇺🇸
+- JAIL 🇺🇸
+- 60 Days In Jail 🇺🇸
+- Cold Case Files by A&E 🇺🇸
+- Crime 360 by A&E 🇺🇸
+- American Crimes 🇺🇸
+- True Crime UK 🇬🇧
+- More tv Crime 🇺🇸
+- Crime & Justice 🇬🇧
+- World's Wildest Police Videos 🇺🇸
+- Filmrise America's Dumbest Criminals 🇺🇸
+- Filmrise True Crime 🇺🇸
+- Filmrise Forensic Files 🇺🇸
+- FilmRise World’s Most Evil Killers 🇺🇸
+- FilmRise Unsolved Mysteries 🇺🇸
+- Mysteria 🇺🇸
+- Total Crime 🇺🇸
+- Inside Crime 🇺🇸
+- Oxygen True Crime Archives 🇺🇸
+- Women Behind Bars 🇺🇸
+- TV One Crime & Justice 🇺🇸
+- Aftershock Homicide Hunter 🇺🇸
+- Aftershock Real Crime 🇺🇸
+- The New Detectives 🇺🇸
+- Crime Investigation 🇺🇸
+- The FBI Files 🇺🇸
+- AKC Dogs tv 🇺🇸
+- Tv + Pet 🇧🇷
+- Pet Lovers tv 🇧🇷
+- Vivir con Perros 🇪🇸
+- Vivir con Gatos 🇪🇸
+- Love Pets (vpn 🇺🇸)
+- Pet Club tv 🇺🇸
+- Barktv 🇺🇸
+- Lucky Dog 🇺🇸
+- Dog Whisperer with Cesar Milan 🇺🇸
+- Unleashed by Dogtv 🇺🇸
+- Rovr Pets (vpn 🇺🇸)
+- Nature Moments
+- Naturaleza Salvaje
+- Love Nature 🇺🇸
+- Love the Planet 🇮🇹
+- WildEarth 🇺🇸
+- Wild Oceans 🇺🇸
+- Spike Outdoors 🇬🇧
+- TV Backcountry 🇺🇸
+- BBC Earth 🇬🇧
+- Wild Nature 🇬🇧
+- BBC Dinos 24/7 🇬🇧
+- Earthday 365 🇺🇸
+- Real Wild 🇺🇸
+- Earth Touch tv 🇺🇸
+- Inwild tv 🇺🇸
+- Nature Time 🇺🇸
+- Adventure Earth 🇺🇸
+- EarthXtra 🇺🇸
+- Animals tv 🇺🇸
+- Wild life tv 🇺🇸
+- Animaux 🇫🇷
+- Xplore 🇩🇪
+- The Jack Hanna Channel 🇺🇸
+- NatureVision 🇺🇸
+- Ubisoft tv 🇧🇷
+- ESR Network 🇺🇸
+- Polidoro tv 🇧🇷
+- E Sports 🇪🇸
+- Team Liquid 🇺🇸
+- Pixel tv 🇺🇸
+- Esports Edge 🇺🇸
+- ESports Max
+- Tv da Pesca 🇧🇷
+- Italian Fishing TV 🇮🇹
+- Just.Fishing 🇺🇸
+- Hunt Fish TV 🇺🇸
+- Wild TV 🇺🇸
+- Field & Stream TV 🇺🇸
+- Wired2Fish 🇺🇸
+- Darcizzle Offshore 🇺🇸
+- Pursuit Up 🇺🇸
+- RightNow TV 🇺🇸
+- Outdoor Channel 🇺🇸
+- Outdoor Action tv 🇺🇸
+- MeatEater (vpn 🇺🇸)
+- Waypoint TV 🇺🇸
+- Bassmaster 🇺🇸
+- World Fishing Network 🇺🇸
+- Sport Fishing tv 🇺🇸
+- Drive Channel 🇧🇷
+- Auto TV 🇧🇷
+- TV Turbo 🇧🇷
+- Urban Turbo 🇧🇷
+- TV Esporte 🇧🇷
+- Acelerados 🇧🇷
+- U&Transport 🇬🇧
+- Speedvision 🇺🇸
+- FloRacing 24/7 🇺🇸
+- Discovery Turbo tv (vᴘɴ 🇺🇸)
+- Discovery Turbo tv 🇮🇹
+- Hagerty 🇺🇸
+- Speed Sport 1 🇺🇸 🏎️
+- Velocidad 🇪🇸
+- Nascar 🇺🇸
+- Monster Jam 🇺🇸
+- Torque Presented By History (vᴘɴ 🇺🇸)
+- Classic Car Auctions by History 🇬🇧
+- MotorTrend Fast TV 🇺🇸
+- Warner Bros TV Motorheads 🇺🇸
+- Drive tv 🇫🇷
+- MotorRacing 🇬🇧
+- NHRA tv 🇺🇸 [ᴏᴛᴛᴇʀᴀ]
+- Mtrspt1 🇬🇧
+- PowerNation 🇺🇸
+- Motorvision 🇺🇸
+- Choppertown 🇺🇸
+- Red Bull TV Motorsport 🇺🇸 🏍
+- In The Garage by WB (vᴘɴ 🇺🇸)
+- Canal Motor tv 🇺🇸
+- Canal Goat 🇧🇷
+- GE TV 🇧🇷
+- N SPORTS 🇧🇷
+- Desimpedidos 🇧🇷
+- ViX Lo Mejor de Liga MX 🇲🇽
+- Wedotv Sports 🇩🇪
+- Top Barça 🇪🇸🇺🇸
+- Top Barça² 🇪🇸🇺🇸
+- Real Madrid 🇪🇸
+- Willow Sports (vpn 🇺🇸)
+- ESPN 8 The Ocho 🇺🇸
+- PBR Velocity Series 🇺🇸
+- Victory+ (vᴘɴ 🇺🇸)
+- ACCDN 🇺🇸
+- Fanduel tv Extra 🇺🇸
+- Big 12 Studios 🇺🇸
+- Fox Sports 🇺🇸
+- CBS UEFA Champions League 🇺🇸
+- INTER 24/7 🇮🇹
+- DFB Play TV 🇬🇧🇪🇸
+- Fubo Sports Network
+- Unbeaten Sports Channel 🇺🇸
+- HBCU GO Sports (vpn 🇺🇸)
+- Cowboy+ Sports 🇺🇸
+- CBS Sports HQ 🇺🇸
+- CBS Sports Golazo 🇺🇸
+- More Than Sports 🇬🇧🇩🇪 🏉
+- NBC Sports Now 🇺🇸
+- MLB 🇺🇸
+- NFL 🇺🇸
+- NBC NHL 🇺🇸
+- Pac 12 Insider 🇺🇸
+- Goal TV 🇺🇸
+- Unbeaten Sports Channel 🇺🇸
+- Trace Sport Stars 🇺🇸
+- DAZN tv
+- FloHockey 24/7 🇺🇸
+- FTF Sports 🇩🇪 (vpn 🇺🇸)
+- DAZN Fast+
+- Women's Sports Network 🇺🇸
+- The NBA Channel 🇺🇸
+- K-Baseball TV 🇺🇸
+- ACL Cornhole TV 🇺🇸
+- Overtime 🇺🇸
+- Eurovision Sport 🇺🇸
+- Scooore 🇩🇪
+- Sports Illustrated TV 🇺🇸
+- Bowling TV 🇺🇸
+- Cricket Gold 🇬🇧
+- PLL Network 🇺🇸
+- Sports Grid 🇺🇸
+- MSG SportsZone 🇺🇸
+- RugbyPass TV 🇺🇸
+- Foosball TV 🇺🇸
+- AWSN 🇺🇸
+- Yahoo! Sports Network 🇺🇸
+- Ryz Sports Network 🇺🇸
+- Fox Deportes 🇺🇸
+- Zona TUDN 🇲🇽
+- TV Azteca Deportes Premium 🇲🇽
+- La liga Inside 🇪🇸
+- La Liga tv 🇪🇸
+- TYC Sports Fan 🇦🇷
+- ITV Deportes
+- Futsalmafer.tv 🇪🇸
+- Fifa+ 🇲🇽
+- Tennis Channel 🇺🇸 🎾
+- T2 🇺🇸 🎾
+- T2 🇺🇸 🎾
+- Tennis+ 🇺🇸
+- Tennis tv 🇺🇸
+- Pickleball TV 🇺🇸
+- PickleTV 🇺🇸
+- Pickleball Now 🇺🇸
+- GolfPass 🇺🇸
+- Golf Network 🇺🇸
+- Golf Nation 🇬🇧
+- Golf Television
+- PGA Tour 🇺🇸
+- DP World Tour Golf 🇺🇸
+- One Golf 🇺🇸
+- Golf Kingdom
+- N Golf Network 🇯🇵
+- Fuel tv 🇧🇷
+- Fuel tv 🇺🇸
+- Montagna! 🇮🇹
+- Team USA TV 🇺🇸
+- X Games Tv 🇺🇸
+- Nautical Channel 🇺🇸
+- Red Bull TV 🇺🇸
+- Infast 🇺🇸
+- TV Adventure 🇺🇸
+- Outside TV 🇺🇸
+- Horizon Sports 🇺🇸
+- Snowy Mountains Television 🇺🇸
+- Snowy River Tv 🇺🇸
+- World surf League 24/7 🇺🇸 🏄
+- Surfing+ 🇺🇸 🏄
+- Surf Cinema 🇺🇸 🏄
+- Surf Channel 🇪🇸 🏄
+- Xtrem Sports 🇺🇸 🏄
+- UFC 🇺🇸
+- WOW Women of Wrestling 🇺🇸
+- DAZN Ringside 🇺🇸
+- DAZN Combat 🇺🇸
+- SFT Combat 🇧🇷🇺🇸
+- One Championship tv 🇧🇷🇺🇸
+- HBO Boxing by WBtv 🇺🇸
+- Combatv 🇺🇸
+- Swerve Combat 🇺🇸
+- PFL Professional Fighters League 🇺🇸
+- PFL MMA 🇺🇸
+- Strongman Champion League 🇺🇸
+- XFC MMA 🇺🇸
+- Fite 24/7 🇺🇸
+- Hard Knock 🇺🇸
+- TNA Wrestling Channel 🇺🇸
+- Triton Poker 🇺🇸
+- Faduel tv Extra 🇬🇧
+- World Poker Tour 🇧🇷
+- WPT 🇺🇸
+- PokerGo 🇺🇸
+- Kozoom 🇺🇸
+- Billiards+ 🇺🇸
+- World Billiards tv 🇺🇸
+- Billiard TV 🇺🇸
+- TIKTOK Radio by Stingray
+- Movie Music
+- Qello Concerts
+- Tomorroland Radio
+- Clubbing tv
+- Live Music
+- Love Songs
+- Mais Um
+- Surf Roots TV 🇺🇸
+- AfrobeatsTV
+- Qwest Playlist
+- Stingray dJAZZ
+- Bluestnᴸᴼᵂ 🇺🇸
+- California Music Channel 🇺🇸
+- CMC USA
+- CMT Equal Play
+- Génération TV 🇫🇷
+- FilmRise Music
+- MegaBox
+- Cool Summer Channel
+- Top Mix tv Pop
+- Extra tv 🇮🇹
+- Vintage tv 🇧🇷
+- TV 538
+- Rockola tv
+- Recuerdos Retro 🇪🇸
+- Italianissimo 🇮🇹
+- Cantina tv 🇻🇪
+- Bom Channel 🇮🇹
+- Love tv 🇲🇰
+- Juice tv 🇳🇱
+- JuiceX Melo 🇳🇱
+- Melody 🇫🇷
+- That's 70 🇬🇧
+- That's 80 🇬🇧
+- That's 90s00s 🇬🇧
+- That's ROCK 🇬🇧
+- Vevo '70s & '80
+- Vevo 80s 🇬🇧
+- Vevo 90s 🇬🇧
+- Vevo '90s & '00 🇬🇧
+- Vevo Country
+- XITE 60s & 70s Groove
+- XITE 80' Flashback
+- XITE 90s Throwback
+- XITE Celebrates
+- XITE Hits
+- XITE Rock X Metal
+- MTV Biggest Pop
+- MTV Spankin' New 🇬🇧
+- MTV Classic 🇬🇧
+- MTV Rock 🇬🇧
+- MTV Made in Spain
+- MTV Flow Latino 🇪🇸
+- MTV Pluto 🇬🇧
+- MTV Best Off 🇬🇧
+- MTV Unplugged
+- Trace Latina
+- Trace UK
+- Trace Brasil 🇧🇷
+- Trace Urban²
+- Deluxe Music 🇩🇪
+- Deluxe Rap 🇩🇪
+- Deluxe Rock 🇩🇪
+- Deluxe Summertime 🇩🇪
+- SoniCentric/Island Escape (Relax)
+- SoniCentric/Fireplace Lounge (Relax)
+- SoniCentric/Relaxing Rain (Relax)
+- SoniCentric/Spring Escape (Relax)
+- SoniCentric/Tranquil Thunderstorms (Relax)
+- SoniCentric/Fish Tank (Relax)
+- SoniCentric/Relaxing Winterscapes (Relax)
+- SoniCentric/Autumn Escape (Relax)
+- Stingray Easy Listening
+- Stingray Rock Alternative
+- Stingray Hit List
+- Stingray Smooth Jazz
+- Stingray Y2K
+- Stingray Today's K-Pop
+- Stingray Nothing' But 90s
+- Stingray Remember 80s
+- Stingray Flashback 70s
+- Stingray Classic Rock
+- Stingray Éxitos del Momento
+- Stingray Pop Adult
+- Stingray Greatest Hits
+- Stingray Hot Country
 
 ---
 
