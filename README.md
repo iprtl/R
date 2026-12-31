@@ -2,7 +2,7 @@ Thanks for visiting! ✨ Let's build something awesome together.
 
  ---
 
- [![GitHub stars](https://img.shields.io/github/stars/itgoyo/500Days-Of-Github.svg?style=social&label=Star)](https://github.com/iprtl/mee) [![GitHub forks](https://img.shields.io/github/forks/itgoyo/500Days-Of-Github.svg?style=social&label=Fork)](https://github.com/iprtl/mee) [![GitHub watchers](https://img.shields.io/github/watchers/itgoyo/500Days-Of-Github.svg?style=social&label=Watch)](https://github.com/iprtl/mee) [![GitHub followers](https://img.shields.io/github/followers/itgoyo.svg?style=social&label=Follow)](https://github.com/iprtl/mee)
+ [![GitHub stars](https://img.shields.io/github/stars/itgoyo/500Days-Of-Github.svg?style=social&label=Star)](https://github.com/iprtl/R) [![GitHub forks](https://img.shields.io/github/forks/itgoyo/500Days-Of-Github.svg?style=social&label=Fork)](https://github.com/iprtl/R) [![GitHub watchers](https://img.shields.io/github/watchers/itgoyo/500Days-Of-Github.svg?style=social&label=Watch)](https://github.com/iprtl/R) [![GitHub followers](https://img.shields.io/github/followers/itgoyo.svg?style=social&label=Follow)](https://github.com/iprtl/R)
 
  ---
 
