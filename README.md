@@ -464,9 +464,9 @@ Thanks for visiting! ✨ Let's build something awesome together.
 - Fox Sports 2 🇲🇽
 - Fox Sports 3 🇲🇽
 - tdp 🇪🇸
-la chaine L'Equipe 🇫🇷
-Supertennis+ 🇮🇹
-Supertennis+₂ 🇮🇹
+- la chaine L'Equipe 🇫🇷
+- Supertennis+ 🇮🇹
+- Supertennis+₂ 🇮🇹
 - Bike Channel 🇮🇹
 - Rai Sport 🇮🇹
 - SoloCalcio 🇮🇹
