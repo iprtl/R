@@ -35,7 +35,7 @@ https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8
 https://cis-no-samsung.otteravision.com/cis/no/no_h265.m3u8
 
 #EXTINF:-1 cuid="100" tvg-name="A Escrava Isaura" tvg-id="" tvg-logo="https://i.imgur.com/851wj7w.png" group-logo="https://cdn-icons-png.freepik.com/512/2112/2112926.png" group-title="Novelas 🌎",A Escrava Isaura 🇧🇷
-https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/A_Escrava_Isaura_BR/A_Escrava_Isaura.m3u8
++https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/A_Escrava_Isaura_BR/A_Escrava_Isaura.m3u8
 
 #EXTINF:-1 cuid="102" tvg-name="❖ A terra Prometida" tvg-id="BR30002677" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR30002677_20250528T010250SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/2112/2112926.png" group-title="Novelas 🌎",☆ A terra Prometida 🇧🇷
 https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Samsung/ATerraPrometida_BR/ATerraPrometida.m3u8
@@ -81,7 +81,7 @@ https://jmp2.uk/stvp-FRBD15000024B
 🌈 𝙉𝙤𝙫𝗲𝙡𝙖𝙨 🇲🇽🇦🇷🇻🇪
 =====================❖======================== 
 
-#EXTINF:-1 cuid="118" tvg-name="Canela.TV Narco-Drama" tvg-id="plex.tv.Canela.TV.Narco-Drama.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1a0bf145-a80f-4dd5-8134-ecb3975c389f/CM-Plex-dark_logo-CanelaTV-narco_drama_-_Natalia_Rodriguez.png" group-logo="https://cdn-icons-png.freepik.com/512/2112/2112926.png" group-title="Novelas 🌎",☆ Canela.TV Narco-Drama 🇲🇽
+#EXTINF:-1 cuid="118" tvg-name="Canela.TV Narco-Drama" tvg-id="plex.tv.Canela.TV.Narco-Drama.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1a0bf145-a80f-4dd5-8134-ecb3975c389f/CM-Plex-dark_logo-CanelaTV-narco_drama_-_Natalia_Rodriguez.png" group-logo="https://cdn-icons-png.freepik.com/512/2112/2112926.png" group-title="Novelas 🌎",☆ Canela.TV Narco-Drama 🇲🇽 (vᴘɴ 🇺🇸)
 https://amg00658-amg00658c13-lg-us-7400.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-narcodramaltus-lgus/playlist.m3u8
 
 
@@ -362,10 +362,10 @@ https://jmp2.uk/plu-60faf9ddfcc1f200070a5932.m3u8
 #EXTINF:-1 cuid="280" tvg-name="Duck tv 🇪🇸🇺🇸" tvg-id="US3400003HI" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700001E6_20221214T045010SQUARE.png_20221214045011.png" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ Duck tv 🇺🇸
 https://d6lk10bkdgfae.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n0stmvwxmsf5c/playlist.m3u8
 
-#EXTINF:-1 tvg-id="plex.tv.KidsFlix.plex" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyeF06ZtGcsWp5cARiqiGJ47Nge3ZrnPpxtA&usqp=CAU" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ KidsFlix TV
+#EXTINF:-1 tvg-id="plex.tv.KidsFlix.plex" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyeF06ZtGcsWp5cARiqiGJ47Nge3ZrnPpxtA&usqp=CAU" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ KidsFlix TV 🇺🇸
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=50
 
-#EXTINF:-1 tvg-id="plex.tv.KidsFlix.plex" tvg-name="KidsFlix 2" tvg-logo="https://i.imgur.com/T5Gtuln.png" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ KidsFlix 2
+#EXTINF:-1 tvg-id="plex.tv.KidsFlix.plex" tvg-name="KidsFlix 2" tvg-logo="https://i.imgur.com/T5Gtuln.png" group-logo="https://cdn-icons-png.freepik.com/512/3636/3636254.png" group-title="Kids 🧒🌎",☆ KidsFlix 2 🇺🇸
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=134
 
 =====================❖======================== 
@@ -813,13 +813,13 @@ https://bit.ly/3QLfTvi?profile=inspirationLinks.m3u8
 https://aweencore-tcl.amagi.tv/playlist.m3u8
 +https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/awe-encore/playlist.m3u8?ads.vf=bLfQxpbhE6y
 
-#EXTINF:-1 cuid="412" tvg-name="Superyacht tv 🇺🇸" tvg-logo="https://superyacht.tv/wp-content/uploads/2022/06/Logo-Superyacht-tv-white-1536x163.png" group-logo="https://cdn-icons-png.freepik.com/512/7396/7396628.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Superyacht tv 🇺🇸
+#EXTINF:-1 cuid="412" tvg-name="Superyacht tv 🇺🇸" tvg-id="Superyacht.cz" tvg-logo="https://superyacht.tv/wp-content/uploads/2022/06/Logo-Superyacht-tv-white-1536x163.png" group-logo="https://cdn-icons-png.freepik.com/512/7396/7396628.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Superyacht tv 🇺🇸
 https://sy.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 cuid="413" tvg-name="Architectural Digest 🇺🇸" tvg-id="CABC5200009HX" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC5200009HX_20250121T094858SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/7396/7396628.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ Architectural Digest 🇺🇸
 +https://d3ouy9idpr6kd5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rxkm8u7dtmx7h/playlist.m3u8
 
-#EXTINF:-1 cuid="414" tvg-name="The Boat Show" tvg-id="plex.tv.The.Boat.Show.plex" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/vitor_theboatshow_1.png" group-logo="https://cdn-icons-png.freepik.com/512/7396/7396628.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ The Boat Show 🇮🇹
+#EXTINF:-1 cuid="414" tvg-name="The Boat Show" tvg-id="UK:.The.Boat.Show.be" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/vitor_theboatshow_1.png" group-logo="https://cdn-icons-png.freepik.com/512/7396/7396628.png" group-title="Tv • Lifestyles & Travel 🍽🛍️✈️",☆ The Boat Show 🇮🇹
 https://the-boat-show-ita-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-theboatshow-7-playout/master.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_year=&ads.did=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.google_ad_manager_nonce=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=172.70.216.36&ads.market=it&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.platform=web&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=0&ads.rtv_channel_name=the-boat-show-ita_it&ads.rtv_content_id=7&ads.rtv_content_language=it&ads.rtv_language=it&ads.rtvid=271861&ads.streaming_id=d1a6af72-810a-4801-890b-80659bf8d07b&ads.theboatshow_channel_id=7&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&channel_id=7&publishing_platform_id=5&tenant_identifier=theboatshow
 
 
@@ -866,7 +866,7 @@ https://the-boat-show-ita-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b74
 =====================❖========================
 
 #EXTINF:-1 cuid="427" tvg-name="The Breakfast Club" tvg-id="" tvg-logo="https://canvas-lb.tubitv.com/opts/5MVh3_mmQ1OFyA==/fa2f8c60-0492-4a50-a92d-4a034e9f89f3/CHgQeDoFMS4xLjlAAQ==" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="Tv • Celebrities 🤩",☆ The Breakfast Club 🇺🇸
-https://live-manifest.production-public.tubi.io/live/01eff731-e659-4011-9c28-bc1e7b0d8151/playlist.m3u8
++https://live-manifest.production-public.tubi.io/live/01eff731-e659-4011-9c28-bc1e7b0d8151/playlist.m3u8
 
 #EXTINF:-1 cuid="428" tvg-name="¡HOLA! Play 🇪🇸" tvg-id="ES:.¡HOLA!.Play.be" tvg-logo="https://tvpmlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/70/02/48/ESBA1400008NE_20210512T003430.png" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="Tv • Celebrities 🤩",☆ ¡HOLA! Play 🇪🇸
 https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6433-playout/master.m3u8?ads.app_bundle=&ads.app_name=LG%20Channel%20Plus&ads.app_store_url=&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.device_lmt=&ads.device_model=&ads.did=&ads.fck=&ads.gdpr_consent=&ads.givn=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.market=es&ads.platform=lg_channelplus&ads.pod_type=playerpage_midroll&ads.rtv_channel_name=hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1_es&ads.rtv_content_id=6433&ads.rtv_language=es&ads.viewsize=&channel_id=6433&disable_subtitles=true&publishing_platform_id=2&tenant_identifier=rtv
@@ -915,7 +915,7 @@ https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67c0c45919f6d7cbaa031e35&AV_CONTENT_LANGUAGE=en&AV_CONTENT_GENRE=fashion%20and%20lifestyle%20news&AV_CONTENT_CAT=IAB7&AV_CONTENT_RATING=R&AV_CLIENT_SECTION=ftv_loriginal&content_channel_name=ftv%20-fashiontv%20loriginal&content_livestream=1&AV_CONTENT_PROVIDER=FTV&ads.vidaa_ads_param=1191723366
 https://amg01546-fashiontv-amg01546c1-lg-br-9558.playouts.now.amagi.tv/playlist/amg01546-fashiontv-fashiontv-lgbr/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&coppa=0&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
 
-#EXTINF:-1 cuid="442" tvg-name="TMZ" tvg-id="USBD70000213" tvg-logo="https://canvas-lb.tubitv.com/opts/bX6Ju5cXjY5SMw==/ac6425fe-0808-4566-ba6a-066d22dc3829/CHgQeDoFMS4xLjZAAQ==" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="Tv • Celebrities 🤩",☆ The TMZ Channel (vᴘɴ 🇺🇸)
+#EXTINF:-1 cuid="442" tvg-name="TMZ" tvg-id="USBD70000213" tvg-logo="https://canvas-lb.tubitv.com/opts/bX6Ju5cXjY5SMw==/ac6425fe-0808-4566-ba6a-066d22dc3829/CHgQeDoFMS4xLjZAAQ==" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="Tv • Celebrities 🤩",☆ The TMZ Channel 🇺🇸
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-tmz-lgus/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
 https://jmp2.uk/stvp-USBD70000213
 
@@ -988,7 +988,6 @@ https://jmp2.uk/plu-630483153a21200007f1920f.m3u8
 https://jmp2.uk/plu-630478cfdb5a4a0007ec255e.m3u8
 
 #EXTINF:-1 cuid="448" tvg-name="Letterman TV" tvg-id="CA40000064R" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4000004N1_20241228T011519SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Shows 📺",☆ Letterman TV 🇨🇦🇺🇸
-https://jmp2.uk/stvp-CA40000064R
 https://jmp2.uk/stvp-US4000004N1
 https://jmp2.uk/stvp-GB4500001NQ
 
@@ -998,10 +997,9 @@ https://jmp2.uk/stvp-GB4500001NQ
 #EXTINF:-1 cuid="450" tvg-name="The Ed Sullivan Show 🇧🇷🇺🇸" tvg-id="plex.tv.The.Ed.Sullivan.Show.plex" tvg-logo="https://images.pluto.tv/channels/62e91da1f07afa0007ffccfc/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Shows 📺",☆ The Ed Sullivan Show 🇧🇷🇺🇸
 https://jmp2.uk/rok-707e6e216be8369fb30f6960f8cf667e.m3u8
 
-#EXTINF:-1 cuid="451" tvg-name="Johnny Carson TV 🇺🇸" tvg-id="plex.tv.Johnny.Carson.TV.plex" tvg-logo="https://images.pluto.tv/channels/64ddcf8e9c1e390008349fc8/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Shows 📺",☆ Johnny Carson TV 🇺🇸
+#EXTINF:-1 cuid="451" tvg-name="Johnny Carson TV 🇺🇸" tvg-id="plex.tv.Johnny.Carson.TV.plex" tvg-logo="https://images.pluto.tv/channels/64ddcf8e9c1e390008349fc8/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Shows 📺",☆ Johnny Carson TV 🇺🇸 (vpn 🇺🇸)
 https://amg00163-shoutfactoryfast-amg00163c2-lg-us-860.playouts.now.amagi.tv/playlist/amg00163-shoutfactory1-johnnycarsontv-lgus/playlist.m3u8
 https://jmp2.uk/rok-92b50144a69f5862a6d398c478fa6aa0.m3u8
-https://live-manifest.production-public.tubi.io/live/196721fd-dabe-4799-8edc-d8e70f63eb31/playlist.m3u8
 
 
 
@@ -1219,6 +1217,7 @@ https://jmp2.uk/stvp-USBD300002TU
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
 
 #EXTINF:-1 cuid="491" tvg-name="ION Mystery⁴ᵏ 🇺🇸" tvg-id="USBC24000223S" tvg-logo="https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1247cd5fa3876d1c486559e0460b300b.png" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Series 📺",☆ ION Mystery⁴ᵏ 🇺🇸
+https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8?ads.wurl_channel=1206&ads.wurl_name=IONMystery&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizio_network_name=%7bVIZIO_NETWORK_NAME%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzc4ODM2ODI3MX0
 https://jmp2.uk/stvp-USBC24000223S
 
 #EXTINF:-1 cuid="492" tvg-name="" tvg-id="6549341853fc9700083901ac" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Universal_Crime_FAST_TitleArt_White.png" group-logo="https://cdn-icons-png.freepik.com/256/8633/8633669.png" group-title="Tv • Series 📺",☆ Universal Crime 🇺🇸
@@ -1325,19 +1324,28 @@ https://jmp2.uk/stvp-USBC1300005T6
 https://amg00654-itv-amg00654c4-samsung-th-8167.playouts.now.amagi.tv/playlist.m3u8
 https://amg00654-itv-amg00654c4-rakuten-uk-5263.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-hotelinspector-rakutenuk/playlist.m3u8?ads_amagi_channel_id=950&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=162.158.33.250&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=hotel-inspector_uk&ads_rtv_content_id=6427&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=a67d81bd-3f7b-4b33-a744-641c3a317162&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 
-#EXTINF:-1 cuid="506" tvg-name="Life Down Under 🇺🇸" tvg-id="" tvg-logo="https://wtfn.com/wp-content/uploads/2023/07/result-2.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Life Down Under 🇺🇸
+#EXTINF:-1 cuid="506" tvg-name="Science Is Amazing" tvg-id="" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Freevee_ScienceIsAmazing_1920x1080._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Science Is Amazing (vpn 🇺🇸)
+https://amg00136-wbd-amg00136c20-vizio-us-1803.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-warnerbrostvscienceisamazing-vizious/playlist.m3u8?did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDE1ODI0NjQxN30
+
+#EXTINF:-1 cuid="506" tvg-name="Science Is Amazing" tvg-id="plex.tv.Popular.Science.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Freevee_ScienceIsAmazing_1920x1080._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Popular Science (vpn 🇺🇸)
+https://amg13231-actve-amg13231c5-sportstribal-emea-1269.playouts.now.amagi.tv/playlist/amg13231-actvefast-powder-sportstribalemea/playlist.m3u8?channel_name=Popular%20Science&content_genre=Entertainment&ic=IAB1-7&provider=FreeLiveSports&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&gdpr_consent=[CONSENT_STRING]&coppa=0&content_livestream=1&p=sportstribal&url=[REF]&lmt=[LAT]&did=[DEVICE_ID]
+
+#EXTINF:-1 cuid="506" tvg-name="Life Down Under 🇺🇸" tvg-id="LifeDownUnder.au" tvg-logo="https://wtfn.com/wp-content/uploads/2023/07/result-2.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Life Down Under 🇺🇸
 https://wtfn-lifedownunder-1-nz.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 cuid="507" tvg-name="Life Below Zero" tvg-id="68bb16e7f89c82a68bcc4397" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Amazon_ChipJoFeelsLikeHome_1920x1080._SL170_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Chip & Jo Feels Like Home by Magnolia Network 🇺🇸
 https://jmp2.uk/plu-68bb16e7f89c82a68bcc4397.m3u8
 
-#EXTINF:-1 cuid="508" tvg-name="Life Below Zero" tvg-id="US4100033DZ" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/NG_LBZ_STATION_LOGO_ART_16x9._SL170_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Life Below Zero (vᴘɴ 🇺🇸)
+
+
+#EXTINF:-1 cuid="508" tvg-name="Life Below Zero" tvg-id="US4100033DZ" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/NG_LBZ_STATION_LOGO_ART_16x9._SL170_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Life Below Zero 🇺🇸
 https://amg00497-amg00497c36-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00497-amg00497c36-amgplt0023/playlist.m3u8
 
-#EXTINF:-1 cuid="507" tvg-name="Life Below Zero" tvg-id="plex.tv.Dog.the.Bounty.Hunter.plex" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH3600003MG_20260121T015927SQUARE.png&h=250" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Dog the Bounty Hunter 🇺🇸
+#EXTINF:-1 cuid="507" tvg-name="Life Below Zero" tvg-id="plex.tv.Dog.the.Bounty.Hunter.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/16x9Background/Dog_the_Bounty_Hunter_1920x1080_channel_logo_white._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Dog the Bounty Hunter (vpn 🇺🇸)
 https://dbrb49pjoymg4.cloudfront.net/10001/99951485/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951485&ads.xumo_streamId=99951485&ads.channelId=99951485&ads.channelName=AEDogtheBountyHunter&ads.caid=AEDogtheBountyHunter&ads.csid=xumo_web_AEDogtheBountyHunter_ssai&ads.genre=Reality&ads._fw_content_genre=Reality&ads._fw_coppa=0&ads.xumo_contentId=4324&ads.xumo_contentName=AEDogtheBountyHunter&ads.xumo_providerId=4324&ads.xumo_providerName=AEDogtheBountyHunter&ads.asnw=&ads.xumo_channelName=AEDogtheBountyHunter&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=49cc6c40-ea08-4506-98e5-4521fc9c5eae&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 
 #EXTINF:-1 cuid="509" tvg-name="Live PD Presents" tvg-id="GB3100002NB" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3100002NB_20260203T045958SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Wheels & Steel (vᴘɴ 🇺🇸)
+https://6a2324eb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYXRfV2hlZWxzU3RlZWxERV9ITFM/playlist.m3u8
 https://amg01775-amg01775c2-amgplt0093.playout.now3.amagi.tv/playlist/amg01775-amg01775c2-amgplt0093/playlist.m3u8?gdpr=REPLACE_ME&ic=REPLACE_ME&url=REPLACE_ME&device[did]=REPLACE_ME&gdpr_consent=REPLACE_ME&gender=REPLACE_ME&genre=REPLACE_ME&schain=REPLACE_ME&us_privacy=REPLACE_ME&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&coppa=REPLACE_ME&device[dnt]=REPLACE_ME&is_lat=REPLACE_ME&content_livestream=REPLACE_ME&pod_ad_slots=REPLACE_ME&app_package=REPLACE_ME&idtype=REPLACE_ME&gpp_sid=REPLACE_ME&prodq=REPLACE_ME&operating_system=REPLACE_ME&ifa_type=REPLACE_ME&device_make=REPLACE_ME&iu=REPLACE_ME&inv_partner_domain=REPLACE_ME&app_domain=REPLACE_ME&app_version=REPLACE_ME&gpp=REPLACE_ME&lmt=REPLACE_ME&device_model=REPLACE_ME
 https://jmp2.uk/stvp-GB3100002NB
 
@@ -1346,8 +1354,10 @@ https://jmp2.uk/stvp-GB3100002NB
 #EXTINF:-1 cuid="510" tvg-name="I (Almost) Got Away with It" tvg-id="Love.Kills.us2" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Freevee_IAlmostGotAwayWithIt_1920x1080_new._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ I (Almost) Got Away with It (vᴘɴ 🇺🇸)
 https://amg00136-wbd-amg00136c68-lg-us-5719.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-ialmostgotawaywithit-lgus/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
 
+
 #EXTINF:-1 cuid="510" tvg-name="Love Kills" tvg-id="Love.Kills.us2" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Freevee_LoveKillsl_1920x1080._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Love Kills (vᴘɴ 🇺🇸)
 https://amg00136-wbd-amg00136c21-vizio-us-1804.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-warnerbrostvlovekills-vizious/playlist.m3u8?did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDE1ODI0NjQxOH0
+
 
 #EXTINF:-1 cuid="510" tvg-name="A&E Live PD Greatest Shifts" tvg-id="plex.tv.A&amp;E.Live.PD.Greatest.Shifts.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/LivePD_Greatest_Shifts_1920x1080_channel_logo_white._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Live PD Greatest Shifts 🇺🇸
 https://aenetworks.global.transmit.live/hls/699df462a2ce108b1d2557f3/v1/ae_networks_livepdgreatestshifts_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=2183&wurl_name=LivePDGreatestShifts&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
@@ -1369,12 +1379,8 @@ https://live-manifest.production-public.tubi.io/live/e135f994-9d0c-4128-a643-759
 https://amg00136-amg00136c33-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00136-amg00136c33-amgplt0023/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=Warner%20brothers%20Discovery
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-69d940018061ebfbca58c32c.m3u8
 
-#EXTINF:-1 cuid="512" tvg-name="U&Real Heroes 🇬🇧" tvg-id="plex.tv.The.Repair.Shop.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Freevee_TheRepairShop_1920x1080._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ The Repair Shop by WB 🇬🇧
+#EXTINF:-1 cuid="512" tvg-name="U&Real Heroes 🇬🇧" tvg-id="plex.tv.The.Repair.Shop.plex" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Freevee_TheRepairShop_1920x1080._SL500_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ The Repair Shop by WBtv 🇬🇧
 https://amg00136-wbd-amg00136c77-vizio-us-9193.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-therepairshop-vizious/playlist.m3u8?app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&dnt=%7bDNT%7d&did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&coppa=%7bCOPPA%7d&skip=%7bSKIPPABLE%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&vizio_network_name=%7bVIZIO_NETWORK_NAME%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDYwODc2MzA3MX0
-
-#EXTINF:-1 cuid="513" tvg-name="Backstage" tvg-id="USBC10000129R" tvg-logo="https://provider-static.plex.tv/epg/cms/production/56663e28-e7ee-4f34-a14e-dfca4d713704/Backsgtage_Logo_1500x1000.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Backstage (vᴘɴ 🇺🇸)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/fuseAAAAA-fusexl-vizio/playlist.m3u8
-https://live1001.delivery.roku.com/0e76e004-cc61-4824-8b5a-84431c342fb9/t2-origin/out/v1/live.m3u8
 
 #EXTINF:-1 cuid="514" tvg-name="Wedo Big Stories 🇺🇸" tvg-id="CHBC40000040J" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/WedoBigStories.webp" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Wedo Big Stories 🇺🇸
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00735-videosolutionsa-wedobigdocs-lggb/playlist.m3u8
@@ -1399,6 +1405,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01515-blueskyeenterta-homefulusa-vi
 #EXTINF:-1 cuid="520" tvg-name="Complex TV" tvg-id="USBC10000129R" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Prime_Video_Editable_1920x1080._SL170_FMpng_.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Complex TV 🇺🇸
 https://jmp2.uk/rok-2a243861dea754eabb13a92e1106a4af.m3u8
 https://jmp2.uk/stvp-USBC10000129R
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/fuseAAAAA-fusexl-vizio/playlist.m3u8
+https://live1001.delivery.roku.com/0e76e004-cc61-4824-8b5a-84431c342fb9/t2-origin/out/v1/live.m3u8
 
 #EXTINF:-1 cuid="521" tvg-name="Complex TV" tvg-id="plex.tv.Sheriffs:.El.Dorado.County.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ea9a1621-fb9e-4c60-b8c4-57d57a8a12df/SheriffsElDoradoCounty_Color_Logo_wht_TXT_RDX.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Sheriffs El Dorado County 🇺🇸
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88884588/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88884588&ads.xumo_streamId=88884588&declaredCC1Language=en&ads.caid=FilmRise&ads.csid=tcl2_us_sheriffseldorado_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Action%252CAdventure%252CComedy%252CCrime%252CDrama%252CFamily%252CFantasy%252CHorror%252CMystery%252CRomance%252CSci-Fi%252CThriller%252CWar%252CWestern%252CSuperhero&ads._fw_content_category=IAB1-5&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=5&ads.xumo_contentName=FilmRise&ads.xumo_providerId=5&ads.xumo_providerName=FilmRise&ads.xumo_channelName=FilmRise&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
@@ -1441,6 +1449,7 @@ https://jmp2.uk/plu-5d40855b3fb0855028c99b6f.m3u8
 https://jmp2.uk/stvp-CA900009VP
 
 #EXTINF:-1 cuid="534" tvg-name="BBC Home & Garden 🇬🇧" tvg-id="USBC600017FG" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC600017FG_20240722T230859SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ BBC Home & Garden 🇬🇧
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6308eda9ac9983739c8a29bb.m3u8
 https://jmp2.uk/stvp-USBC600017FG
 
 #EXTINF:-1 cuid="535" tvg-name="Homes Under the Hammer 🇬🇧 [ᴠɪᴅᴀᴀ]" tvg-id="GBBC900013K9" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900013K9_20230208T012821SQUARE.png_20230208012822.png" group-logo="https://cdn-icons-png.freepik.com/512/10399/10399850.png" group-title="Tv • Reality 📺",☆ Homes Under the Hammer 🇬🇧
@@ -1516,7 +1525,7 @@ https://jmp2.uk/stvp-FRBC9000041F
 
 ---
 
-#EXTINF:-1 cuid="548" tvg-name="Channel 1 🇧🇷" tvg-logo="https://channel1.ipgotv.top/LOGO_CH1.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ Channel 1 🇧🇷
+#EXTINF:-1 cuid="548" tvg-name="Channel 1 🇧🇷" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/refs/heads/master/logo/channel1.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ Channel 1 🇧🇷
 https://stmv2.srvif.com/movies1/movies1/playlist.m3u8
 
 #EXTINF:-1 cuid="549" tvg-name="1980 Channel 🇧🇷" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/1980.png" group-logo="https://cdn-icons-png.freepik.com/512/17285/17285060.png" group-title="Films 📽️",☆ 1980 Channel 🇧🇷
@@ -2231,10 +2240,10 @@ https://s8host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b
 http://200.194.238.229:8383/live/urbandocs/playlist.m3u8
 
 =====================❖======================== 
-🌈DOC & HISTORY 🇺🇸
+🌈DOC & HISTORY 🇺🇸 
 =====================❖========================
 
-#EXTINF:-1 cuid="833" tvg-name="" tvg-id="Galxy.distro" tvg-logo="https://i.imgur.com/iuosgyp.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆,Galxy TV 🇺🇸
+#EXTINF:-1 cuid="833" tvg-name="Galxytv" tvg-id="Galxy.distro" tvg-logo="https://i.imgur.com/iuosgyp.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ Galxy TV 🇺🇸
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=82
 
 #EXTINF:-1 cuid="789" tvg-name="" tvg-id="64c0d697b0cf5c000824e5d9" tvg-logo="https://images.pluto.tv/channels/64c0d697b0cf5c000824e5d9/colorLogoPNG.png" group-logo="https://cdn-icons-png.freepik.com/512/4681/4681582.png" group-title="Doc & History 🏛️",☆ U&The Past 🇬🇧
@@ -2500,7 +2509,7 @@ https://jmp2.uk/rok-16722bc43ef05012afa2297def830266.m3u8
 https://jmp2.uk/stvp-IN24000030L
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814579/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814579&ads.xumo_streamId=88814579&declaredCC1Language=en&ads.caid=CrimeSceneTV&ads.csid=tcl2_us_indigeniuscrimescenetv_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Crime&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=1103&ads.xumo_contentName=CrimeSceneTV&ads.xumo_providerId=1103&ads.xumo_providerName=Indigenius&ads.xumo_channelName=CrimeSceneTV&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
 
-#EXTINF:-1 cuid="877" tvg-name="I Survived…" tvg-id="USBD1700008H9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700008H9_20240520T221515SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/256/8316/8316962.png" group-title="Crime Files 📁",☆ I Survived… 🇺🇸
+#EXTINF:-1 cuid="877" tvg-name="I Survived…" tvg-id="USBD1700008H9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700008H9_20240520T221515SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/256/8316/8316962.png" group-title="Crime Files 📁",☆ I Survived…  by AE 🇺🇸
 https://d1ewp56x5c748d.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h8q4vtuq45uml/v1/aenetworks_i_survived_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 cuid="878" tvg-name="The First 48 🇺🇸" tvg-id="US3300011V9" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7b3bba03-eced-4e52-8627-407fb0406e0d/The_First_48_by_AE_channel_logo_white_RDX.png" group-logo="https://cdn-icons-png.freepik.com/256/8316/8316962.png" group-title="Crime Files 📁",☆ The First 48 🇺🇸
