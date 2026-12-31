@@ -14,7 +14,7 @@ Thanks for visiting! ✨ Let's build something awesome together.
 
 - **[Blog: Inspiration Links](https://jerrymoz.wordpress.com/)**
 - **[Telegram: Inspiration Links](https://t.me/insplinks)**
-- **[Listas Inspiration](#Listas-disponibilizadas)**
+- **[Listas m3u Inspiration](#Listas-disponibilizadas)**
 - **[EPGS](#Epgs-Utilizadas-na-Inspiration-Free-tv)**
 - **[Lista de Canais Freetv](#Lista-de-Canais-da-Inspiration-Freetv)**
 - **[Lista de Canais Pluto](#Lista-de-Canais-da-Pluto)**
