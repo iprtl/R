@@ -14,7 +14,7 @@
 
 
 //////////////////////////////// SE ENCONTRAR ESTA PLAYLIST \\\\\\\\\\\\\\\\\\\\\\\\\\\\\
-\\\\\\\\\\\\\\\\\\\\\\\\ FORA GITHUB/INSPIRATIONLINKS É UMA COPIA ///////////////////////
+\\\\\\\\\\\\\\\\\\\\\\\\ FORA GITHUB/IPRTL É UMA COPIA ///////////////////////
 
 
 #EXTINF:-1 tvg-chno="" tvg-name="Inspiration Links" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/QRpaypal.png" group-title="INFORMAÇÃO",Buy me a Coffee by Paypal
@@ -131,11 +131,25 @@ https://playout175.livextend.cloud/livenlin4/2liveartvpub2/playlist.m3u8?wowzase
 https://sic.live.impresa.pt/sic1080p.m3u8
 https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/b89cc37caa6d418eb423cf092a2ef970/index.m3u8?wowzasessionid=@iprtlk
 
+#EXTINF:-1 tvg-country="PT" tvg-chno="13" cuid="17" tvg-name="SIC 🇵🇹" tvg-id="SIC.HD.pt" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/portugal/sic-pt.png" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",✧ SIC 🇵🇹 
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e4cce7421f2843fe94915343372ba185:a55effc1eb5ccf1af1c4f09abbb1cd39
+https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/index.mpd
+
+---
+
 #EXTINF:-1 tvg-country="PT" tvg-chno="14" cuid="18" tvg-name="SIC Noticias 🇵🇹" tvg-id="SIC.Notícias.HD.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/sic-noticias-pt.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="News 🇵🇹🇧🇷",✧ SIC Noticias 🇵🇹 (Geo-blocked)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
 #EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://sicnot.live.impresa.pt/sicnot.m3u8
+
+#EXTINF:-1 tvg-country="PT" tvg-chno="14" cuid="18" tvg-name="SIC Noticias 🇵🇹" tvg-id="SIC.Notícias.HD.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/sic-noticias-pt.png" group-logo="https://cdn-icons-png.freepik.com/256/5395/5395694.png" group-title="News 🇵🇹🇧🇷",✧ SIC Noticias 🇵🇹
+https://m6gda3nayn93-hls-live.5centscdn.com/SIC/10df3d67626099df882920ba6552f16d.sdp/playlist.m3u8
+
+---
 
 #EXTINF:-1 tvg-country="PT" tvg-chno="16" cuid="20" tvg-name="SIC Replay 🇵🇹" tvg-id="SIC.Replay.pt" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/SICReplay.webp" group-logo="https://cdn-icons-png.freepik.com/512/4482/4482879.png" group-title="Portugal 🇵🇹",✧ SIC Replay 🇵🇹
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
