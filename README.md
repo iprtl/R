@@ -16,6 +16,7 @@ Thanks for visiting! ✨ Let's build something awesome together.
 - **[Telegram: Inspiration Links](https://t.me/insplinks)**
 - [Listas Inspiration](#Listas-disponibilizadas)
 - [EPGS](#Epgs-Utilizadas-na-Inspiration-Free-tv)
+- [Lista de Canais Freetv](#Lista-de-Canais-da-Inspiration-Freetv)
 
 ---
 
@@ -57,9 +58,543 @@ Thanks for visiting! ✨ Let's build something awesome together.
    ```bash
    https://i.mjh.nz/PlutoTV/all.xml.gz
    ```
-   ```bash
-   https://i.mjh.nz/SamsungTVPlus/all.xml.gz
-   ```
+---
+
+## Lista de Canais da Inspiration Freetv.
+
+- RTP Mundo ᴸᴼᵂ 🇵🇹
+- RTP1 🇵🇹
+- RTP1 🇵🇹
+- RTP 2 🇵🇹
+- RTP 2 🇵🇹
+- RTP Noticias_ 🇵🇹
+- RTP Noticias_ 🇵🇹
+- RTP Memoria ᴸᴼᵂ 🇵🇹
+- RTP Açores 🇵🇹
+- RTP Madeira ᴸᴼᵂ 🇵🇹
+- RTP África ᴸᴼᵂ 🇵🇹
+- ARTV 🇵🇹
+- SIC 🇵🇹 (Geo-blocked)
+- SIC Noticias 🇵🇹 (Geo-blocked)
+- SIC Replay 🇵🇹
+- SIC Alta Definição 🇵🇹
+- TVI Internacional 🇵🇹
+- TVI Internacional 🇵🇹
+- TVI 🇵🇹
+- TVI 🇵🇹
+- CNN Portugal 🇵🇹
+- CNN Portugal 🇵🇹
+- V+ TVI 🇵🇹
+- TVI Ficção 🇵🇹
+- TVI África ᴸᴼᵂ 🇵🇹
+- TVI Reality 🇵🇹
+- Porto Canal ⚽️ 🇵🇹
+- Canal 11 Internacional ⚽️ 🇵🇹
+- Canal 11 ⚽️ 🇵🇹
+- Sport tv+ ⚽️ 🇵🇹
+- Fuel tv 🇧🇷
+- AXN Movies 🇵🇹
+- Record Internacional 🇧🇷
+- Futura 🇧🇷
+- My Time Movie Network (💬🇧🇷)
+- RakutenTop Movies (💬🇧🇷)
+- DarkFlix (💬🇧🇷)
+- Rakuten Documentaries (💬🇧🇷)
+- Cubavision Internacional 🇨🇺
+- Teledifusão de Macau 🇲🇴
+- TV Zimbo 🇦🇴
+- TVM Internacional ᴸᴼᵂ 🇲🇿
+- TV BRICS Portuguese 🇵🇹
+- Conectv Algarve 🇵🇹🇧🇷
+- Conta Lá 🇵🇹 (Youtube)
+- Fama tv 🇵🇹
+- Assim é Portugal 🇵🇹
+- RFPtv ᴸᴼᵂ 🇵🇹
+- TDS 🇵🇹
+- NMT TV 🇵🇹
+- Euronews 🇵🇹
+- Band News 🇧🇷
+- Band News FM 🇧🇷
+- Record News 🇧🇷
+- SBT News 🇧🇷
+- CNN Brasil 🇧🇷
+- CNN Money 🇧🇷
+- New Brasil 🇧🇷
+- JP News 🇧🇷
+- BM&C News 🇧🇷
+- Times Brasil 🇧🇷
+- 4POR4 🇧🇷
+- Canal UOL 🇧🇷
+- Canal Rural 🇧🇷
+- Celebrity Scene TV 🇺🇸
+- 24h 🇪🇸
+- El País 🇪🇸
+- Negócios tv 🇪🇸
+- Canal Sur Más Noticias 🇪🇸
+- C4 En Alerta 🇲🇽
+- RCN Noticias 🇲🇽
+- N+ Univision 24/7 🇺🇸🇲🇽
+- Noticias Telemundo Ahora 🇺🇸🇲🇽
+- Telemundo 40 🇲🇽🇺🇸
+- Telemundo 47 Noreste (Nueva York) 🇲🇽🇺🇸
+- Telemundo 51 Florida 🇲🇽🇺🇸
+- Telemundo 52 California 🇲🇽🇺🇸
+- Telemundo 60 Texas 🇲🇽🇺🇸
+- Noticias Univision 24/7 🇲🇽
+- Telemundo Al Día 🇲🇽
+- Estrella News 🇲🇽
+- Rai News 24 🇮🇹
+- BFM 🇫🇷
+- BFM 2 🇫🇷
+- BFM Alsace 🇫🇷
+- BFM ALPES DU SUD 🇫🇷
+- BFM GRAND LILLE 🇫🇷
+- BFM GRAND LITTORAL 🇫🇷
+- BFM GRAND Lyon 🇫🇷
+- BFM GRAND MARSEILLE 🇫🇷
+- BFM NICE COTE D AZUR 🇫🇷
+- BFM NORMANDIE 🇫🇷
+- BFM TOULON VAR 🇫🇷
+- BFM TECH AND CO 🇫🇷
+- BFM Business 🇫🇷
+- Euronews 🇫🇷
+- France Info 🇫🇷
+- Cnews 🇫🇷
+- Cnews Prime 🇫🇷
+- Tv5 Monde Info 🇫🇷
+- RDI Canada 🇨🇦🇫🇷
+- France 24 🇫🇷🇬🇧
+- France 24 Fast 🇫🇷
+- Africa 24 🇫🇷
+- África News 🇺🇸🇫🇷
+- European Parliament tv 🇬🇧
+- Yahoo! Finance 🇺🇸
+- Bloomberg tv+ 🇺🇸
+- Car Chase News 🇺🇸
+- CNN 🇺🇸
+- CNN Internacional 🇺🇸
+- CNN Headlines 🇺🇸
+- CNN XPRESS 🇲🇽
+- CNN Fast 🇺🇸
+- 60 Minutes 🇺🇸
+- NewsWord 🇺🇸
+- Sky News 🇺🇸
+- Sky News Now 🇺🇸
+- Fox Live NOW 🇺🇸
+- FOX 5 Washington DC 🇺🇸
+- FOX 11 Los Angeles 🇺🇸
+- News12 New York 🇺🇸
+- GB News 🇬🇧
+- NBC News Now 🇺🇸
+- NBC 6 🇺🇸
+- CBS News Bay Area 🇺🇸
+- CBS News 24/7 🇺🇸
+- CBS News 24/7 🇺🇸
+- CBS News Boston 🇺🇸
+- CBS News Minnesota 🇺🇸
+- CBS News Pittsburgh 🇺🇸
+- CBS News Chicago 🇺🇸
+- CBS News Colorado 🇺🇸
+- CBS News Detroit 🇺🇸
+- CBS News Los Angeles 🇺🇸
+- CBS News Miami 🇺🇸
+- CBS News New York 🇺🇸
+- CBS News Philadelphia 🇺🇸
+- CBS News Sacramento 🇺🇸
+- Global News Toronto
+- ABC 9 Manchester 🇺🇸
+- ABC News Australia 🇦🇺
+- ABC News Live 🇺🇸
+- ABC 10 Sacramento 🇺🇸
+- ABC News 9 Charlotte NC 🇺🇸
+- ABC 10 Duluth MN 🇺🇸
+- BBC News 🇺🇸
+- TODAY All Day 🇺🇸
+- TRT World 🇬🇧
+- TVP World 🇬🇧
+- CGTN News 🇬🇧
+- Press Tvᴸᴼᵂ 🇺🇸
+- Al Jazeera 🇬🇧
+- DW 🇬🇧
+- NHK World 🇬🇧
+- Channel News Asia
+- Sky News Weather 🇺🇸
+- WeatherSpy 🇺🇸
+- Fox Weather 🇺🇸
+- AccuWeather Now 🇺🇸
+- WeatherNation TV 🇺🇸
+- The Weather Channel 🇺🇸🇨🇦
+- MeteoNews 🇦🇹
+- WBRZ Weather Channel Baton Rouge LA 🇺🇸
+- DocuBox 🇬🇧
+- Jamaica Travel Channel 🇺🇸
+- TV Parana Turismo 🇧🇷
+- Love Wine 🇬🇧
+- Love The Planet 🇮🇹
+- Fun Roads TV 🇺🇸
+- China Travel 🇺🇸
+- Discovering China 🇺🇸
+- PBS Travel 🇺🇸
+- PBS Nature 🇺🇸
+- PBS Documentaries 🇺🇸
+- PBS Science 🇺🇸 (vpn 🇺🇸)
+- PBS Digital Studios 🇺🇸
+- PBS Genealogy 🇺🇸
+- PBS Ken Burns
+- Smithsonian Channel (💬🇧🇷)
+- Pluto TV Documentários (💬🇧🇷)
+- KFood 🇧🇷
+- Drone TV
+- Travelxp (💬🇧🇷)
+- Modo Viagem 🇧🇷
+- Travel+ 🇧🇷
+- Viagens 🇧🇷
+- Vambora Channel 🇧🇷
+- Space Today (💬🇧🇷)
+- Travel Escapes 🇺🇸
+- 4k Travel 🇬🇧
+- Nautical channel 🇺🇸
+- Outdoor Channel 🇺🇸
+- Outdoor America Field and Stream 🇺🇸
+- TV História 🇧🇷
+- H2 (🔉💬🇬🇧)🇨🇿
+- History TV18 HD 🇮🇳 (vpn 🇺🇸)
+- Nat Geo History 🇺🇸
+- Nat Geo Animals 🇺🇸
+- Nat Geo Sharks 🇺🇸 (vpn 🇺🇸)
+- Nat Geo Predators 🇺🇸 (vpn 🇺🇸)
+- Love Nature 🇺🇸
+- Wild Planet 🇺🇸
+- Globo sᴘ ⚽️ 🇧🇷
+- Record sᴘ ⚽️ 🇧🇷
+- Band 🇧🇷
+- SBT sᴘ 🇧🇷
+- SBT Interior 🇧🇷
+- TV Brasil 🇧🇷
+- TV Brasil Internacional 🇧🇷
+- Rede tv ᴘʀ 🇧🇷
+- Rede tv Pampa 🇧🇷
+- Rede Brasil 🇧🇷
+- Gazeta 🇧🇷
+- Curta! 🇧🇷
+- Canal Educação 🇧🇷
+- Zoom tv 🇧🇷
+- Cultne tv 🇧🇷
+- TV Gallo Jaicos ᴘɪ 🇧🇷
+- Xumo Movies & TV 🇧🇷
+- Canal do Usuário 🇧🇷
+- Loading 🇧🇷
+- +MaisUm 🇧🇷
+- TV Clube 🇧🇷
+- TV Com 🇧🇷
+- NBX Pipoca 🇧🇷
+- L!ke 🇧🇷
+- Veja+ 🇧🇷
+- Caras tv 🇧🇷
+- Tv da Pesca 🇧🇷
+- Cultura Fast 🇧🇷
+- Top Cultura 🇧🇷
+- BraziTV 🇧🇷
+- D.P.A. 🇧🇷
+- Adoro Cinema 🇧🇷
+- IA Channel 🇧🇷
+- Canal do Artesanato 🇧🇷
+- Bem Melhor 🇧🇷
+- Sabor e Arte 🇧🇷
+- WHE Play 🇧🇷
+- Fit Dance 🇧🇷
+- TVE Internacional Europe 🇪🇸
+- Star TVE 🇪🇸
+- La 1 🇪🇸⚽️
+- La 2 🇪🇸
+- La Septima 🇪🇸 (Youtube)
+- Trece 🇪🇸 (Web)
+- ETB 1 🇪🇸
+- ETB 1 On 🇪🇸
+- ETB 2 🇪🇸
+- ETB 2 On 🇪🇸
+- Galicia Europa 🇪🇸
+- Canal Sur Andalucía 🇪🇸
+- Canal Sur 2 Andalucía 🇪🇸
+- Canal Sur Cocina Andalucía 🇪🇸
+- Aragon tv Internacional ⚽️
+- Canal Extremadura 🇪🇸
+- Toros (Canal Extremadura) 🇪🇸
+- El Toro TV 🇪🇸
+- TV3CAT 🇪🇸
+- Bon Dia 🇪🇸
+- ¡Hola! TV 🇪🇸
+- Bom Cine 🇪🇸
+- Squirrel 🇪🇸
+- Squirrel dos 🇪🇸
+- Punt 3 Vall Uxo 🇪🇸
+- ENT Channel 🇪🇸
+- Ent Movies 🇪🇸
+- ENT Family 🇪🇸
+- Ent Comedy 🇪🇸
+- Ent Extreme 🇪🇸
+- Ent Drama 🇪🇸
+- Ent Life 🇪🇸
+- Ent Classic 🇪🇸
+- Cuarenta tv 🇪🇸
+- Azteca Internacional 🇲🇽
+- France 2 🇫🇷
+- France 3 🇫🇷
+- France 4 🇫🇷
+- France 5 🇫🇷
+- LCI 🇫🇷
+- TF1 🇫🇷
+- TF1 Series Films 🇫🇷
+- M6 🇫🇷
+- 6Ter 🇫🇷
+- Cstar 🇫🇷
+- Arte 🇫🇷
+- TMC 🇫🇷
+- TFX 🇫🇷
+- W9 🇫🇷
+- la 1 🇫🇷
+- ALLO Ciné 🇫🇷
+- Voyages+ 🇫🇷
+- TV5 Monde Voyage 🇫🇷
+- TV5 Monde+ Chefs 🇫🇷 (💬🇧🇷)
+- Box Office Action 🇫🇷
+- Box Office Drama 🇫🇷
+- Box Office Teens 🇫🇷
+- Emotion'L 🇫🇷
+- Ciné Nanar 🇫🇷
+- Ciné Western 🇫🇷
+- T18 🇫🇷
+- Le Figaro 🇮🇩 🇫🇷
+- RMC Story 🇫🇷
+- RMC Découverte 🇫🇷
+- carac1 🇨🇭
+- carac2 🇨🇭
+- carac3 🇨🇭
+- carac4 🇨🇭
+- carac5 🇨🇭
+- Rai 1 🇮🇹
+- Rai 2 🇮🇹
+- Rai 3 🇮🇹
+- Rai Italia Europa 🇮🇹
+- Rai Italia America 🇮🇹
+- Rai Italia Australia 🇮🇹
+- Rai World Premium 🇮🇹
+- MediaSet Itália 🇮🇹
+- Dmax HD 🇮🇹
+- WB Real time 🇮🇹
+- WB NOVE 🇮🇹
+- WB Giallo 🇮🇹
+- HGTV 🇮🇹
+- Food Network 🇮🇹
+- Discovery Channel 🇮🇹
+- Discovery Turbo 🇮🇹
+- Club tv 🇮🇹
+- RSI La1 🇮🇹
+- RSI La2 🇮🇹
+- La7d 🇮🇹
+- La7 🇮🇹
+- La7Cinema
+- Italian Fishing TV 🇮🇹
+- Canale 8
+- MotoGP Channel (vpn 🇺🇸) 🏍
+- F1 tv (vpn 🇺🇸)
+- Rally.tv 🏎️
+- Rally.tv Fast+ 🏎️
+- Discovery Turbo TV 🏎️ (vpn 🇺🇸)
+- Motorvision 🇧🇷🏎️
+- Racer Brasil 🇧🇷🏎️
+- GP TV 🇧🇷
+- Acelerados 🇧🇷
+- Fast & FunBox 🇬🇧
+- Canal tv Motor 🇺🇸
+- Garage TV 🇦🇷🏎️🏍
+- We Love Cars 🇺🇸🏎️
+- Cars.TV 🇺🇸
+- Cazetv 🇧🇷⚽️🎾🏐
+- Cazetv 🇧🇷⚽️🎾🏐 (vpn 🇺🇸)
+- GE TV 🇧🇷
+- Canal Goat 🇧🇷
+- XSports 🇧🇷
+- SportyNet 🇧🇷
+- Auge Esportes 🇧🇷
+- Eurosport 1 🇦🇹 🎱⛷🚴
+- Eurosport 1 (🔊🇬🇧🇨🇿)🎱⛷🚴
+- Eurosport 2 (🔊🇬🇧🇨🇿)🏌🏼‍⛷⛸️🐴
+- Bein Sports Xtra 🇬🇧🇲🇽
+- Bein Sport Xtra ñ 🇺🇸🇲🇽
+- Bein Sports 1 🇦🇺
+- Bein Sports 2 🇦🇺
+- Bein Sports 3 🇦🇺
+- Ring 🇧🇬
+- Sportdigital Fussball 🇩🇪
+- Sportdigital Fussball 🇩🇪
+- DSports 🇨🇷🇬🇹
+- DSports 🇨🇷🇬🇹
+- DSports 🇨🇷🇬🇹
+- DSports 2 🇨🇷🇬🇹
+- DSports+ 🇨🇷🇬🇹
+- DSports+ 🇨🇷🇬🇹
+- Claro Sports 🇺🇾
+- Claro Sports 🇺🇾
+- Claro Sports 🇺🇾
+- TUDN 🇺🇸 (vpn 🇺🇸)
+- TUDN 🇺🇸
+- TUDN 🇲🇽
+- Vix Zona TUDN 🇲🇽
+- Deportes TVC 🇲🇽
+- Top Barça 🇪🇸🇺🇸
+- Top Barça² 🇪🇸🇺🇸
+- Real Madrid 🇪🇸
+- ESPN 🇦🇷
+- ESPN 2 🇦🇷
+- ESPN 3 🇦🇷
+- ESPN 4 🇦🇷
+- ESPN Premium 🇦🇷
+- FOX Sports 🇦🇷
+- FOX Sports 2 🇦🇷
+- FOX Sports 2 🇦🇷
+- FOX Sports 3 🇦🇷
+- TYC Sports Fan 🇦🇷
+- TYC Sports 🇦🇷
+- Fox Sports 4k
+- Fox+ 🇲🇽
+- Fox Sports Premium 🇲🇽
+- Fox Deportes
+- Fox Sports 1 🇲🇽
+- Fox Sports 2 🇲🇽
+- Fox Sports 3 🇲🇽
+- tdp 🇪🇸
+la chaine L'Equipe 🇫🇷
+Supertennis+ 🇮🇹
+Supertennis+₂ 🇮🇹
+- Bike Channel 🇮🇹
+- Rai Sport 🇮🇹
+- SoloCalcio 🇮🇹
+- SportItalia 🇮🇹
+- SportItalia Primavera 🇮🇹
+- Lazio Style tv 🇮🇹
+- Juventus Play 🇮🇹
+- Inter TV 🇮🇹
+- NBA Canada 🇺🇸🏀
+- MLB 🇺🇸
+- NFL Network 🇺🇸
+- RugbyPass 🇺🇸
+- MUTV 🇬🇧
+- W-Sport 🇬🇧
+- UEFA Champions League 🇬🇧
+- Premier League TV 🇬🇧
+- CBS Sports Golazo 🇺🇸 (vpn 🇺🇸)
+- Fancode Live₁ 🇬🇧
+- Fancode Live₂ 🇬🇧
+- Horse & Country TV 🇬🇧
+- Horse TV by squirrel 🇬🇧
+- Setanta Sports 1 🇺🇦
+- Setanta Sports 2 🇺🇦
+- Sport 1 🇨🇿⚽️🎯
+- Sport 1 🇨🇿⚽️🎯
+- Sport 1 🇨🇿⚽️🎯
+- Sport 2 🇨🇿⚽️🎾🃏
+- Sport 2 🇨🇿⚽️🎾🃏
+- Sport 2₂ 🇨🇿⚽️🎾🃏
+- Sports 1 🇩🇪
+- kanal 1 Sport 🇨🇿 🏍🏎️
+- Kanal 1Xtra 🇨🇿 🏍🏎️
+- Nova Sport 1 🇸🇰
+- Nova Sport 2 🇸🇰
+- Матч!Футбол 1 🇷🇺
+- Матч!Футбол 2 🇷🇺
+- Матч!Футбол 3 🇷🇺
+- FightBox HD
+- Старт
+- Старт
+- Fenerbahce tv
+- ONFM 🇵🇹
+- Muzangala TV 🇦🇴
+- Sol Musica 🇪🇸
+- Telehit 🇲🇽
+- Telehit Música 🇲🇽
+- TeleHit Música Plus 🇲🇽
+- MTV Biggest Pop
+- MTV Spankin' New 🇬🇧
+- MTV Classic 🇬🇧
+- MTV Rock 🇬🇧
+- MTV Made in Spain
+- MTV Flow Latino 🇪🇸
+- Rebel 🇨🇿
+- Rock TV
+- Rocktv
+- Total Music 80S
+- Total Music 2000S
+- Total Music
+- Musix Box Classic
+- That's 70s
+- That's 80s
+- That's Rock
+- POP World TV
+- XPTV 1 🇺🇸
+- Ocko Star ᴸᴼᵂ 🇨🇿
+- Ocko Expres 🇨🇿
+- Ocko Black 🇨🇿
+- Retro tv ᴸᴼᵂ 🇨🇿
+- Magic TV 🇷🇴
+- Radio Capital 🇮🇹
+- Kiss kiss tv 🇮🇹
+- 51 Radio Tv ᴸᴼᵂ 🇮🇹
+- Kiss tv 🇷🇴
+- 70-80.it 🇮🇹
+- Wonder 80's
+- ZigZag fm
+- ONfm
+- Tuga Fm
+- Radio m80
+- m80 80's
+- M80Pop
+- M80Rock
+- M80Portugal
+- Radio Comercial
+- Comercial best 00's
+- RFM
+- RFM Dance
+- RFM 80
+- RFM Oceano Pacifico
+- RFM On the Rock
+- Radio Nostalgia
+- Cidade fm
+- Cidade Hoje fm
+- Saudade Cidade fm
+- Cidade Hip Hop fm
+- Batida fm
+- Radio Super FM
+- Radio Oxigenio
+- Radio Meo Sudoeste
+- NovaEra
+- Nove3cinco
+- Hiper FM
+- Rádio Mega Hits
+- Radio Marginal
+- Orbital
+- Hip Hop Radio
+- Smooth fm
+- TSF
+- RResnascenca
+- Rádio Observador
+- CMR
+- Antena 1
+- Antena 1
+- Antena 1 Vida
+- Antena 2 Jazzin
+- Antena 3
+- Radio brigantia
+- Miami TV
+- Miami TV Jenny Live
+- Miami TV Gold
+- Miami TV News
+- Miami TV Latino
+- Miami TV Fashion
+- Miami TV Music
+- Miami DJ
+- Spoops tv
+- Fashion Secrets 🇺🇸
 
 ---
 
